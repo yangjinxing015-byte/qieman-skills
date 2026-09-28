@@ -25,8 +25,8 @@ standalone: true
 | **默认载体** | 移动端业务长页 / App WebView / 单文件 HTML |
 | **资源依赖** | 运行可独立；规范层默认继承 `qieman-ui-design` 与 `qieman-chart-design`，品牌素材存在时增强，不存在时自动降级 |
 | **核心原则** | 内容锁定、按钮锁定、视觉重做、金融可信、数据优先、品牌克制、移动端可读 |
-| **版本** | V10 Framework-Locked Redesign |
-| **更新日期** | 2026-09-14 |
+| **版本** | V10.1 Source-Aware + Chart Delegation |
+| **更新日期** | 2026-09-24 |
 
 ---
 
@@ -1416,9 +1416,57 @@ Page Type 自动路由
 
 ---
 
-# 9. Data Visualization｜且慢数据可视化 Foundation
+# 9. Data Visualization｜数据可视化路由与协作
 
-本节提炼自 `qieman-chart-design`，作为本 Skill 的内置数据可视化基础层。**所有收益、回撤、比例、趋势、对比、分布等数据图表，默认遵循 `qieman-chart-design` 的图表语言；运行时不要求额外加载 chart Skill。**
+本 Skill 负责判断“哪些内容应该数据化”，但**不重新定义图表视觉规范**。在完整 `qieman-skills` 环境中，只要命中真实定量数据可视化场景，应优先读取并调用当前版本 `qieman-chart-design`；本节仅保留路由原则与降级规则。
+
+```txt
+真实定量数据 / 比例 / 时间序列 / 绩效 / 回撤 / 对比 / 分布 / 相关性
+→ qieman-chart-design
+
+策略逻辑 / 业务关系 / 概念模型 / 机制示意
+→ qieman-business-content-design + qieman-marketing-visual-design
+```
+
+### 9.0 Chart Delegation Contract｜图表委托契约
+
+以下内容默认进入 `qieman-chart-design`：
+
+- 收益率、年化收益、超额收益；
+- 最大回撤、波动率、风险收益对比；
+- 净值走势、收益曲线、时间序列；
+- 资产 / 行业 / 区域占比；
+- 前后变化、阶段变化、同类比较；
+- 排名、分布、相关性、矩阵；
+- 柱状图、条形图、折线图、面积图、饼图、环形图、散点图等真实数据图表。
+
+以下内容**不要因为“看起来像图”就强行进入 Chart Skill**：
+
+- 杠铃策略、资产角色、业务关系；
+- 用户旅程、服务流程；
+- 概念框架、机制解释；
+- 非定量的空间 / 结构示意。
+
+这类内容由 Business Content 建立语义结构，再由 Marketing Visual 负责成熟视觉表达。
+
+### 9.0.1 Data Integrity Gate｜数据完整性门禁
+
+`qieman-chart-design` 只能使用需求资料真实提供的数据。
+
+- 不得为了“补完整走势图”推测、插值或虚构时间序列；
+- 不得从静态图肉眼反推精确数据并当作原始数据；
+- 若资料只提供静态走势图而没有底层序列：优先保留该图作为原始证据，并在页面中重新设计其容器、标题、说明与层级；若任务必须重绘，则应提示补充原始数据；
+- 不得改变数值、单位、正负方向、统计区间或比较口径；
+- 来源之间存在口径差异时，不主动“纠正”或合并，分别保留原来源信息。
+
+### 9.0.2 Foundation Semantic Contract｜金融语义优先
+
+Chart Skill 的系列色与视觉表现仍受 Foundation 约束：
+
+- 正收益 / 上涨遵循 `foreground/rise`；
+- 负收益 / 回撤遵循 `foreground/fall`；
+- 品牌蓝用于主系列 / 中性策略系列，不得替代涨跌语义；
+- 风险、警告、数据来源与免责声明保持 Foundation 的可读性要求。
 
 业务内容中存在明确的数据关系时，应优先考虑数据可视化，并结合业务结论进行页面化设计。
 
@@ -1983,6 +2031,27 @@ requirement-only
 visual-continuation
 ```
 
+### Source Authenticity Gate｜输入身份判断（强制）
+
+不要仅凭“文件扩展名是 HTML”就自动锁定原结构。先判断输入在当前任务中扮演什么角色：
+
+```txt
+已确认产品 / 业务框架的 HTML、原型、设计稿
+→ framework-locked-redesign
+
+PDF / Word / 内容稿 / PRD / 粗线框
+→ requirement-only
+
+AI 加工 HTML / 临时 demo / 业务方仅用于承载文案与数据的 HTML
+→ 默认视为 Requirement Source；除非用户明确要求框架不变，否则进入 requirement-only
+```
+
+判断依据优先看用户语义，而不是文件格式。
+
+- 用户说“框架 / 模块 / 交互已经确认” → 锁框架；
+- 用户只说“基于这份需求资料重新设计” → 先抽取业务真源，再自主建立页面 IA；
+- 用户说“沿用现在这版，只改某处” → `visual-continuation`。
+
 ### A. `framework-locked-redesign`｜业务 HTML 默认模式
 
 当输入是顾问、市场、内容、保险、产品运营等团队已经确认业务内容与框架的 HTML，或用户明确要求：
@@ -2086,8 +2155,10 @@ Source CSS ≠ Foundation Token
 适用于：
 
 - PRD；
+- Word / PDF / 内容文档 / 策略稿 / 营销文案稿；
 - 低保真线框；
 - 粗略需求稿；
+- 业务方或 AI 加工过、但尚未确认其页面结构为正式框架的 HTML；
 - 用户明确允许重新组织页面结构；
 - 用户明确说“模块可以重新组合 / 调整顺序”。
 
@@ -2486,10 +2557,10 @@ STEP 1 读取输入材料
 ↓
 STEP 2 判断 source_mode
 
-       已确认业务 HTML / 内容框架固定
+       已确认业务 HTML / 原型 / 内容框架固定
        → framework-locked-redesign
 
-       PRD / 低保真 / 用户允许结构重组
+       PDF / Word / PRD / 内容稿 / 低保真 / AI 临时 HTML / 用户允许结构重组
        → requirement-only
 
        用户明确沿用当前视觉 / 只改局部
@@ -2518,6 +2589,10 @@ STEP 5 识别 Page Goal / Primary Communication Goal
 ↓
 STEP 6 建立整页 Visual Strategy
        - Hero 强弱
+       - 页面视觉路线 / 氛围 / 节奏
+       - 识别哪些模块需要真实数据可视化
+       - 定量数据 → 调用当前 qieman-chart-design
+       - 概念关系 → Business Content + Marketing Visual Diagram
        - 页面背景关系
        - Surface / Card System
        - Title System
@@ -2828,6 +2903,21 @@ Marketing / Domain / Source Visual 不得覆盖 Foundation 已存在的：
 
 业务方日常调用不需要重复写 spacing、CTA、KPI、transition、chart 等规则。
 
+## 18.0 通用资料输入｜团队默认推荐
+
+当输入可能是 PDF、Word、PRD、原型或已有 HTML 时，优先使用：
+
+```txt
+调用 qieman-business-content-design，
+基于上传的需求资料重新设计为移动端 H5。
+自动识别资料类型并采用对应的内容 / 框架锁定策略，不照搬已有视觉。
+调用最新 qieman-marketing-visual-design 自主判断视觉路线与页面成熟度；
+涉及真实定量数据可视化时，调用当前 qieman-chart-design。
+不修改原业务数据、核心结论与合规内容，输出完整可预览移动端 HTML。
+```
+
+Skill 自动执行：Source Authenticity Gate → Source Mode → Foundation Preflight → Visual Routing → Chart Delegation → Domain Routing → Final Gate。
+
 ## 18.1 已确认业务 HTML｜默认推荐
 
 ```txt
@@ -2936,9 +3026,10 @@ source_mode = visual-continuation
 
 ### 进入 `requirement-only`
 
-仅当：
+当：
 
-- 输入为 PRD / 粗线框 / 未确认结构；
+- 输入为 PDF / Word / PRD / 内容稿 / 粗线框 / 未确认结构；
+- 输入是 AI 加工 HTML / 临时 demo，但用户没有确认其结构是正式框架；
 - 用户明确说可以调整模块顺序；
 - 用户明确要求重新组织信息架构。
 

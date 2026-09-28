@@ -2,8 +2,8 @@
 
 且慢 `marketing-design` 应用线的视觉成熟度与营销视觉能力 Skill。
 
-当前版本：**V1.13 Visual Maturity Gate**  
-状态：**Candidate / Validation**
+当前版本：**Stable Snapshot · 2026-09-28**  
+状态：**Stable / Locked Baseline**
 
 ---
 
@@ -109,6 +109,36 @@ Foundation Inheritance
 - Asset Quality
 - Transition
 - Regression Lock
+
+---
+
+
+## 2026-09-28 Stable Baseline
+
+本次稳定锁定已包含：
+
+- Visual Maturity Baseline
+- Theme Color Routing
+- Page Color Continuity（仅约束页内，不跨页面复用固定色板）
+- Hero Background Continuity
+- Asset Edge Feathering
+- Landscape Atmosphere & Focused Composition
+- Semantic Clarity
+- Atmosphere Strength
+- Visual Asset Routing
+- HTML Integration Gate
+- Hero Compactness
+- De-homogenization
+- Final Blocking Gate
+
+已验证：
+
+- `中西合璧`：主题色自适应、聚焦构图、Hero 连续背景、页内色调统一通过
+- `风和日丽`：风景氛围、视觉聚焦、少元素不分散作为当前验证基线
+
+原则：
+
+> 后续迭代请从本版本复制新分支继续修改，不直接覆盖该稳定基线。
 
 ---
 

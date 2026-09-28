@@ -444,3 +444,79 @@ Next Test:
 > **局部修复，不制造回归。**
 
 > **固定判断标准，不固定视觉模板。**
+
+---
+
+# 12. 2026-09-28 Stable Regression Gate
+
+后续迭代至少回归以下能力：
+
+## 12.1 Theme Color Routing
+
+- [ ] 每个页面根据自身主题重新路由色板
+- [ ] 不继承上一页面的固定色调
+- [ ] Color Continuity 只约束当前页面内部
+- [ ] 金融语义色优先于营销氛围色
+
+失败：
+
+> **Theme Routing Failed**
+
+## 12.2 Hero Background Continuity
+
+- [ ] 状态栏 / 导航 / Hero 属于同一视觉场
+- [ ] 不出现明显横向切割
+- [ ] 不出现独立 Transition 色块
+- [ ] SVG / 插画底边已自然羽化
+- [ ] First Surface 与 Hero 自然承接
+- [ ] 未通过增加 Hero 高度掩盖断层
+
+失败：
+
+> **Background Continuity Failed**
+
+## 12.3 Landscape Focused Composition
+
+- [ ] 风景元素围绕统一视觉中心组织
+- [ ] 远山 / 太阳 / 飞鸟等属于同一个完整场景
+- [ ] 元素有主次，不平均散布
+- [ ] 不出现素材拼贴感
+- [ ] 近景逐渐弱化 / 雾化 / 渐隐
+- [ ] 标题区域得到保护
+- [ ] 视觉有主题识别度，但不抢文字
+
+失败：
+
+> **Focused Composition Failed**
+
+## 12.4 Semantic Clarity
+
+- [ ] 主视觉 1–2 秒内可以理解
+- [ ] 抽象元素只做辅助，不承担主要主题语义
+- [ ] 不存在“设计师需要解释这是什么”的主体元素
+
+失败：
+
+> **Semantic Clarity Failed**
+
+## 12.5 Visual Asset Routing
+
+- [ ] 简单氛围 / 风景 / 金融几何优先使用 HTML-native SVG / CSS
+- [ ] 人物 / IP / 高复杂度 3D / 高质量品牌 KV 可升级为外部资产
+- [ ] 不为追求纯代码而牺牲视觉成熟度
+
+失败：
+
+> **Asset Routing Failed**
+
+## 12.6 HTML Integration Gate
+
+- [ ] HTML 是最终交付物
+- [ ] Hero / KV / 插画 / SVG / 图表均已集成回完整页面
+- [ ] 不把独立图片当作页面设计最终结果
+- [ ] 页面可直接预览
+- [ ] 业务内容 / 数据 / CTA / 合规信息未被视觉层修改
+
+失败：
+
+> **HTML Integration Failed**

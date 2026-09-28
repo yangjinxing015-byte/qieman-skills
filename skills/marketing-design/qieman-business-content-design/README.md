@@ -2,27 +2,28 @@
 
 且慢通用业务内容设计 Skill。
 
-## V10 Framework-Locked Redesign
+## V10.1 Source-Aware + Chart Delegation
 
-本版本针对真实生产流程调整：
+本版本面向真实生产流程：输入可能是 PDF / Word / PRD / 原型 / 已确认业务 HTML / AI 加工 HTML。
 
-顾问、市场、内容、产品运营等团队提供的需求稿通常已经是 HTML，
-其**内容、框架、模块顺序与业务逻辑已经确认**。
-
-因此默认生产模式不再是“重新做信息架构”，而是：
+Skill 不再按文件格式机械判断，而是先识别输入身份：
 
 ```text
-业务 HTML
+需求资料
 ↓
-锁定 Content + Framework
+Source Authenticity Gate
 ↓
-识别页面目标
+自动判断 requirement-only / framework-locked-redesign / visual-continuation
 ↓
-建立整页 Visual Strategy
+Foundation Preflight
 ↓
-保持模块顺序与业务逻辑
+Business Content + Marketing Visual
 ↓
-重做每个模块的视觉表达
+命中真实定量数据 → qieman-chart-design
+↓
+Domain Skill（按需）
+↓
+Final Gate
 ↓
 输出成熟移动端 HTML
 ```
@@ -59,10 +60,18 @@
 > **框架锁定，视觉自由。**
 
 ### `requirement-only`
-仅用于 PRD、粗线框或用户明确允许结构重组的任务。
+用于 PDF / Word / PRD / 内容稿 / 粗线框 / 未确认结构，以及仅用于承载业务需求的 AI 加工 HTML。
+
+此模式锁定业务事实、数据、结论与合规内容，但允许重建页面 IA、模块组织与可视化表达。
 
 ### `visual-continuation`
 用于用户已经确认设计后，只做局部迭代。
+
+## 数据可视化路由
+
+- 收益、回撤、时间序列、比例、比较、分布、相关性等真实定量数据 → 优先调用 `qieman-chart-design`；
+- 杠铃策略、业务关系、概念模型、机制示意 → 由 Business Content + Marketing Visual 负责；
+- 只有静态图、没有原始序列时，不推测重绘。可保留原图作为数据证据，或提示补充原始数据。
 
 ## 通用成熟设计目标
 
@@ -121,15 +130,15 @@
 
 ```text
 调用 qieman-business-content-design，
-根据附件重新设计业务页面。
-内容、框架、模块顺序及业务逻辑保持不变，只重新设计视觉表达。
-根据页面业务目标自动选择合适的视觉方式，输出完整移动端 HTML。
+基于上传的需求资料重新设计为移动端 H5。
+自动识别资料类型并采用对应的内容 / 框架锁定策略，不照搬已有视觉。
+调用最新 qieman-marketing-visual-design 自主判断视觉路线与页面成熟度；
+涉及真实定量数据可视化时，调用当前 qieman-chart-design。
+不修改原业务数据、核心结论与合规内容，输出完整可预览移动端 HTML。
 ```
 
-上下文明确时：
+已确认业务 HTML 且框架必须保持时，可明确补充：
 
 ```text
-调用 qieman-business-content-design，
-根据附件重新设计。
-内容和框架不变，视觉重做，输出 HTML。
+内容、框架、模块顺序及业务逻辑保持不变，只重新设计视觉表达。
 ```
