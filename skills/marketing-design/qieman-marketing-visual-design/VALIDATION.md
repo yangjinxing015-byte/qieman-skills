@@ -520,3 +520,49 @@ Next Test:
 失败：
 
 > **HTML Integration Failed**
+
+---
+
+# 15. Asset / Reference Regression Gate
+
+## 15.1 Asset Discovery
+
+- [ ] 生成前检查 Foundation 公共资产
+- [ ] 检查 Marketing Visual 自有 assets
+- [ ] 命中垂类时检查 Domain Skill assets
+- [ ] 已确认资产优先于随机重新生成
+
+失败：
+
+> **Asset Discovery Failed**
+
+## 15.2 Asset Ownership
+
+- [ ] 未重复复制 Foundation Logo / Token / 公共品牌资产
+- [ ] Insurance / VIP / IP / Advisor 专项素材没有误放到 Marketing Visual
+- [ ] Marketing Visual 只维护通用营销视觉资产
+
+失败：
+
+> **Asset Ownership Failed**
+
+## 15.3 Reference Separation
+
+- [ ] references 只用于方向判断
+- [ ] 未机械复制参考图
+- [ ] 未把参考图直接当作最终业务资产
+- [ ] Theme Routing 仍基于当前业务语义重新执行
+
+失败：
+
+> **Reference Separation Failed**
+
+## 15.4 Anti-template
+
+- [ ] assets 未被当作固定 Hero 模板库
+- [ ] 复用资产后构图仍基于当前业务重新设计
+- [ ] 不同业务不会因为共用资产而趋同
+
+失败：
+
+> **Asset Template Regression Failed**

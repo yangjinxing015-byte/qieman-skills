@@ -67,10 +67,72 @@ qieman-financial-compliance-guidelines
 
 ```text
 qieman-marketing-visual-design/
+├── assets/
+│   ├── hero/
+│   ├── illustration/
+│   ├── background/
+│   ├── decorative/
+│   └── examples/
+├── references/
+│   ├── hero/
+│   ├── landscape/
+│   └── examples/
 ├── SKILL.md
 ├── VALIDATION.md
 └── README.md
 ```
+
+
+## Assets / References 入口
+
+### `assets/`
+
+放置**可被页面实际消费**的营销视觉资产，例如：
+
+- Hero / KV 视觉资产
+- 营销插画
+- 背景图
+- 装饰 SVG / PNG / WebP
+- 已确认可复用的视觉资产
+
+原则：
+
+- 资产必须服务于当前页面的 Theme Routing；
+- 不把资产目录当作固定模板库；
+- 资产可复用，但页面构图与色彩仍需根据当前业务重新路由；
+- 品牌基础 Logo / Token / 通用品牌真源继续引用 Foundation，不在本 Skill 重复保存；
+- 保险 / VIP / IP 等垂类专属资产优先由对应 Domain Skill 提供。
+
+### `references/`
+
+放置**只用于理解视觉方向**的参考资料，例如：
+
+- Hero 构图参考
+- 风景氛围参考
+- 视觉成熟度案例
+- 竞品 / 灵感截图
+- Good / Bad case
+
+原则：
+
+> `references` 用于学习方向，不代表可直接照搬或嵌入最终页面。
+
+### Asset Ownership
+
+```text
+Foundation 品牌公共资产
+→ foundation/*/assets
+
+Marketing 通用营销视觉资产
+→ qieman-marketing-visual-design/assets
+
+Insurance / VIP / IP 专项资产
+→ 对应 Domain Skill / assets
+```
+
+> 继承公共真源，不复制；专项资产跟随所属 Skill，不跨目录重复维护。
+
+---
 
 ### `SKILL.md`
 

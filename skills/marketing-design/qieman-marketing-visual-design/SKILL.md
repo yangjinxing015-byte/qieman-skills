@@ -1733,3 +1733,138 @@ FAIL / Rework
 
 同样不得作为跨页面固定模板复用。
 
+---
+
+# 47. Asset Discovery & Ownership Contract｜2026-09-29
+
+> 本节补充 Marketing Visual 的素材入口与调用顺序。其优先级高于旧版“直接生图”描述，但不改变既有业务边界。
+
+## 47.1 生成前先查素材
+
+在生成 Hero / KV / Illustration 前，先判断是否已有可用资产。
+
+检查顺序：
+
+```text
+1. Foundation 公共品牌资产
+2. 当前 qieman-marketing-visual-design/assets
+3. 当前业务命中的 Domain Skill / assets
+4. 用户上传或已确认资产
+5. HTML-native SVG / CSS 生成
+6. 需要更高完成度时再生成新的独立视觉资产
+```
+
+不得因为“可以生成”就忽略已有的正确资产。
+
+---
+
+## 47.2 `assets/` 的职责
+
+`assets/` 只放可被页面实际使用的营销视觉资源：
+
+- Hero / KV
+- Illustration
+- Background
+- Decorative asset
+- 已确认可复用资产
+
+资产不是模板。
+
+即使复用同一资产，也必须根据当前页面重新判断：
+
+- Theme Color Routing
+- Composition
+- Scale
+- Crop
+- Text Protection
+- Background Continuity
+- First Surface Relationship
+
+> **Asset reuse ≠ Layout reuse.**
+
+---
+
+## 47.3 `references/` 的职责
+
+`references/` 仅用于：
+
+- 学习视觉方向
+- 判断成熟度
+- 理解构图
+- 理解材质 / 光影 / 色彩关系
+- Good / Bad case 对比
+
+不得默认：
+
+- 直接复制参考图构图
+- 直接复用参考图业务元素
+- 把参考图作为最终页面资产
+- 因为参考图存在而跳过 Theme Routing
+
+> **Reference informs design; reference is not the design.**
+
+---
+
+## 47.4 Asset Ownership
+
+公共品牌资产由 Foundation 维护真源。
+
+Marketing Visual 不重复复制：
+
+- Logo
+- 品牌基础色
+- Foundation Token
+- Foundation 通用品牌资产
+
+垂类专项资产优先由对应 Domain Skill 维护：
+
+```text
+Insurance → qieman-insurance-design/assets
+VIP → qieman-vip-design/assets
+IP → qieman-ip-visual-design/assets
+Advisor → qieman-vip-advisor-visual-design/assets
+```
+
+Marketing Visual 只维护**通用营销视觉能力需要的资产**。
+
+---
+
+## 47.5 HTML Integration
+
+无论视觉来自：
+
+- `assets/`
+- Domain Skill
+- 用户上传
+- SVG / CSS
+- 新生成图片
+
+最终业务 H5 的交付仍然是：
+
+> **完整可预览 HTML**
+
+视觉资产必须：
+
+- 被正确嵌入或引用进页面；
+- 与 Hero / First Surface 自然衔接；
+- 不单独作为业务页面的最终交付；
+- 不改变被锁定的业务文案、数据、CTA、模块结构和合规信息。
+
+---
+
+## 47.6 Anti-template Guard
+
+禁止把 `assets/` 演变成：
+
+```text
+Hero模板A
+Hero模板B
+Hero模板C
+```
+
+判断标准：
+
+- 资产可以复用；
+- 视觉语法可以继承；
+- 页面主题必须重新路由；
+- 不同业务不能因为用了同一资产库而变成同一种页面。
