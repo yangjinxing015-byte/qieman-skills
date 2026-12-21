@@ -1,0 +1,186 @@
+# L1 增量 token。颜色 / 字号 / 圆角凡与 L0 同名，一律用 L0，禁止在此重复。
+# 继承：同目录 tokens.yaml（qieman-ui-design L0）
+#
+# 旧名 → L0（禁止再用旧名）：
+#   ink-title / ink-body     → colors.text-primary
+#   ink-secondary             → colors.text-secondary
+#   ink-tertiary              → colors.text-tertiary
+#   ink-disabled              → colors.text-disabled
+#   brand-primary-hover       → colors.brand-primary-pressed
+#   brand-primary-soft/pale  → colors.brand-primary-faded
+#   caution-red              → colors.semantic-error
+#   warning-orange           → colors.semantic-warning
+#   success-teal             → colors.semantic-success
+#   typography.title         → typography.title-lg（24px，弹窗标题居中）
+#   typography.body          → typography.body-sm（15px，左对齐）
+#   typography.helper        → typography.micro-legal
+#   typography.button-primary → typography.button
+#   typography.metric        → typography.number-md
+# 字号一律 px，禁止 pt。可读文字不得低于 11px。
+
+colors:
+  page-mask: "rgba(15, 37, 64, 0.42)"
+  card-subtle: "rgba(255, 255, 255, 0.72)"
+  divider-soft: "rgba(27, 136, 238, 0.10)"
+  theme-orange-accent: "#F5A623"
+  theme-purple-accent: "#6D72E8"
+  blue-gradient-start: "#C7E3FF"
+  blue-gradient-end: "#F0F6FF"
+  yellow-gradient-start: "#FFF1D4"
+  yellow-gradient-end: "#FEF4FC"
+  purple-gradient-start: "#DFE1FF"
+  purple-gradient-end: "#F1F2FB"
+  red-gradient-start: "#FFEBE1"
+  red-gradient-end: "#FEF4FC"
+  orange-gradient-start: "#FFE5D2"
+  orange-gradient-end: "#FFF6F0"
+
+typography:
+  body-strong:
+    fontFamily: "PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif"
+    fontSize: 15px
+    fontWeight: 600
+    lineHeight: 1.42
+    letterSpacing: 0
+  helper-strong:
+    fontFamily: "PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif"
+    fontSize: 11px
+    fontWeight: 600
+    lineHeight: 1.42
+    letterSpacing: 0
+
+rounded:
+  sheet-top: 24px   # 同 L0 rounded.xl；仅顶部两角
+
+spacing:
+  modal-padding-x: 24px
+  modal-padding-top: 28px
+  modal-padding-bottom: 20px
+  content-gap: 16px
+  button-gap: 10px
+  title-gap: 20px
+
+canvas:
+  appWidth: 375px
+  appHeight: 812px
+  modalPlacement: bottom
+  modalWidth: 100%
+  modalMaxHeight: "min(88vh, 680px)"
+  modalHeight: auto
+  safeBottom: "calc(20px + env(safe-area-inset-bottom, 0px))"
+  sheetRadiusTop: "{rounded.sheet-top}"
+
+backgroundThemes:
+  blue:
+    name: 稳健陪伴 / 专业建议 / 长期持有
+    gradient: "linear-gradient(180deg, {colors.blue-gradient-start} 0%, {colors.blue-gradient-end} 100%)"
+    start: "{colors.blue-gradient-start}"
+    end: "{colors.blue-gradient-end}"
+    accent: "{colors.brand-primary}"
+  yellow:
+    name: 权益提醒 / 服务价值 / 礼遇提示
+    gradient: "linear-gradient(180deg, {colors.yellow-gradient-start} 0%, {colors.yellow-gradient-end} 100%)"
+    start: "{colors.yellow-gradient-start}"
+    end: "{colors.yellow-gradient-end}"
+    accent: "{colors.semantic-warning}"
+  purple:
+    name: 情绪安抚 / 波动陪伴 / 智能分析
+    gradient: "linear-gradient(180deg, {colors.purple-gradient-start} 0%, {colors.purple-gradient-end} 100%)"
+    start: "{colors.purple-gradient-start}"
+    end: "{colors.purple-gradient-end}"
+    accent: "{colors.theme-purple-accent}"
+  red:
+    name: 回撤提醒 / 亏损确认 / 风险提示
+    gradient: "linear-gradient(180deg, {colors.red-gradient-start} 0%, {colors.red-gradient-end} 100%)"
+    start: "{colors.red-gradient-start}"
+    end: "{colors.red-gradient-end}"
+    accent: "{colors.semantic-error}"
+  orange:
+    name: 费用提示 / 赎回影响 / 机会成本
+    gradient: "linear-gradient(180deg, {colors.orange-gradient-start} 0%, {colors.orange-gradient-end} 100%)"
+    start: "{colors.orange-gradient-start}"
+    end: "{colors.orange-gradient-end}"
+    accent: "{colors.theme-orange-accent}"
+
+shadow:
+  modal: "0 -8px 32px rgba(27, 78, 140, 0.12)"
+  object: "0 12px 32px rgba(27, 136, 238, 0.14)"
+
+components:
+  app-shell:
+    width: "{canvas.appWidth}"
+    minHeight: "{canvas.appHeight}"
+    backgroundColor: "{colors.surface-page}"
+    position: relative
+    overflow: hidden
+  modal-mask:
+    position: fixed
+    inset: 0
+    backgroundColor: "{colors.page-mask}"
+    display: flex
+    alignItems: flex-end
+    justifyContent: center
+  retention-modal:
+    width: "{canvas.modalWidth}"
+    maxHeight: "{canvas.modalMaxHeight}"
+    height: auto
+    overflow: auto
+    background: "{backgroundThemes.blue.gradient}"
+    rounded: "{canvas.sheetRadiusTop} {canvas.sheetRadiusTop} 0 0"
+    padding: "{spacing.modal-padding-top} {spacing.modal-padding-x} {canvas.safeBottom}"
+    shadow: "{shadow.modal}"
+  hero-visual:
+    width: 100%
+    height: 118px
+    marginBottom: "{spacing.md}"
+    objectFit: contain
+    shadow: "{shadow.object}"
+  modal-title:
+    typography: "{typography.title-lg}"
+    textColor: "{colors.text-primary}"
+    textAlign: center
+    marginBottom: "{spacing.title-gap}"
+  modal-body:
+    typography: "{typography.body-sm}"
+    textColor: "{colors.text-primary}"
+    textAlign: left
+    marginBottom: "{spacing.content-gap}"
+  insight-card:
+    backgroundColor: "{colors.card-subtle}"
+    border: none
+    rounded: "{rounded.lg}"
+    padding: "{spacing.md}"
+    marginTop: "{spacing.md}"
+  evidence-row:
+    display: flex
+    alignItems: center
+    gap: "{spacing.sm}"
+    padding: "10px 0"
+    border: none
+  metric-card:
+    backgroundColor: "{colors.card-subtle}"
+    border: none
+    rounded: "{rounded.lg}"
+    padding: "14px 12px"
+    textAlign: center
+  primary-button:
+    height: 48px
+    backgroundColor: "{colors.brand-primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    border: none
+    width: 100%
+  secondary-button:
+    height: 44px
+    backgroundColor: transparent
+    textColor: "{colors.text-secondary}"
+    typography: "{typography.body-sm}"
+    rounded: "{rounded.pill}"
+    border: none
+    width: 100%
+  helper-note:
+    typography: "{typography.micro-legal}"
+    textColor: "{colors.text-tertiary}"
+    textAlign: left
+    marginTop: "{spacing.sm}"

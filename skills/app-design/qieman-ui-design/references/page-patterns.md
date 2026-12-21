@@ -1,6 +1,6 @@
-# App 页面 Pattern（L0）
+# App / PC 页面 Pattern（L0）
 
-只覆盖标准 App 页。营销长 H5 → `qieman-h5-design`；财富报告 / PPT → `report-design`。
+App 标准页与 PC 产品页。营销长 H5 → `qieman-h5-design`；财富报告 / PPT → `report-design`。画布尺寸见 [`canvas.md`](canvas.md)。
 
 圈子 / 信息流优先对照 [`../assets/prototypes/circle-siyuan-feed.html`](../assets/prototypes/circle-siyuan-feed.html)，不要从空白 HTML 起稿。
 
@@ -17,6 +17,7 @@
 
 - 指标卡一组不超过 4 个。
 - 图表与表格分层，避免同时抢视线。
+- **PC**：用 `pc-shell.html`；指标 4 列；主区 8+4 分栏；顶栏导航，无 App 底栏。
 
 ## List / Form（列表与表单）
 
@@ -30,6 +31,6 @@
 | 用户要的 | 叠加 |
 |---|---|
 | 策略介绍 H5 / 优惠券活动长页 | L0 + `qieman-h5-design` |
-| 家庭财富报告 / 报告书 | L0 + `qieman-ppt-design` + `qieman-report-swipe-design` |
-| 卖出挽留弹窗 | L0 + `qieman-sell-popup-design` |
+| 家庭财富报告 / 报告书 | L0 + `ppt-design` + `qieman-report-swipe-design` |
+| 卖出挽留弹窗 | 本 skill 的 [`sell-popup.md`](sell-popup.md) |
 | 独立图表 / 仪表板可视化 | L0 + `qieman-chart-design` |

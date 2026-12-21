@@ -23,7 +23,8 @@ Marketing Design（本应用线）
     ├── qieman-insurance-design
     ├── qieman-vip-design
     ├── qieman-vip-advisor-visual-design
-    └── qieman-ip-visual-design
+    ├── qieman-ip-visual-design
+    └── qieman-performance-ad-design
 ```
 
 核心原则：
@@ -106,6 +107,10 @@ VIP 顾问视觉专项：高净值顾问运营、私域传播、顾问营销物�
 
 IP 专项：小顾 IP 比例、动作、资产与视觉使用规则。
 
+### `qieman-performance-ad-design`
+
+效果广告投放专项：信息流与广点通素材的主视觉、文案合成与验收。
+
 Domain Skill 只补充垂类差异，不重复定义 Foundation。
 
 ---
@@ -124,6 +129,9 @@ VIP 顾问运营 / 高客私域传播 / 顾问营销物料
 
 小顾 IP / IP 场景 / IP 资产视觉
 → qieman-ip-visual-design
+
+信息流投放 / 广点通素材 / 效果广告
+→ qieman-performance-ad-design
 ```
 
 如果一个业务页面同时需要通用页面编排与专项视觉，则由 `qieman-business-content-design` 锁定业务框架，`qieman-marketing-visual-design` 提供通用视觉成熟度，再按需叠加对应 Domain Skill。
@@ -165,7 +173,8 @@ marketing-design/
 ├── qieman-insurance-design/
 ├── qieman-vip-design/
 ├── qieman-vip-advisor-visual-design/
-└── qieman-ip-visual-design/
+├── qieman-ip-visual-design/
+└── qieman-performance-ad-design/
 ```
 
 ---
@@ -180,6 +189,7 @@ marketing-design/
 - VIP 专项
 - VIP 顾问视觉专项
 - IP 专项
+- 效果广告投放专项
 
 ### 不应在本应用线修改
 

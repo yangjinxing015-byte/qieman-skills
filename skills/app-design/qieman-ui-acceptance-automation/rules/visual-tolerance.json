@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.1",
+  "status": "exact_match_no_default_tolerance",
+  "parameter_tolerance_px": 0,
+  "pass_condition": "Figma property value and the bound design token must match exactly",
+  "screenshot_role": "Evidence for layout, graphics, and rendered presentation. Visual similarity never passes a parameter mismatch.",
+  "compare_only_when": ["same_viewport", "same_state", "same_content_data", "same_scroll_position"],
+  "retired_v1_defaults": {
+    "spacing_tolerance_px": 2,
+    "pixel_channel_tolerance": 36,
+    "max_pixel_difference_ratio": 0.18
+  },
+  "screenshot_candidate_channel_tolerance": 36,
+  "screenshot_candidate_difference_ratio": 0.18,
+  "note": "V01–V10 do not use a default ±2px or color-channel waiver. The screenshot fields only mark a candidate image difference. They do not pass or fail a design parameter."
+}

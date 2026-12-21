@@ -1,6 +1,7 @@
 ---
 name: qieman-chart-design
 layer: L2
+version: 1.1.1
 license: Complete terms in LICENSE.txt
 description: >-
   且慢 App 图表 UI 组件（L2，extends qieman-ui-design）。按 Figma Qieman Design Charts
@@ -26,7 +27,9 @@ extends: qieman-ui-design
 | **复制壳** | [`assets/templates/chart-card.html`](assets/templates/chart-card.html) |
 | **设计稿** | [Qieman Design Charts](https://www.figma.com/design/e0e7HneAYwkFrP0efHp2gj/%F0%9F%8C%9F-Qieman-Design-Charts?node-id=16-120452) |
 | **图表色** | [Figma 7、chart 图表色](https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/%F0%9F%8C%9FQieman-Design-Mobile?node-id=29238-3379) · [`references/tokens.yaml`](references/tokens.yaml) · [`html/color-preview.html`](html/color-preview.html) |
-| **更新日期** | 2026-09-15 |
+| **版本** | `1.1.1` |
+| **更新日期** | 2026-12-15 |
+| **迭代说明** | [`references/changelog.md`](references/changelog.md) |
 
 ## 调用
 
@@ -143,5 +146,6 @@ QiemanChart.render(document.getElementById("drawdown"), {
 | 复制壳 | `assets/templates/chart-card.html` |
 | 系列色 / 预览 | `references/tokens.yaml` · `references/color-palettes.md` · `html/color-preview.html` |
 | 静态 PNG / 科研图（用户明确要求） | `references/matplotlib-guide.md` |
+| 对比历史包改了什么 | [`references/changelog.md`](references/changelog.md) |
 
 旧 Chart.js / Plotly / D3 指南仅作非 App 输出后备，**App 页不要用**。

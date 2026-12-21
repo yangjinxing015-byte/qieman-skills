@@ -39,42 +39,42 @@ colors:
 
 typography:
   chart-title:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 15px
     fontWeight: 500
     lineHeight: 1.5
   chart-legend:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 13px
     fontWeight: 400
     lineHeight: 1.2
   chart-label:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 13px
     fontWeight: 500
     lineHeight: 1.2
   chart-label-sm:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 12px
     fontWeight: 500
     lineHeight: 20px
   chart-axis:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 11px
     fontWeight: 400
     lineHeight: 1.7
   chart-tab:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1
   scale-value:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 13px
     fontWeight: 600
     lineHeight: 1.2
   pie-title:
-    fontFamily: "PingFang SC, MiSans, system-ui, -apple-system, sans-serif"
+    fontFamily: "PingFang SC, Microsoft YaHei, system-ui, -apple-system, sans-serif"
     fontSize: 17px
     fontWeight: 500
     lineHeight: 1

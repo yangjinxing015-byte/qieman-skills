@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>持仓分析报告 · UI 还原度走查</title>
+<style>
+:root{
+  --ink:#1A1F2C;--text:#333;--muted:#6B7280;--line:#E6E8EE;
+  --bg:#F4F6F9;--card:#fff;--p0:#D92D20;--p0bg:#FEF3F2;
+  --p1:#DC6803;--p1bg:#FFFAEB;--p2:#1570EF;--p2bg:#EFF8FF;
+  --ok:#079455;--okbg:#ECFDF3;--fig:#1B88EE;--dev:#7A5AF8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","SF Pro Display",-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+a{color:inherit}
+.shell{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.nav{position:sticky;top:0;height:100vh;overflow:auto;background:#111827;color:#E5E7EB;padding:22px 16px}
+.nav h1{font-size:15px;font-weight:700;color:#fff;letter-spacing:.2px;margin-bottom:4px}
+.nav .sub{font-size:11px;color:#9CA3AF;margin-bottom:18px;line-height:1.5}
+.nav a{display:block;padding:6px 10px;border-radius:6px;font-size:12.5px;text-decoration:none;color:#D1D5DB}
+.nav a:hover,.nav a:focus{background:#1F2937;color:#fff}
+.nav .lv{font-size:10px;letter-spacing:1px;color:#6B7280;margin:14px 10px 6px;text-transform:uppercase}
+.main{padding:28px 36px 80px;max-width:1180px}
+.hero{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:22px}
+.hero h2{font-size:28px;font-weight:700;color:var(--ink);letter-spacing:.3px}
+.hero p{font-size:13px;color:var(--muted);margin-top:6px}
+.meta{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:12px;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:#4B5563}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0 28px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi.p0 b{color:var(--p0)}.kpi.p1 b{color:var(--p1)}.kpi.p2 b{color:var(--p2)}.kpi.ok b{color:var(--ok)}
+.sec{margin:36px 0 10px;padding-top:8px}
+.sec h3{font-size:20px;font-weight:700;color:var(--ink)}
+.sec .desc{font-size:13px;color:var(--muted);margin-top:4px}
+.issue{background:#fff;border:1px solid var(--line);border-radius:12px;margin:14px 0;overflow:hidden}
+.issue-hd{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;letter-spacing:.3px}
+.tag.p0{background:var(--p0bg);color:var(--p0)}
+.tag.p1{background:var(--p1bg);color:var(--p1)}
+.tag.p2{background:var(--p2bg);color:var(--p2)}
+.tag.ok{background:var(--okbg);color:var(--ok)}
+.issue-hd h4{font-size:15px;font-weight:650}
+.issue-hd .loc{margin-left:auto;font-size:12px;color:var(--muted)}
+.issue-bd{padding:16px 18px 18px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pane{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#FAFBFC}
+.pane-h{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;font-size:12px;font-weight:650;border-bottom:1px solid var(--line)}
+.pane-h.fig{background:#E8F3FF;color:#0B3A6E}
+.pane-h.dev{background:#F3EEFF;color:#4C1D95}
+.pane img{display:block;width:100%;height:auto;background:#fff}
+.pane-body{padding:12px 14px;font-size:13px}
+.marks{margin:12px 0 0;display:grid;gap:8px}
+.mark{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;font-size:13px}
+.dot{width:22px;height:22px;border-radius:50%;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.dot.p0{background:var(--p0)}.dot.p1{background:var(--p1)}.dot.p2{background:var(--p2)}
+.spec{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:12px}
+.spec th,.spec td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.spec th{background:#F7F8FA;font-weight:600;width:18%}
+.spec .bad{color:var(--p0);font-weight:600}
+.spec .good{color:var(--ok)}
+.spec code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;background:#F3F4F6;padding:1px 5px;border-radius:4px}
+.fix{margin-top:12px;padding:12px 14px;background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:8px;font-size:13px}
+.fix b{display:block;margin-bottom:4px;color:#0F172A}
+.wire{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+.a4{width:210px;height:297px;background:#fff;border:1px solid #D8DEE8;border-radius:4px;position:relative;overflow:hidden;box-shadow:0 4px 16px rgba(17,24,39,.06)}
+.a4 .miss{position:absolute;inset:18px;border:2px dashed var(--p0);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--p0);font-size:13px;font-weight:700;background:repeating-linear-gradient(45deg,#FEF3F2,#FEF3F2 8px,#fff 8px,#fff 16px)}
+.a4 .cap{position:absolute;left:10px;right:10px;bottom:8px;font-size:10px;color:#6B7280;text-align:center}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+.call{position:relative}
+.call img{display:block;width:100%}
+.pin{position:absolute;background:var(--p0);color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;box-shadow:0 2px 6px rgba(217,45,32,.35);white-space:nowrap}
+.oklist{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.oklist li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px}
+.oklist li::before{content:"✓ ";color:var(--ok);font-weight:700}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin:8px 0 0}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+@media(max-width:980px){
+  .shell{grid-template-columns:1fr}.nav{display:none}
+  .kpis,.compare,.oklist{grid-template-columns:1fr}
+  .main{padding:18px}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="nav">
+  <h1>UI 还原度走查</h1>
+  <div class="sub">设计稿 2026.8.11 · 100%<br>对照开发稿 report.html<br>走查日期 2026-09-01</div>
+  <div class="lv">总览</div>
+  <a href="#summary">结论与统计</a>
+  <a href="#scope">对照范围</a>
+  <div class="lv">P0 阻断</div>
+  <a href="#i-advisor">顾问介绍页缺失</a>
+  <a href="#i-chapter">章节扉页缺失</a>
+  <a href="#i-back">封底结构错误</a>
+  <div class="lv">P1 明显不一致</div>
+  <a href="#i-cover">封面文案 / 信息行</a>
+  <a href="#i-toc">目录页头与层级色</a>
+  <a href="#i-cash">资金流瀑布结构</a>
+  <a href="#i-donut">配置环图缺卡片</a>
+  <a href="#i-kpi">KPI 卡底色被覆盖</a>
+  <a href="#i-footer">页码字号与颜色</a>
+  <div class="lv">P2 细节</div>
+  <a href="#i-p2">其余细节项</a>
+  <div class="lv">已对齐</div>
+  <a href="#ok">可验收项</a>
+</aside>
+
+<main class="main">
+  <div class="hero" id="summary">
+    <div>
+      <h2>持仓分析报告 UI 还原度走查</h2>
+      <p>对照 Figma「2026.8.11 报告一｜持仓分析 pdf 设计稿 100%」与开发稿 <code>report.html</code>（刘先生实例，JS 分页后 46 页）。<br>
+      数据内容差异（客户名、账户名、数值）不记为 UI 问题；只标版式、组件、颜色、字号、缺失页。</p>
+    </div>
+    <div class="meta">
+      <span class="chip">设计 32P 组件</span>
+      <span class="chip">开发 46P（含分页）</span>
+      <span class="chip">A4 210×297mm</span>
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi p0"><b>3</b><span>P0 阻断 · 缺页 / 结构错</span></div>
+    <div class="kpi p1"><b>6</b><span>P1 明显不一致</span></div>
+    <div class="kpi p2"><b>7</b><span>P2 细节偏差</span></div>
+    <div class="kpi ok"><b>9</b><span>已对齐、可验收</span></div>
+    <div class="kpi"><b>16</b><span>需开发处理问题</span></div>
+  </div>
+
+  <section class="sec" id="scope">
+    <h3>怎么看这份报告</h3>
+    <p class="desc">每个问题都按「设计要什么 → 开发现在怎样 → 改哪里」写。红标必须先修，橙标影响观感，蓝标收口即可。</p>
+    <div class="legend">
+      <span><i class="sw" style="background:#D92D20"></i>P0 缺页 / 结构错，用户一眼能看出来</span>
+      <span><i class="sw" style="background:#DC6803"></i>P1 组件或文案与稿不一致</span>
+      <span><i class="sw" style="background:#1570EF"></i>P2 数值级偏差</span>
+    </div>
+  </section>
+
+  <!-- P0: advisor -->
+  <article class="issue" id="i-advisor">
+    <div class="issue-hd">
+      <span class="tag p0">P0</span>
+      <h4>顾问介绍页整页缺失</h4>
+      <span class="loc">设计 A4-68 · 开发无 #advisor-intro</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计稿 · 第 2 页（封面后）</div>
+          <div class="pane-body">
+            <div class="wire">
+              <div class="a4">
+                <div style="padding:28px 22px 0;font-size:15px;font-weight:700;letter-spacing:3px">顾问介绍</div>
+                <div style="margin:18px 16px;background:#fff;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.04);padding:12px;border:1px solid #EEF1F6">
+                  <div style="display:flex;gap:10px">
+                    <div style="width:58px;height:58px;background:#D9E7FF"></div>
+                    <div>
+                      <div style="font-size:12px;font-weight:700">李顾</div>
+                      <div style="font-size:9px;color:#666;margin-top:2px">盈米服务顾问｜资深理财师</div>
+                      <div style="font-size:8px;color:#888;margin-top:6px">广东｜广州<br>138****8826<br>执业编号 F226…</div>
+                    </div>
+                  </div>
+                  <div style="font-size:8px;color:#666;margin-top:10px;line-height:1.6">10年从业经验…简介正文</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:10px">
+                    <span style="background:#EEF5FF;border-radius:99px;font-size:7px;padding:2px 6px;color:#606060">资产配置规划</span>
+                    <span style="background:#EEF5FF;border-radius:99px;font-size:7px;padding:2px 6px;color:#606060">资产配置规划</span>
+                    <span style="background:#EEF5FF;border-radius:99px;font-size:7px;padding:2px 6px;color:#606060">资产配置规划</span>
+                  </div>
+                </div>
+                <div class="cap">整页渐变底 #F3F6FD→#FFF · 无页头页码</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发稿 · 不存在此页</div>
+          <div class="pane-body">
+            <div class="wire">
+              <div class="a4"><div class="miss">页面缺失</div><div class="cap">封面之后直接是目录</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="marks">
+        <div class="mark"><span class="dot p0">1</span><div>设计顺序：<b>封面 → 顾问介绍 → 目录 → 客户信息</b>。开发顺序：<b>封面 → 目录 → 客户信息</b>。</div></div>
+        <div class="mark"><span class="dot p0">2</span><div>CSS 已写好 <code>section#advisor-intro</code>（渐变底、无页头、照片 202.7px、标签胶囊），但 HTML <b>没有对应 section</b>。</div></div>
+        <div class="mark"><span class="dot p0">3</span><div>左侧导航仍渲染「顾问介绍」并指向 <code>#advisor-intro</code>，点击无跳转（死链）。</div></div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发</th></tr>
+        <tr><td>页面</td><td>A4-68 整页</td><td class="bad">DOM 不存在</td></tr>
+        <tr><td>背景</td><td>linear-gradient(180deg,#F3F6FD,#FFF)</td><td class="bad">—</td></tr>
+        <tr><td>页头 / 页码</td><td>都不放（设计注释已写）</td><td class="bad">页不存在</td></tr>
+        <tr><td>卡片</td><td>白卡 511×566pt，r=8pt，无描边</td><td class="bad">—</td></tr>
+        <tr><td>照片</td><td>152pt 方图，直角</td><td class="bad">—</td></tr>
+        <tr><td>标签</td><td>#EEF5FF 胶囊，13.3px/#606060</td><td class="bad">—</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        补 <code>&lt;section class="page" id="advisor-intro"&gt;</code>，插在 <code>#cover</code> 与 <code>#toc</code> 之间。样式不用新写，复用现有 <code>#advisor-intro</code> 规则。无顾问数据时也要出空态卡，不能整页删掉。侧栏链接才能生效。
+      </div>
+    </div>
+  </article>
+
+  <!-- P0: chapter -->
+  <article class="issue" id="i-chapter">
+    <div class="issue-hd">
+      <span class="tag p0">P0</span>
+      <h4>「分账户复盘」章节扉页缺失</h4>
+      <span class="loc">设计 A4-240 · 开发直接进入长盈结论</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计稿</div>
+          <div class="pane-body">
+            满版白底。左上 / 右下大面积低多边形装饰（与封面同源）。画面中部超大标题「分账户复盘」，无页头、无表格、无 KPI。这是章节隔断页，不是内容页。
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发稿</div>
+          <div class="pane-body">
+            分页后第 11 页直接是「分账户复盘：长盈」内容页（结论卡）。<code>.chapter-page</code> 选择器在 CSS 里有，HTML 未使用。
+          </div>
+        </div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发</th></tr>
+        <tr><td>页类型</td><td>章节扉页，只有大标题 + 装饰图</td><td class="bad">无此页</td></tr>
+        <tr><td>页头</td><td>无</td><td class="bad">被内容页页头代替</td></tr>
+        <tr><td>页码</td><td>设计序列里占一页</td><td class="bad">未占页，目录也无法点到扉页</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        在第一个分账户内容页前插入 <code>&lt;section class="page chapter-page no-pagenum"&gt;</code>，复用封底已有的 <code>.chapter-art--tl / --br</code> 装饰，中间放「分账户复盘」。若产品确认「实例报告可省略扉页」，需同步改设计稿，否则按稿补页。
+      </div>
+    </div>
+  </article>
+
+  <!-- P0: back -->
+  <article class="issue" id="i-back">
+    <div class="issue-hd">
+      <span class="tag p0">P0</span>
+      <h4>封底不是设计那一版</h4>
+      <span class="loc">设计 A4-187 · 开发 #back-cover</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计稿</div>
+          <div class="pane-body">
+            中央是<strong>与封面相同的满版低多边形图形</strong>。图形上方：且慢 logo。图形下方：口号「安放财富 · 静待花开」、<strong>www.qieman.com</strong>、底部 <strong>#349FFF→#AB9FF3 渐变线</strong>。
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发稿实拍</div>
+          <img src="dev/back.png" alt="开发封底"/>
+        </div>
+      </div>
+      <div class="marks">
+        <div class="mark"><span class="dot p0">1</span><div>装饰用了章节扉页的<strong>边角碎图</strong>，不是封面那张满版图形。</div></div>
+        <div class="mark"><span class="dot p0">2</span><div>缺少 <code>www.qieman.com</code>。</div></div>
+        <div class="mark"><span class="dot p0">3</span><div>缺少底部渐变线（封面 <code>.cf-rule</code> 那条）。</div></div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>主视觉</td><td>满版封面装饰图</td><td class="bad">左上紫 + 左下蓝角标</td></tr>
+        <tr><td>logo</td><td>居中且慢标</td><td class="good">有，居中</td></tr>
+        <tr><td>口号</td><td>Songti，字距打开</td><td>17.3px / 700 / ls 6px，接近</td></tr>
+        <tr><td>网址</td><td>www.qieman.com</td><td class="bad">无</td></tr>
+        <tr><td>底线</td><td>5pt 渐变 #349FFF→#AB9FF3</td><td class="bad">无</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        不要用 <code>.chapter-art--tl/--br</code>。把封面 <code>.cover-art</code> 同图放到封底中部（或按设计 y 定位）。在 slogan 下补网址，再复用 <code>.cf-rule</code> 渐变线。现有 DOM：
+        <code>#back-cover &gt; .back-cover-inner</code> 只剩 logo + slogan。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: cover -->
+  <article class="issue" id="i-cover">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>封面信息行文案、日期格式与设计不一致</h4>
+      <span class="loc">设计 A4-182 · 开发 #cover</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计稿</div>
+          <div class="pane-body">
+            客户<strong>名字</strong>：张先生<br>
+            顾问<strong>名字</strong>：李顾<br>
+            报告日期：<strong>2026年8月</strong>（年月，不是日）
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发稿实拍</div>
+          <div class="call">
+            <img src="dev/cover.png" alt="开发封面"/>
+            <span class="pin" style="left:8%;top:38%">1 少「名字」</span>
+            <span class="pin" style="left:8%;top:48%">2 日期写成 2026-09-01</span>
+          </div>
+        </div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>标题</td><td>宋体 Black 62pt / #37434E</td><td class="good">Songti SC 900 / 82.7px / rgb(55,67,78)</td></tr>
+        <tr><td>标题位置</td><td>x=45pt y=137.7pt</td><td class="good">top 183.7px（换算对齐）</td></tr>
+        <tr><td>信息行</td><td>宋体 14pt / #373737，竖条 1.5×14pt #4396E5</td><td class="good">18.7px / #373737，条 2×18.7px #4396E5</td></tr>
+        <tr><td>标签文案</td><td>客户名字 / 顾问名字</td><td class="bad">客户 / 顾问</td></tr>
+        <tr><td>日期</td><td>2026年8月</td><td class="bad">2026-09-01（ISO 日）</td></tr>
+        <tr><td>口号</td><td>安放财富·静待花开（中点两侧无空格）</td><td>安放财富 · 静待花开</td></tr>
+        <tr><td>装饰图</td><td>595×446pt @ y=318.7pt</td><td class="good">宽满版，top 425px</td></tr>
+        <tr><td>底栏</td><td>10pt 字距 2.5，底渐变线</td><td class="good">13.3px / ls 3.34px，有 .cf-rule</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        改 <code>.cover-info-row .label</code> 文案为「客户名字：」「顾问名字：」。日期格式改 <code>YYYY年M月</code>，不要 <code>YYYY-MM-DD</code>。口号去掉中点两侧空格。字号定位已对齐，不必动 CSS。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: toc -->
+  <article class="issue" id="i-toc">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>目录页头左侧为空；三级条目颜色偏灰</h4>
+      <span class="loc">设计 A4-239 · 开发 #toc</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计稿</div>
+          <div class="pane-body">
+            页头左侧是渐变字「<b>持仓分析报告</b>」，右侧且慢 logo，底下一条蓝紫渐变细线。<br>
+            一级序号蓝色、标题 #333。二/三级同样 #333。点线引导 + 两位页码。
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发稿实拍</div>
+          <img src="dev/toc.png" alt="开发目录"/>
+        </div>
+      </div>
+      <div class="marks">
+        <div class="mark"><span class="dot p1">1</span><div><code>#toc .ph-chapter</code> 是空字符串。页头只剩右侧 logo 和细线，左侧空白。</div></div>
+        <div class="mark"><span class="dot p1">2</span><div>三级 <code>.toc-item</code> 颜色是 <code>#4A5568</code>（旧 --text-2），设计是 <code>#333</code>。</div></div>
+        <div class="mark"><span class="dot p2">3</span><div>设计右下角有低多边形装饰，开发没有。目录页码已由 JS 回填（01/02/03…），这项是对的。</div></div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>页头左文案</td><td>持仓分析报告</td><td class="bad">空</td></tr>
+        <tr><td>大标题「目录」</td><td>24pt / 600 / #333</td><td class="good">32px / 600 / #333</td></tr>
+        <tr><td>一级序号</td><td>#1B88EE 600</td><td class="good">15.2px / 600 / rgb(27,136,238)</td></tr>
+        <tr><td>一/二级字色</td><td>#333</td><td class="good">#333</td></tr>
+        <tr><td>三级字色</td><td>#333</td><td class="bad">#4A5568</td></tr>
+        <tr><td>页码</td><td>两位数字</td><td class="good">JS 分页后已写入</td></tr>
+        <tr><td>页码（本页）</td><td>顾问/目录不放页码</td><td class="good">目录无页码</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        <code>#toc .ph-chapter</code> 写成「持仓分析报告」。<br>
+        CSS：<code>.toc-cols .toc-item{color:var(--v3-text)}</code> 覆盖旧的 <code>var(--text-2)</code>。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: cash -->
+  <article class="issue" id="i-cash">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>资金流瀑布图结构与设计不是同一套</h4>
+      <span class="loc">设计 A4-193 / A4-241 · 开发「资金流动」页</span>
+    </div>
+    <div class="issue-bd">
+      <div class="compare">
+        <div class="pane">
+          <div class="pane-h fig">设计 · 5 步瀑布</div>
+          <div class="pane-body">
+            <b>期初资产</b> → <b>资金流入</b>（柱内分段：充值 / 转入 / 跟车 / 定投）→ <b>资金流出</b>（取现 / 转出）→ <b>期间收益</b> → <b>期末资产</b>（蓝底白字）。<br><br>
+            流入柱是堆叠分类，不是「转入」单列。没有「净投入」「其它」独立柱。
+          </div>
+        </div>
+        <div class="pane">
+          <div class="pane-h dev">开发 · 7 步瀑布</div>
+          <div class="pane-body">
+            实测标签：<b>期初资产 → 资金转入 → 资金转出 → 净投入 → 期间收益 → 其它 → 期末资产</b>。<br><br>
+            表格行也按这 7 项拆。产品口径可能对，但<strong>视觉结构与设计稿不一致</strong>。
+          </div>
+        </div>
+      </div>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发</th></tr>
+        <tr><td>步数</td><td>5</td><td class="bad">7</td></tr>
+        <tr><td>流入</td><td>「资金流入」+ 分类堆叠</td><td class="bad">只有「资金转入」</td></tr>
+        <tr><td>流出</td><td>「资金流出」+ 分类堆叠</td><td class="bad">只有「资金转出」</td></tr>
+        <tr><td>净投入 / 其它</td><td>不单独成柱</td><td class="bad">各占一柱</td></tr>
+        <tr><td>期末柱</td><td>蓝底白字</td><td class="good">.cf-wf-card.is-end 保留白字</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        与设计对齐：瀑布只保留 5 柱；转入/跟车/定投/充值堆进「资金流入」；取现/转出堆进「资金流出」。净投入、其它放到表格备注，不要做成柱。若产品坚持 7 柱，需要回设计出一版新稿，不能一边按 5 柱验收。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: donut -->
+  <article class="issue" id="i-donut">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>配置结构三环图缺少设计的描边卡片</h4>
+      <span class="loc">设计 A4-190 · 开发「配置结构」</span>
+    </div>
+    <div class="issue-bd">
+      <p class="note">设计：三个环各在一张白卡里，卡尺寸约 170.8×256.6pt，描边 <code>#E6E6E6 0.5pt</code>，圆角 8pt，卡间距 9.9pt。申万行业区同样是描边白卡，不是一条顶部分割线。</p>
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>.donut-cell 背景</td><td>#FFF</td><td class="bad">transparent</td></tr>
+        <tr><td>描边</td><td>#E6E6E6 0.5pt</td><td class="bad">无</td></tr>
+        <tr><td>圆角</td><td>8pt</td><td class="bad">0</td></tr>
+        <tr><td>间隔</td><td>卡片间距</td><td>用伪元素竖线 <code>::before</code> 代替</td></tr>
+        <tr><td>行业区</td><td>白卡 + 描边</td><td>仅 <code>border-top:#E6E6E6</code></td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        现有 CSS 后写把边框清掉了（<code>.donut-cell{border:none}</code>）。改回：
+        <code>.donut-cell{background:#fff;border:0.67px solid #E6E6E6;border-radius:10.7px;padding:12px}</code>，去掉 <code>::before</code> 竖线。
+        <code>.industry-section</code> 同样加白底描边，去掉只留顶线的写法。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: kpi -->
+  <article class="issue" id="i-kpi">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>KPI 卡底色被更高优先级规则盖成 #F7F8FA</h4>
+      <span class="loc">持仓概览 / 目标与压力测试</span>
+    </div>
+    <div class="issue-bd">
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>底色</td><td>#F9FAFB</td><td class="bad">#F7F8FA</td></tr>
+        <tr><td>描边</td><td>无</td><td class="good">无</td></tr>
+        <tr><td>圆角</td><td>6pt → 8px</td><td class="good">8px</td></tr>
+        <tr><td>尺寸</td><td>128.8×53pt ≈ 172×71px</td><td class="good">172×71</td></tr>
+        <tr><td>正收益色</td><td>#FA440C</td><td class="good">.val.up 已用</td></tr>
+      </table>
+      <div class="fix">
+        <b>怎么改</b>
+        冲突来源：<code>.kpi-card,.kpi-row&gt;div{background:#F7F8FA}</code>（2 类）压过后面的 <code>.kpi-box{background:#F9FAFB}</code>（1 类）。<br>
+        把覆盖规则改成 <code>.kpi-row&gt;.kpi-box{background:#F9FAFB}</code>，或删掉旧的 #F7F8FA。
+      </div>
+    </div>
+  </article>
+
+  <!-- P1: footer -->
+  <article class="issue" id="i-footer">
+    <div class="issue-hd">
+      <span class="tag p1">P1</span>
+      <h4>内容页页码比设计更粗、更黑</h4>
+      <span class="loc">所有带页码内容页</span>
+    </div>
+    <div class="issue-bd">
+      <table class="spec">
+        <tr><th>项</th><th>设计</th><th>开发实测</th></tr>
+        <tr><td>格式</td><td>04 / 32（空格斜杠）</td><td class="good">01 / 43</td></tr>
+        <tr><td>位置</td><td>右下</td><td class="good">flex-end</td></tr>
+        <tr><td>字号</td><td>约 10pt / 常规</td><td class="bad">12px / 600</td></tr>
+        <tr><td>颜色</td><td>浅灰 #999 附近</td><td class="bad">#5C5C5C</td></tr>
+      </table>
+      <p class="note">文件里 <code>.page-footer</code> 写了 10.5px / #8B93A5，但真正生效的是更早的 <code>.footer-page{font-size:12px;font-weight:600;color:#5C5C5C}</code>。后写没盖过前写。</p>
+      <div class="fix">
+        <b>怎么改</b>
+        提高特异性：<code>.page-footer .footer-page{font-size:13.3px;font-weight:400;color:#999}</code>，并删掉或改掉第 42 行那条旧规则。
+      </div>
+    </div>
+  </article>
+
+  <!-- P2 group -->
+  <section class="sec" id="i-p2">
+    <h3>P2 细节偏差</h3>
+    <p class="desc">不影响结构，收口时一并改。</p>
+  </section>
+
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>封面口号中点两侧多了空格</h4><span class="loc">#cover .cf-slogan</span></div>
+    <div class="issue-bd">
+      设计「安放财富·静待花开」，开发「安放财富 · 静待花开」。改文本即可。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>目录缺右下角装饰图形</h4><span class="loc">#toc</span></div>
+    <div class="issue-bd">
+      设计目录右下有与内容页相同的低多边形角标（<code>.page--bar::after</code>）。开发 TOC 页有 <code>page--bar</code>，需确认伪元素是否被 <code>.toc-page</code> 或 overflow 裁掉。打开目录页看右下角：没有图就要检查 <code>::after</code> 是否被挡。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>且慢外持仓空状态不像设计页</h4><span class="loc">开发第 29 页</span></div>
+    <div class="issue-bd">
+      当前只有一行「暂无且慢外持仓数据」。设计是完整章节（保险 / 外持仓多页）。无数据可以空，但空态要有模块标题、说明文案、卡片高度，不要整页几乎空白。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>侧栏「顾问介绍」是死链</h4><span class="loc">.proto-nav</span></div>
+    <div class="issue-bd">
+      <code>renderNav()</code> 写死了 <code>#advisor-intro</code>。页补上之后链接才通；若产品决定不做顾问页，侧栏也要删这一项。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>客户信息解读框圆角 11px，设计 8pt</h4><span class="loc">#client-info .insight</span></div>
+    <div class="issue-bd">
+      设计 r=8pt≈10.7px，开发 11px，几乎可过。建议统一 <code>border-radius:10.7px</code>。框背景 #EEF5FF 已对齐。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>封面 / 页头 logo 需人工对一下圆形标</h4><span class="loc">.cover-logo / .ph-logo</span></div>
+    <div class="issue-bd">
+      尺寸换算接近（封面 logo 高 37px，页头 logo 高 19px）。请对像素：设计是「圆形浪标 + 且慢」组合，不要只出字标。
+    </div>
+  </article>
+  <article class="issue">
+    <div class="issue-hd"><span class="tag p2">P2</span><h4>附录 2 因数据量大被拆成 11 页</h4><span class="loc">附录2 32–42 / 43</span></div>
+    <div class="issue-bd">
+      这不是还原错误。设计示例只有 1–2 页表。开发分页器按溢出切页，表头样式（#EEF5FF / 8pt）已对齐。注意续表是否重复表头、避免半行裁切。
+    </div>
+  </article>
+
+  <!-- OK -->
+  <section class="sec" id="ok">
+    <h3>已对齐、可验收</h3>
+    <p class="desc">这些项按设计核对过，开发不用再改（除非产品改稿）。</p>
+    <ul class="oklist">
+      <li>封面主标题宋体 62pt、#37434E、坐标换算正确</li>
+      <li>封面装饰图位置、底栏渐变线存在</li>
+      <li>内容页头：渐变章名 + 右侧 logo + 蓝紫细线</li>
+      <li>顾问页 / 目录页不印页码（符合设计注释）</li>
+      <li>目录点线引导、两位页码、JS 回填生效</li>
+      <li>基本信息三卡 #F9FAFB / r=8pt / 标签 9pt #606060</li>
+      <li>风险光谱：蓝条、舒适区青带、气泡分数</li>
+      <li>模块标题蓝竖条 3.9×16.1 + 18.7px/600/#333</li>
+      <li>附录 1 块标题 #D9ECFF，表头 #EEF5FF/#606060</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h3>建议开发改动顺序</h3>
+    <p class="desc">先补页，再改结构组件，最后收颜色字号。</p>
+    <table class="spec">
+      <tr><th>#</th><th>动作</th><th>文件位置</th></tr>
+      <tr><td>1</td><td>插入顾问介绍 section</td><td><code>#cover</code> 后，<code>#toc</code> 前</td></tr>
+      <tr><td>2</td><td>插入分账户扉页</td><td>第一个 <code>#account-diagnosis</code> 前</td></tr>
+      <tr><td>3</td><td>重做封底：满版图 + 网址 + 渐变线</td><td><code>#back-cover</code></td></tr>
+      <tr><td>4</td><td>封面文案 / 日期 / 口号</td><td><code>.cover-info-row</code> <code>.cf-slogan</code></td></tr>
+      <tr><td>5</td><td>目录页头补「持仓分析报告」</td><td><code>#toc .ph-chapter</code></td></tr>
+      <tr><td>6</td><td>资金流改回 5 柱堆叠</td><td><code>.cf-waterfall</code></td></tr>
+      <tr><td>7</td><td>环图 / 行业区加描边卡</td><td><code>.donut-cell</code> <code>.industry-section</code></td></tr>
+      <tr><td>8</td><td>KPI 底色特异性</td><td><code>.kpi-row&gt;div</code> vs <code>.kpi-box</code></td></tr>
+      <tr><td>9</td><td>页码改 400 / #999</td><td><code>.footer-page</code></td></tr>
+    </table>
+    <p class="note" style="margin-top:16px">设计稿：<a href="https://www.figma.com/design/4AAuFlfoAzm1kxVudvJM0m/%E5%AE%B6%E5%BA%AD%E8%B5%84%E4%BA%A7%E5%88%86%E6%9E%90%E8%A7%84%E5%88%92%E6%8A%A5%E5%91%8A%E8%A7%86%E8%A7%89?node-id=1022-210327" target="_blank">Figma · 持仓分析报告 100%</a>。开发对照文件：本目录 <code>dev/report.html</code>。走查按渲染后 46 页，不是源码里的 11 个 section。</p>
+  </section>
+</main>
+</div>
+</body>
+</html>

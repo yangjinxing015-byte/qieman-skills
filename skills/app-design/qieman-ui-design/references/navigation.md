@@ -1,14 +1,16 @@
 # App 导航与轻反馈（L0）
 
-视觉数值以 [`tokens.yaml`](tokens.yaml) 为准。挽留弹窗不走本节，走 `qieman-sell-popup-design`。
+视觉数值以 [`tokens.yaml`](tokens.yaml) 为准。挽留弹窗不走本节，走 [`sell-popup.md`](sell-popup.md)。
 
 ## Top bar（`nav-bar`）
 
-高度 **44px**，白底 + 底部分割线 `{colors.border-default}`。结构：`[返回 40px 热区] [标题居中 title-sm] [右侧操作]`。
+视觉真源：[Figma 顶部导航-常规](https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/%F0%9F%8C%9FQieman-Design-Mobile?node-id=22287-143116) · 完整案例 [`nav-bar.md`](nav-bar.md)。
 
-- 标题短；一页只有一条顶栏。
-- 返回用 `ri-arrow-left-s-line`，热区 ≥ 40px。
-- 高风险流程页必须能退出（返回或「取消」），不要只剩主操作。
+高度 **44px**（不含系统状态栏），左右 16px，**无底部分割线**。三栏等分：`[返回] [标题居中 17 Medium] [右侧操作]`。
+
+- 一级页无返回；常规二级页有返回。右侧最多 2 个 24px 图标，或 15px `#999` 文字。
+- 小程序 / 小顾 / 客服 / 顾问右侧用胶囊（更多 | 关闭）。搜索页用胶囊输入 +「取消」。
+- 标题短；一页只有一条顶栏。高风险流程必须能返回或取消。
 
 ## Tab（页内分段，`tab-item`）
 
@@ -38,10 +40,12 @@
 
 ## Toast（`toast`）
 
-短反馈，**1.5–2s 自动消失**，不拦截操作。文案 ≤ 12 字：「已保存」「已复制」。
+视觉真源：[Figma 轻提示](https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/%F0%9F%8C%9FQieman-Design-Mobile?node-id=474-10887) · 完整案例 [`toast.md`](toast.md)。
 
-- 位置：水平居中，底栏上方约 16px（无底栏则距底 80px）。
-- 样式：`rgba(51,51,51,0.92)` 底 + `{colors.text-inverse}` + `{typography.caption}`，圆角 `{rounded.sm}`。
+短反馈，白底 HUD **居中**，不要深色贴底条。成功 / 失败 / 默认 **1.5–2s** 消失；加载 / 进行中等到有结果。
+
+- `{components.toast}`：白卡、8px 圆角、`{shadow.toast-heavy}`、15 Regular `{colors.text-secondary}`。
+- 状态：成功（主色勾）/ 失败（错误叉）/ 异常（警告）/ 进行中 / 加载 / 默认纯文字。
 - `role="status"`；不要用 Toast 承载风险、费用、协议、交易确认。
 
 ## Sticky action（吸底主操作）

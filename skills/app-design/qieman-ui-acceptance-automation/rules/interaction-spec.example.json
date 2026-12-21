@@ -1,0 +1,6 @@
+{
+  "description": "Optional: supplement discovered safe interactions with explicitly approved expected UI behavior",
+  "assertions": [
+    {"url_path": "/planning", "state_description_contains": "养老规划", "expected_visible_text": ["退休年龄"], "priority": "P1"}
+  ]
+}

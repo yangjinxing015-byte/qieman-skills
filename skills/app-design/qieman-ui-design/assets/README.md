@@ -1,12 +1,13 @@
 # Assets
 
-生成时优先复制 [`templates/app-shell.html`](templates/app-shell.html)，不要从零写 `:root`。
+生成时按端复制 [`templates/app-shell.html`](templates/app-shell.html) 或 [`templates/pc-shell.html`](templates/pc-shell.html)，不要从零写 `:root`。画布见 [`../references/canvas.md`](../references/canvas.md)。
 
 Logo / AI 小顾选用规则见 [`../references/logos.md`](../references/logos.md)。
 
 ```
 assets/
-├── templates/app-shell.html            # 375 页壳 + :root + Tab / 底栏 / Toast
+├── templates/app-shell.html            # App 375×812 页壳 + :root + Tab / 底栏 / Toast
+├── templates/pc-shell.html             # PC 1440×900（加 is-fhd 为 1920×1080）
 ├── logos/
 │   ├── 且慢logo/                       # 且慢主品牌
 │   ├── 盈米logo/                       # 盈米主品牌

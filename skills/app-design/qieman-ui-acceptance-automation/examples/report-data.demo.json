@@ -1,0 +1,100 @@
+{
+  "task_id": "template-fixture",
+  "meta": {
+    "title": "且慢 UI 走查验收报告 · 模板夹具",
+    "run_id": "RUN-20261102-FIX",
+    "date": "2026-11-02",
+    "project": "模板稳定性夹具",
+    "project_name": "模板稳定性夹具",
+    "design_url": "https://www.figma.com/design/VSFvSyCRA3S7330fK6LbU2",
+    "test_url": "https://test.qieman.com/demo/home",
+    "platform": "Web",
+    "reviewer": "设计验收团队",
+    "env": "离线演示",
+    "commit": "fixture",
+    "baseline": "Figma · demo",
+    "viewports": "H5 375×812",
+    "time_range": "2026-11-02",
+    "duration": "夹具",
+    "engine": "render_report.py",
+    "chips": ["2 个画面 · H5 2", "8 个检查维度", "V01–V10 参数容差 0", "设计稿不标注"],
+    "logs": [["10:00:00", "按 V1.1 模板渲染夹具报告"]]
+  },
+  "pages": [
+    {
+      "id": "MAP-001",
+      "name": "首页",
+      "page": "夹具",
+      "route": "https://test.qieman.com/demo/home",
+      "platform": "H5",
+      "theme": "light",
+      "scenario": "默认态",
+      "desc": "首页",
+      "node": "1:1",
+      "nw": 375,
+      "nh": 812,
+      "designShot": "",
+      "actualShot": "",
+      "steps": ["打开首页", "等待渲染", "核对标题", "采集截图"]
+    },
+    {
+      "id": "MAP-002",
+      "name": "详情",
+      "page": "夹具",
+      "route": "https://test.qieman.com/demo/detail",
+      "platform": "H5",
+      "theme": "light",
+      "scenario": "详情默认态",
+      "desc": "详情",
+      "node": "1:2",
+      "nw": 375,
+      "nh": 812,
+      "designShot": "",
+      "actualShot": "",
+      "steps": ["打开详情", "等待渲染", "核对卡片", "采集截图"]
+    }
+  ],
+  "issues": [
+    {
+      "id": "UI-001-01",
+      "page_id": "MAP-001",
+      "priority": "P1",
+      "type": "字体",
+      "title": "首页标题字号偏大",
+      "loc": "页面标题",
+      "expected": "20px",
+      "actual": "24px",
+      "fix": "标题改为 20px",
+      "status": "待修复",
+      "dim": 1,
+      "meas": ["font-size", "20px", "24px"]
+    },
+    {
+      "id": "UI-002-01",
+      "page_id": "MAP-002",
+      "priority": "P3",
+      "type": "圆角",
+      "title": "卡片圆角多 2px",
+      "loc": "信息卡片",
+      "expected": "8px",
+      "actual": "10px",
+      "fix": "圆角改为 8px",
+      "status": "待修复",
+      "dim": 3,
+      "meas": ["border-radius", "8px", "10px"]
+    },
+    {
+      "id": "UI-002-02",
+      "page_id": "MAP-002",
+      "priority": "P3",
+      "type": "覆盖",
+      "title": "暗黑稿未提供",
+      "loc": "详情页",
+      "expected": "有对应暗色稿才验收暗黑",
+      "actual": "本次无暗色节点",
+      "fix": "补暗色稿后再验",
+      "status": "待确认",
+      "dim": 5
+    }
+  ]
+}

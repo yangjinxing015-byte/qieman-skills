@@ -23,16 +23,52 @@ CDN 以 `{icons.cdn}` 为准。类名：`ri-{name}-{style}`。
 
 ## 尺寸（icon font = font-size）
 
-| Token | 尺寸 | 用途 |
-|---|---:|---|
-| `{icons.sizes.sm}` | 16px | 标签内、脚注、表格次要操作 |
-| `{icons.sizes.md}` | 20px | **默认**（`{components.icon-standard}`） |
-| `{icons.sizes.lg}` | 24px | 价值卡、步骤、Toast |
-| `{icons.sizes.xl}` | 32px | 首屏利益点、空状态 |
+Icon 变量只有下面 11 档。名字就是边长，CSS 为 `--icon-size-<名字>`。不写表外尺寸。
+
+| Token | 值 |
+|---|---:|
+| `{icons.sizes.12}` | 12px |
+| `{icons.sizes.14}` | 14px |
+| `{icons.sizes.16}` | 16px |
+| `{icons.sizes.18}` | 18px |
+| `{icons.sizes.20}` | 20px |
+| `{icons.sizes.22}` | 22px |
+| `{icons.sizes.24}` | 24px |
+| `{icons.sizes.28}` | 28px |
+| `{icons.sizes.32}` | 32px |
+| `{icons.sizes.36}` | 36px |
+| `{icons.sizes.48}` | 48px |
+
+用法别名指向其中四档，组件引用不用改：
+
+| 别名 | 指向 | 用途 |
+|---|---|---|
+| `{icons.sizes.sm}` | 16 | 标签内、脚注、表格次要操作 |
+| `{icons.sizes.md}` | 20 | **默认**（`{components.icon-standard}`） |
+| `{icons.sizes.lg}` | 24 | 价值卡、步骤、Toast、导航 |
+| `{icons.sizes.xl}` | 32 | 首屏利益点、空状态 |
 
 图标按钮触控区域 **40–44px**，即使图标为 20px。内联图标 `vertical-align: -0.15em` 或与文字 flex 居中。
 
 ```css
+:root {
+  --icon-size-12: 12px;
+  --icon-size-14: 14px;
+  --icon-size-16: 16px;
+  --icon-size-18: 18px;
+  --icon-size-20: 20px;
+  --icon-size-22: 22px;
+  --icon-size-24: 24px;
+  --icon-size-28: 28px;
+  --icon-size-32: 32px;
+  --icon-size-36: 36px;
+  --icon-size-48: 48px;
+  --icon-size-sm: var(--icon-size-16);
+  --icon-size-md: var(--icon-size-20);
+  --icon-size-lg: var(--icon-size-24);
+  --icon-size-xl: var(--icon-size-32);
+}
+
 .icon-sm { font-size: var(--icon-size-sm); line-height: 1; vertical-align: -0.15em; }
 .icon-md { font-size: var(--icon-size-md); line-height: 1; vertical-align: -0.15em; }
 .icon-lg { font-size: var(--icon-size-lg); line-height: 1; }

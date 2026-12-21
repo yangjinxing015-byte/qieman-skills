@@ -1,0 +1,29 @@
+{
+  "max_rounds": 3,
+  "report_url": "http://127.0.0.1:8772/ui-acceptance-report.html?src=grade2",
+  "confirm_base_url": "",
+  "group_webhook_env": "WECOM_WEBHOOK_GROUP",
+  "designer_webhook_env": "WECOM_WEBHOOK_DESIGNER",
+  "roles": {
+    "ui_designer": {
+      "name": "黄春燕",
+      "userid": "huangcy",
+      "duty": "签单确认人"
+    },
+    "frontend_owner": {
+      "name": "",
+      "userid": "",
+      "duty": "项目前端负责人"
+    },
+    "qa": {
+      "name": "",
+      "userid": "",
+      "duty": "测试"
+    },
+    "pm": {
+      "name": "",
+      "userid": "",
+      "duty": "产品"
+    }
+  }
+}

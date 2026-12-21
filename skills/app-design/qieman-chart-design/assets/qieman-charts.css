@@ -115,7 +115,7 @@
 .qdm-legend-value {
   color: var(--text-primary, #333);
   font-weight: 500;
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -235,7 +235,7 @@
   line-height: 1.2;
   text-align: center;
   white-space: nowrap;
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -380,7 +380,7 @@
   color: var(--text-primary, #333);
   letter-spacing: 0.26px;
   text-align: center;
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -571,7 +571,7 @@
   font-size: 13px;
   font-weight: 600;
   line-height: 1.2;
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -811,7 +811,7 @@
   font-weight: 500;
   line-height: 21px;
   color: var(--text-primary, #333);
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -934,7 +934,7 @@
   line-height: 24px;
   color: var(--text-primary, #333);
   text-align: center;
-  font-family: var(--font-number, MiSans, DIN Alternate, PingFang SC, sans-serif);
+  font-family: var(--font-number, PingFang SC, Microsoft YaHei, system-ui, sans-serif);
 }
 
 .qdm-flow-lab {

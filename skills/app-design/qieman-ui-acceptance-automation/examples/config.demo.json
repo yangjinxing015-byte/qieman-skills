@@ -1,0 +1,8 @@
+{
+  "task_id": "demo-ui-acceptance",
+  "figma_urls": [],
+  "frontend": {},
+  "matching": {"use_ai": false, "top_k": 3, "auto_accept_threshold": 0.78},
+  "acceptance": {"enabled": true, "visual": {"parameter_tolerance_px": 0, "min_design_text_length": 4}, "themes": ["light", "dark"], "viewport_profiles": [{"name":"app-375","width":375,"height":812}], "report_template": "templates/ui-acceptance-report.html", "known_issues_file": "rules/known-issues.json"},
+  "output_dir": "../output/demo"
+}

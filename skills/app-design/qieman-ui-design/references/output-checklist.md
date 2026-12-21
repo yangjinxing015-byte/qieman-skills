@@ -4,12 +4,12 @@
 
 用户要求「生成页面 / HTML / 原型 / App 界面」时：
 
-1. 从 [`../assets/templates/app-shell.html`](../assets/templates/app-shell.html) 复制，按页面改，不要从零手写 `:root`。
+1. 按端从 [`../assets/templates/app-shell.html`](../assets/templates/app-shell.html) 或 [`../assets/templates/pc-shell.html`](../assets/templates/pc-shell.html) 复制，按页面改，不要从零手写 `:root`。画布规则见 [`canvas.md`](canvas.md)。
 2. 单文件 HTML，内嵌 CSS / 必要 JS。
 3. YAML token → CSS variables（见 SKILL.md 映射表）。
 4. 语义化标签：`header` `main` `section` `article` `footer`。
 5. 风险提示与数据来源可见（`{components.disclosure-card}`）。
-6. 375px 宽度不溢出。
+6. App：375×812 不横向溢出。PC：锁 1440×900；大屏 1920×1080 且内容 1440 居中。
 
 CSS 顺序：tokens → reset/base → layout → components → charts → responsive。不引入无关 CSS 框架，除非用户明确要求。
 
@@ -30,8 +30,8 @@ JS：仅图表与基础交互。不模拟真实交易，不承诺收益。图表
 - 先结构与信息层级，再装饰。
 - 结论优先放 `{components.summary-card}`。
 - 图表色按 `{colors.chart-01}` → `{colors.chart-12}` 顺序，不随机。
-- 图标 Remix `-line`，尺寸与颜色走 icon token。
-- 移动端 16px 安全边距、44px 触控。
+- 图标 Remix `-line`。尺寸只用 `icons.sizes` 的 12、14、16、18、20、22、24、28、32、36、48，颜色走 icon token。
+- 移动端 16px 安全边距、44px 触控；PC 32px 边距、顶栏 64px、无底栏。
 - 强化视觉时改留白、插图位置、卡片层级，不新增主色。
 
 ## Don't
@@ -53,8 +53,10 @@ JS：仅图表与基础交互。不模拟真实交易，不承诺收益。图表
 ## 评审清单
 
 - [ ] 颜色 / 字号 / 圆角 / 间距来自 `tokens.yaml`
-- [ ] 从 `app-shell.html` 或指定原型改出，`:root` 完整
-- [ ] 375px 不溢出；主按钮与输入 44px
+- [ ] 输出到 Figma 时，手绘图层和组件实例都绑定了组件库的字体变量和颜色变量，没有用十六进制或裸 fontName 代替
+- [ ] 从对应壳改出（App `app-shell.html` / PC `pc-shell.html`），`:root` 完整
+- [ ] 画布为 375×812 或 1440×900 或 1920×1080，未把 App 稿放大到 PC
+- [ ] App：375 不溢出；主按钮 49px 胶囊（见 `button.md`）；输入与 small/medium 热区 ≥ 44px。PC：指标 4 列、无底栏
 - [ ] 关键数字有单位 + 时间口径
 - [ ] 风险披露 ≥ 11px 且可读
 - [ ] 仅一个主按钮 / 一个主行动色
@@ -65,6 +67,6 @@ JS：仅图表与基础交互。不模拟真实交易，不承诺收益。图表
 ## Known gaps
 
 - 无暗色模式；默认浅色。
-- 底部挽留弹窗 → `qieman-sell-popup-design`，不要在 L0 临时拼弹窗。
-- 字体不打包；缺 MiSans / DIN 时走系统 fallback。
+- 底部挽留弹窗 → [`sell-popup.md`](sell-popup.md)，复制 `assets/templates/retention-sheet.html`，不要在页面壳里临时拼弹窗。
+- 字体不打包。中文、英文、数字第一字体都是 PingFang SC，回退 Hiragino Sans GB、Noto Sans SC、Microsoft YaHei、system-ui。`font-synthesis: none`；色阶登记的 700 落地写成 600。字号、行高、字距仍用原色阶，不另换一套。
 - 真实投资决策页须业务 / 合规 / 投顾复核文案与披露。

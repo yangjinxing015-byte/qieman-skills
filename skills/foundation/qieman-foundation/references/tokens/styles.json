@@ -1,0 +1,2176 @@
+{
+  "schemaVersion": 1,
+  "extractedAt": "2026-12-14",
+  "libraries": {
+    "qieman-mobile": {
+      "textStyles": [
+        {
+          "name": "app/H2 卡片标题 模块标题/Regular",
+          "id": "S:197d23f4ea8fb7706fd12bcd20c26940ff6282ca,",
+          "key": "197d23f4ea8fb7706fd12bcd20c26940ff6282ca",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/H2 卡片标题 模块标题/Mudium",
+          "id": "S:88e622992f3575750ced94ccec8c70056f595cbe,",
+          "key": "88e622992f3575750ced94ccec8c70056f595cbe",
+          "description": "列表标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/H2 卡片标题 模块标题/Bold",
+          "id": "S:b28b2374c0df68fec9b67eb598df350545a8f2b3,",
+          "key": "b28b2374c0df68fec9b67eb598df350545a8f2b3",
+          "description": "模块标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body L 重要正文、输入内容/Regular",
+          "id": "S:3bfdb22631431dcb790d3a12eb3646c0b408670e,",
+          "key": "3bfdb22631431dcb790d3a12eb3646c0b408670e",
+          "description": "对话窗",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body L 重要正文、输入内容/Regular 段落",
+          "id": "S:9c9d0913ad2ed9d4b89f334a71c01f0211e62769,",
+          "key": "9c9d0913ad2ed9d4b89f334a71c01f0211e62769",
+          "description": "适用大段文文本，段间距12px",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body L 重要正文、输入内容/Medium",
+          "id": "S:4c2935abc50a39ce0430ae8dfc4878b90026f392,",
+          "key": "4c2935abc50a39ce0430ae8dfc4878b90026f392",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body M 常规正文、列表描述/Regular",
+          "id": "S:cd8787e34ad20f298c68662d11d7e7b16a0436e4,",
+          "key": "cd8787e34ad20f298c68662d11d7e7b16a0436e4",
+          "description": "文章内容文字",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body M 常规正文、列表描述/Regular 段落",
+          "id": "S:18201cf624786426301fa5a573a3ccf67d43b7a9,",
+          "key": "18201cf624786426301fa5a573a3ccf67d43b7a9",
+          "description": "适用大段文文本，段间距12px",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body M 常规正文、列表描述/Medium",
+          "id": "S:040cef88391796aac201a15a240be25ef0f82a40,",
+          "key": "040cef88391796aac201a15a240be25ef0f82a40",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body S 辅助说明/Regular",
+          "id": "S:56d7e4ee4192ad6c55a8f7ba0d996270771628da,",
+          "key": "56d7e4ee4192ad6c55a8f7ba0d996270771628da",
+          "description": "资产、产品指标",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body S 辅助说明/Mudium",
+          "id": "S:226965945914d00fb0b4c2ee9d32e3a8585a3db2,",
+          "key": "226965945914d00fb0b4c2ee9d32e3a8585a3db2",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body SS 辅助说明/Regular",
+          "id": "S:4d12e0490e2c80a97803dfbe8df18fe40ffc342e,",
+          "key": "4d12e0490e2c80a97803dfbe8df18fe40ffc342e",
+          "description": "辅助性文字（日期、链接文字等）",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body SS 辅助说明/Mudium",
+          "id": "S:6ccafc02ebaebb86e8186244e547a019376fa767,",
+          "key": "6ccafc02ebaebb86e8186244e547a019376fa767",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body SS 辅助说明/Bold",
+          "id": "S:3e96f058a4e57d22b06e97fa9ad8782c28f3070d,",
+          "key": "3e96f058a4e57d22b06e97fa9ad8782c28f3070d",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Huge 数字 -资产、页面大标题",
+          "id": "S:f3d3b123bb4fa0b315816cd15a698dbeab38f9be,",
+          "key": "f3d3b123bb4fa0b315816cd15a698dbeab38f9be",
+          "description": "资产、页面大标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 120.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 时间、标签、次要信息/Regular",
+          "id": "S:24c07e806bc1d250947740686241926c62454b23,",
+          "key": "24c07e806bc1d250947740686241926c62454b23",
+          "description": "icon内文字、标签文本",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 时间、标签、次要信息/Mudium",
+          "id": "S:d5f28efe924adceb6c9d18a4b839fd5f1c13ba73,",
+          "key": "d5f28efe924adceb6c9d18a4b839fd5f1c13ba73",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Large number 资产、百分比",
+          "id": "S:8fdf73fee2c5b068b32fde8b495dd235487fddb3,",
+          "key": "8fdf73fee2c5b068b32fde8b495dd235487fddb3",
+          "description": "资产、百分比、页面标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 26,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Head Title 页面头部标题",
+          "id": "S:9c9567cd5ab9bf39abbc64d4421dfb2c71042b10,",
+          "key": "9c9567cd5ab9bf39abbc64d4421dfb2c71042b10",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/H1 页面主标题",
+          "id": "S:88b78535706c22b0f5ffd767f179e508b099fd5b,",
+          "key": "88b78535706c22b0f5ffd767f179e508b099fd5b",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 19,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 139.9999976158142
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 底部导航信息/Regular",
+          "id": "S:7a01ec08d08262b179a7aaf05b873bed3cd9d0eb,",
+          "key": "7a01ec08d08262b179a7aaf05b873bed3cd9d0eb",
+          "description": "特殊、底部菜单",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 11,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 底部导航信息/Mudium",
+          "id": "S:85007c6d895484230b5a524f4fb5cbed11862e2c,",
+          "key": "85007c6d895484230b5a524f4fb5cbed11862e2c",
+          "description": "特殊、底部菜单",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 11,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 底部导航信息/Bold",
+          "id": "S:4c89f79fbba561e3eccdbb18c729c59c30e39814,",
+          "key": "4c89f79fbba561e3eccdbb18c729c59c30e39814",
+          "description": "特殊、底部菜单",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 11,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body L 重要正文、输入内容/Bold",
+          "id": "S:b7f0898f2f6850839aa7403a1e79a836fab37cde,",
+          "key": "b7f0898f2f6850839aa7403a1e79a836fab37cde",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body M 常规正文、列表描述/Bold",
+          "id": "S:4f9e88f9d391509a94d521c15277f9aefc699d40,",
+          "key": "4f9e88f9d391509a94d521c15277f9aefc699d40",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Body S 辅助说明/Bold",
+          "id": "S:0b524ec8eca887712d66d06ebeb3b060cda01640,",
+          "key": "0b524ec8eca887712d66d06ebeb3b060cda01640",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "app/Caption 时间、标签、次要信息/Bold",
+          "id": "S:5133b0a2dacf2f094b7763009cc48731c72b5873,",
+          "key": "5133b0a2dacf2f094b7763009cc48731c72b5873",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Display 官网首屏主标题/官网首屏主标题",
+          "id": "S:a6bf667607db290124062af1ee6bc1511f77616a,",
+          "key": "a6bf667607db290124062af1ee6bc1511f77616a",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 48,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H1 页面主标题、专题标题/Regular",
+          "id": "S:71370935d9081cff369e0d3af151fc6eb2e326d2,",
+          "key": "71370935d9081cff369e0d3af151fc6eb2e326d2",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H1 页面主标题、专题标题/Mudium",
+          "id": "S:6213a2ac15727e5c7417674fab64931d72fd2607,",
+          "key": "6213a2ac15727e5c7417674fab64931d72fd2607",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H1 页面主标题、专题标题/Bold",
+          "id": "S:d2d47f8560fbd8ee32226fa7d96d917150bfc157,",
+          "key": "d2d47f8560fbd8ee32226fa7d96d917150bfc157",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H2 一级模块标题/Regular",
+          "id": "S:1fa6f80e47005f62d64fdbc6538a001c8cf5db6c,",
+          "key": "1fa6f80e47005f62d64fdbc6538a001c8cf5db6c",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H2 一级模块标题/Mudium",
+          "id": "S:327c6eb09c3de27b93fb76abce52f3314d7451de,",
+          "key": "327c6eb09c3de27b93fb76abce52f3314d7451de",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H2 一级模块标题/Bold",
+          "id": "S:bfc0e276b122d712df73dc567300d3c01115a81e,",
+          "key": "bfc0e276b122d712df73dc567300d3c01115a81e",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H3 卡片标题、模块标题/Regular",
+          "id": "S:3b8b0d43dc7ca33c1cc2b84098b9bc063de94127,",
+          "key": "3b8b0d43dc7ca33c1cc2b84098b9bc063de94127",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H3 卡片标题、模块标题/Mudium",
+          "id": "S:0fffb42704a3bc4350817a744bac81afc941ca8d,",
+          "key": "0fffb42704a3bc4350817a744bac81afc941ca8d",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H3 卡片标题、模块标题/Bold",
+          "id": "S:1dcf2d6eeefcfb18b3d8784e87f517d24aada478,",
+          "key": "1dcf2d6eeefcfb18b3d8784e87f517d24aada478",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H4 次级标题、重点信息/Regular",
+          "id": "S:3c60e017b30b6fa958c82f4ab48d42aae4ff65d3,",
+          "key": "3c60e017b30b6fa958c82f4ab48d42aae4ff65d3",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H4 次级标题、重点信息/Mudium",
+          "id": "S:aa1a44e020fadeef1956e18e0132c3bf05d23233,",
+          "key": "aa1a44e020fadeef1956e18e0132c3bf05d23233",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/H4 次级标题、重点信息/Bold",
+          "id": "S:975d02e8ff57ca9ba16247ba148dd321e60f6224,",
+          "key": "975d02e8ff57ca9ba16247ba148dd321e60f6224",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body L 官网正文、重要说明/regular",
+          "id": "S:c3ea11741af304b8bef72774d9e16a65539c92f5,",
+          "key": "c3ea11741af304b8bef72774d9e16a65539c92f5",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body L 官网正文、重要说明/Mudium",
+          "id": "S:6ab4af20e98311125e80dec291423451cc5a20c6,",
+          "key": "6ab4af20e98311125e80dec291423451cc5a20c6",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body L 官网正文、重要说明/Bold",
+          "id": "S:5597b4425c2e6b06e66b071f47196fb0500435c7,",
+          "key": "5597b4425c2e6b06e66b071f47196fb0500435c7",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body M 后台正文、表格、常规列表/Regular",
+          "id": "S:ca7a85204388340d4d38003a5a7f69c084aa581c,",
+          "key": "ca7a85204388340d4d38003a5a7f69c084aa581c",
+          "description": "正文",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body M 后台正文、表格、常规列表/Mudium",
+          "id": "S:99ff72658423aa709283764e6d3b9eb6ede19d67,",
+          "key": "99ff72658423aa709283764e6d3b9eb6ede19d67",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body M 后台正文、表格、常规列表/Bold",
+          "id": "S:c889bb308ecceabf7c0cf3eeeadd221fab95c598,",
+          "key": "c889bb308ecceabf7c0cf3eeeadd221fab95c598",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body S 辅助信息、次要描述/Regular",
+          "id": "S:5ac1025b9b38a4b0718352f7f81a3035c8c23143,",
+          "key": "5ac1025b9b38a4b0718352f7f81a3035c8c23143",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body S 辅助信息、次要描述/Mudium",
+          "id": "S:333fe9497500d727ee688143a13c261a674701ce,",
+          "key": "333fe9497500d727ee688143a13c261a674701ce",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Body S 辅助信息、次要描述/Bold",
+          "id": "S:e6b399f4817e85da6c5b2c15d90d7a2565691a94,",
+          "key": "e6b399f4817e85da6c5b2c15d90d7a2565691a94",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Caption 时间、说明、辅助标签/Regular",
+          "id": "S:31efa07e703b45b3cf92d5806ec48b91f544f561,",
+          "key": "31efa07e703b45b3cf92d5806ec48b91f544f561",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Caption 时间、说明、辅助标签/Mudium",
+          "id": "S:7d3dda44bac125259dfaad6e35a599653f8b5faf,",
+          "key": "7d3dda44bac125259dfaad6e35a599653f8b5faf",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "pc/Caption 时间、说明、辅助标签/Bold",
+          "id": "S:30b2060ca65446b8a3e8d879130b9e7d177fcad1,",
+          "key": "30b2060ca65446b8a3e8d879130b9e7d177fcad1",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        }
+      ],
+      "paintStyles": [
+        {
+          "name": "基本色/brand",
+          "id": "S:98cf06a20826af4d8c5481035712a89b78036698,",
+          "key": "98cf06a20826af4d8c5481035712a89b78036698",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#1b88ee"
+        },
+        {
+          "name": "基本色/red",
+          "id": "S:654d084770f8168d9d71d23e7d0b22a6ec5a875a,",
+          "key": "654d084770f8168d9d71d23e7d0b22a6ec5a875a",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#fa440c"
+        },
+        {
+          "name": "基本色/orange",
+          "id": "S:f87c5cb5ab5bbd8439becaf7e986894211511233,",
+          "key": "f87c5cb5ab5bbd8439becaf7e986894211511233",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#f56e3d"
+        },
+        {
+          "name": "基本色/yellow",
+          "id": "S:49283c58b933f0a0aa3d4bc0c546c5cc4b05bceb,",
+          "key": "49283c58b933f0a0aa3d4bc0c546c5cc4b05bceb",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#ea9500"
+        },
+        {
+          "name": "基本色/gold",
+          "id": "S:ef0f9e4d3e02686943254d345282fd36d13cfcbb,",
+          "key": "ef0f9e4d3e02686943254d345282fd36d13cfcbb",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#e2bb70"
+        },
+        {
+          "name": "基本色/green",
+          "id": "S:b97e1dcd9d0c116d075424b58945f4c599127ef2,",
+          "key": "b97e1dcd9d0c116d075424b58945f4c599127ef2",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#07ad8f"
+        },
+        {
+          "name": "基本色/teal",
+          "id": "S:6f88038611e805df257f42d8051a00918f9d2fba,",
+          "key": "6f88038611e805df257f42d8051a00918f9d2fba",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#12c9e7"
+        },
+        {
+          "name": "基本色/darkblue",
+          "id": "S:31656e09c730fb7e81d0bda717e3b760a5ad3e00,",
+          "key": "31656e09c730fb7e81d0bda717e3b760a5ad3e00",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#095aa6"
+        },
+        {
+          "name": "基本色/purple",
+          "id": "S:2435fee1a397fc2622d72b0007bedad0053eb8cd,",
+          "key": "2435fee1a397fc2622d72b0007bedad0053eb8cd",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#767ad8"
+        },
+        {
+          "name": "文本色/default",
+          "id": "S:24e01cbe6f2853abf44596ed951a915e1386dd83,",
+          "key": "24e01cbe6f2853abf44596ed951a915e1386dd83",
+          "description": null,
+          "paintType": null,
+          "color": null
+        },
+        {
+          "name": "文本色/subtle",
+          "id": "S:46457f9d66988a92a0a1b80fd5286bfe14a2ed06,",
+          "key": "46457f9d66988a92a0a1b80fd5286bfe14a2ed06",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#606060"
+        },
+        {
+          "name": "文本色/subtler",
+          "id": "S:8315c76cfff42a8f09c09ef8eed6663699959b67,",
+          "key": "8315c76cfff42a8f09c09ef8eed6663699959b67",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#999999"
+        },
+        {
+          "name": "文本色/subtlest",
+          "id": "S:719bd2d228d35a1de5e67ab369cee89518886a65,",
+          "key": "719bd2d228d35a1de5e67ab369cee89518886a65",
+          "description": "次要icon、辅助说明文本",
+          "paintType": "SOLID",
+          "color": "#cccccc"
+        },
+        {
+          "name": "文本色/inverse 禁用",
+          "id": "S:f0d22817505c1e2c6f68122fb1ef7fe0cb42f508,",
+          "key": "f0d22817505c1e2c6f68122fb1ef7fe0cb42f508",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#d8d8d8"
+        },
+        {
+          "name": "渐变色/品牌",
+          "id": "S:dca81152700b81f44cfb43d5915c241d22fa9ffe,",
+          "key": "dca81152700b81f44cfb43d5915c241d22fa9ffe",
+          "description": null,
+          "paintType": "GRADIENT_LINEAR",
+          "color": null
+        },
+        {
+          "name": "渐变色/卡片",
+          "id": "S:3fb67c07235ab505eed606cebc95004ccab06e7f,",
+          "key": "3fb67c07235ab505eed606cebc95004ccab06e7f",
+          "description": null,
+          "paintType": "GRADIENT_LINEAR",
+          "color": null
+        },
+        {
+          "name": "渐变色/小顾",
+          "id": "S:4397768de20e1ee5bf872ef22296ab1de4e33528,",
+          "key": "4397768de20e1ee5bf872ef22296ab1de4e33528",
+          "description": null,
+          "paintType": "GRADIENT_LINEAR",
+          "color": null
+        },
+        {
+          "name": "文本色/分割线",
+          "id": "S:43b30605302469f86b82f4aac3e0e8fc12dbb25e,",
+          "key": "43b30605302469f86b82f4aac3e0e8fc12dbb25e",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#e6e6e6"
+        },
+        {
+          "name": "文本色/白色",
+          "id": "S:1e0dc80ddb876dc891560363c5e562388ed1b809,",
+          "key": "1e0dc80ddb876dc891560363c5e562388ed1b809",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#ffffff"
+        },
+        {
+          "name": "组件背景/1",
+          "id": "S:905a3536aebf793ae45b47aa9c07cbfc57dac0c4,",
+          "key": "905a3536aebf793ae45b47aa9c07cbfc57dac0c4",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#61c87a"
+        },
+        {
+          "name": "组件背景/2",
+          "id": "S:4776c24de41ebaa5272dd197097ed90472a102e0,",
+          "key": "4776c24de41ebaa5272dd197097ed90472a102e0",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#e9fea3"
+        },
+        {
+          "name": "组件背景/3",
+          "id": "S:afbbe96ed9fcf5da846165807a06b81492d6d77f,",
+          "key": "afbbe96ed9fcf5da846165807a06b81492d6d77f",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#f7cbc3"
+        }
+      ],
+      "effectStyles": [
+        {
+          "name": "投影/浅",
+          "id": "S:bf268a6c6e4d1754e31d8cb32b38599ca87f343c,",
+          "key": "bf268a6c6e4d1754e31d8cb32b38599ca87f343c",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/中",
+          "id": "S:6a5438c43b9019ea8601c788ad9b7c69c679bb04,",
+          "key": "6a5438c43b9019ea8601c788ad9b7c69c679bb04",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/重",
+          "id": "S:1cdae1bfa2e431dfe1b3ffa79a3d07a728e405bd,",
+          "key": "1cdae1bfa2e431dfe1b3ffa79a3d07a728e405bd",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW",
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/底栏投影",
+          "id": "S:1ca8635f4e749f3388ae65e30bdd3969d09a7318,",
+          "key": "1ca8635f4e749f3388ae65e30bdd3969d09a7318",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW",
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/上",
+          "id": "S:f69826f172bcf00a2b1971149b56a14d39d6f68c,",
+          "key": "f69826f172bcf00a2b1971149b56a14d39d6f68c",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/上右",
+          "id": "S:2bf42e6bd755d781cb4a17f22be6c29effaa6fe2,",
+          "key": "2bf42e6bd755d781cb4a17f22be6c29effaa6fe2",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/右",
+          "id": "S:fe96cb6a04bd0fe11f46c08172cc064205761411,",
+          "key": "fe96cb6a04bd0fe11f46c08172cc064205761411",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/下",
+          "id": "S:388fd2a82dea6600932dcbc4d344a3cdd9887328,",
+          "key": "388fd2a82dea6600932dcbc4d344a3cdd9887328",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        }
+      ]
+    },
+    "yingmi-design-system": {
+      "textStyles": [
+        {
+          "name": "移动端/Huge 数字 -资产、页面大标题",
+          "id": "S:0bdfb865ddfe4f894b1bd883a88be69ab3574365,",
+          "key": "0bdfb865ddfe4f894b1bd883a88be69ab3574365",
+          "description": "资产、页面大标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 120.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Large number 资产、百分比",
+          "id": "S:b2aa4cc67c82f6420e1c23c03b551c8b177b1405,",
+          "key": "b2aa4cc67c82f6420e1c23c03b551c8b177b1405",
+          "description": "资产、百分比、页面标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 26,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Head Title 页面头部标题",
+          "id": "S:0fceee6a8c9443b3e1d24ade0528a7dfaedbeae7,",
+          "key": "0fceee6a8c9443b3e1d24ade0528a7dfaedbeae7",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 129.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/H1 页面主标题",
+          "id": "S:f49cf1963d61818a4e30f2a8f472a05a30d2d299,",
+          "key": "f49cf1963d61818a4e30f2a8f472a05a30d2d299",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 19,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 139.9999976158142
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/H2 卡片标题 模块标题/Mudium",
+          "id": "S:1b00e46622bbf239c8aafeb3c91718caaf81f54e,",
+          "key": "1b00e46622bbf239c8aafeb3c91718caaf81f54e",
+          "description": "列表标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/H2 卡片标题 模块标题/Regular",
+          "id": "S:07637a02b79cebac4c90fb8520a75c90af2ba87e,",
+          "key": "07637a02b79cebac4c90fb8520a75c90af2ba87e",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/H2 卡片标题 模块标题/Bold",
+          "id": "S:fc4d6cc80ba6f6319f8f2ad60f3cd118b402fc1c,",
+          "key": "fc4d6cc80ba6f6319f8f2ad60f3cd118b402fc1c",
+          "description": "模块标题",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 25
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body L 重要正文、输入内容/Regular",
+          "id": "S:c184c783becfba00aa3e7669033316df38624803,",
+          "key": "c184c783becfba00aa3e7669033316df38624803",
+          "description": "对话窗",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body L 重要正文、输入内容/Regular 段落",
+          "id": "S:0159c7eb0fc92c6ece9648d5246540b0df3ac467,",
+          "key": "0159c7eb0fc92c6ece9648d5246540b0df3ac467",
+          "description": "适用大段文文本，段间距12px",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body L 重要正文、输入内容/Medium",
+          "id": "S:8c6d433aeeded9bd11a73869324d4b249b087c54,",
+          "key": "8c6d433aeeded9bd11a73869324d4b249b087c54",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body L 重要正文、输入内容/Bold",
+          "id": "S:960f558084dd1eef9570eb4f64be9522aeda1e41,",
+          "key": "960f558084dd1eef9570eb4f64be9522aeda1e41",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body M 常规正文、列表描述/Regular",
+          "id": "S:9c92b45e236732f6b6c6185585378d51c0329a23,",
+          "key": "9c92b45e236732f6b6c6185585378d51c0329a23",
+          "description": "文章内容文字",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body M 常规正文、列表描述/Regular 段落",
+          "id": "S:9f08fb0c22dc6b4f3bfbeed9798e73e8147cd047,",
+          "key": "9f08fb0c22dc6b4f3bfbeed9798e73e8147cd047",
+          "description": "适用大段文文本，段间距12px",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body M 常规正文、列表描述/Medium",
+          "id": "S:5d1cab2994b5c202f82ac364498156d66867b956,",
+          "key": "5d1cab2994b5c202f82ac364498156d66867b956",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body M 常规正文、列表描述/Bold",
+          "id": "S:8f0cf0ea9746807958a2d16093b9931d6cef02df,",
+          "key": "8f0cf0ea9746807958a2d16093b9931d6cef02df",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 15,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body S 辅助说明/Regular",
+          "id": "S:2264cac151b85ab6d0aad6d6e2ee5f51d8b78152,",
+          "key": "2264cac151b85ab6d0aad6d6e2ee5f51d8b78152",
+          "description": "资产、产品指标",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body S 辅助说明/Mudium",
+          "id": "S:edb42fc3ecb36d37753ae9d553e3663ff5d56477,",
+          "key": "edb42fc3ecb36d37753ae9d553e3663ff5d56477",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body S 辅助说明/Bold",
+          "id": "S:e3e7f219d000be69eb5a08529b1042becc126653,",
+          "key": "e3e7f219d000be69eb5a08529b1042becc126653",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body SS 辅助说明/Regular",
+          "id": "S:ed802b6f509d7d6eca6956a1816434053fcd55c0,",
+          "key": "ed802b6f509d7d6eca6956a1816434053fcd55c0",
+          "description": "辅助性文字（日期、链接文字等）",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body SS 辅助说明/Mudium",
+          "id": "S:a7e508573a2bddb6d31acfa946b428eb3e666c07,",
+          "key": "a7e508573a2bddb6d31acfa946b428eb3e666c07",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Body SS 辅助说明/Bold",
+          "id": "S:3adc47583215ff0b4d88358a8705b1333a11a7ab,",
+          "key": "3adc47583215ff0b4d88358a8705b1333a11a7ab",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 160.0000023841858
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Caption 时间、标签、次要信息/Regular",
+          "id": "S:efcc4a1c36f1d7a4499483048d695a90d808b8d0,",
+          "key": "efcc4a1c36f1d7a4499483048d695a90d808b8d0",
+          "description": "icon内文字、标签文本",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Caption 时间、标签、次要信息/Mudium",
+          "id": "S:b475b312bdb2bd4adb9255fdcba1fab4d06809b3,",
+          "key": "b475b312bdb2bd4adb9255fdcba1fab4d06809b3",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Caption 时间、标签、次要信息/Bold",
+          "id": "S:eb204a1e3757f5f978ce51b3dd9de8720e48ca68,",
+          "key": "eb204a1e3757f5f978ce51b3dd9de8720e48ca68",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "移动端/Caption 底部导航信息/Regular",
+          "id": "S:aff65731b7f790ca2ac9c188a7a85bcb78cd3fef,",
+          "key": "aff65731b7f790ca2ac9c188a7a85bcb78cd3fef",
+          "description": "特殊、底部菜单",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 11,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 170.00000476837158
+          },
+          "letterSpacing": {
+            "unit": "PIXELS",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Display 官网首屏主标题/官网首屏主标题",
+          "id": "S:96e4bc6d6a1f4b7f604e0d467e7ee561f81ef59b,",
+          "key": "96e4bc6d6a1f4b7f604e0d467e7ee561f81ef59b",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 48,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H1 页面主标题、专题标题/Regular",
+          "id": "S:019b7af4db6efcfbfdb99658fc8a0eacbde319e8,",
+          "key": "019b7af4db6efcfbfdb99658fc8a0eacbde319e8",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H1 页面主标题、专题标题/Mudium",
+          "id": "S:880f6b03e7e9141974c9207103ca3fe31bf471d8,",
+          "key": "880f6b03e7e9141974c9207103ca3fe31bf471d8",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H1 页面主标题、专题标题/Bold",
+          "id": "S:dc2857f9f62d65ef56b158d15451b5214557971d,",
+          "key": "dc2857f9f62d65ef56b158d15451b5214557971d",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 32,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H2 一级模块标题/Regular",
+          "id": "S:37f5049cd5fa73311b0f5dad12772bfac3c928e9,",
+          "key": "37f5049cd5fa73311b0f5dad12772bfac3c928e9",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H2 一级模块标题/Mudium",
+          "id": "S:3ca0f997467d7da327a99cbdfedd0c2e5602607a,",
+          "key": "3ca0f997467d7da327a99cbdfedd0c2e5602607a",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H2 一级模块标题/Bold",
+          "id": "S:a510ece80ce22cbb35c4f508c6290aa3f6afe545,",
+          "key": "a510ece80ce22cbb35c4f508c6290aa3f6afe545",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 24,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H3 卡片标题、模块标题/Regular",
+          "id": "S:0f1970aa0710fc20f85cc7d3d6829f9052e8294e,",
+          "key": "0f1970aa0710fc20f85cc7d3d6829f9052e8294e",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H3 卡片标题、模块标题/Mudium",
+          "id": "S:2112db1c1d786ede40db8f2527670fdc6fd1bcf7,",
+          "key": "2112db1c1d786ede40db8f2527670fdc6fd1bcf7",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H3 卡片标题、模块标题/Bold",
+          "id": "S:46c29cd16c35348451a4d256676fbadd6aa47dfe,",
+          "key": "46c29cd16c35348451a4d256676fbadd6aa47dfe",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 20,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H4 次级标题、重点信息/Regular",
+          "id": "S:cd70ddab8419b3ae381fd963804f5d048409aaa0,",
+          "key": "cd70ddab8419b3ae381fd963804f5d048409aaa0",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H4 次级标题、重点信息/Mudium",
+          "id": "S:911c04de0d55fb14d4cce051394554a0468f7591,",
+          "key": "911c04de0d55fb14d4cce051394554a0468f7591",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/H4 次级标题、重点信息/Bold",
+          "id": "S:dd62b4722e41720c469041d9ca5e21184eb41577,",
+          "key": "dd62b4722e41720c469041d9ca5e21184eb41577",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 18,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body L 官网正文、重要说明/regular",
+          "id": "S:5db1f254631e6d4c120f459430ca14ee8a26edec,",
+          "key": "5db1f254631e6d4c120f459430ca14ee8a26edec",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body L 官网正文、重要说明/Mudium",
+          "id": "S:aa5f5b684602cf6b0c1195ee0743a5af3a4ab362,",
+          "key": "aa5f5b684602cf6b0c1195ee0743a5af3a4ab362",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body L 官网正文、重要说明/Bold",
+          "id": "S:a61b3aa128650267d6e71ea7387db2d0e4195571,",
+          "key": "a61b3aa128650267d6e71ea7387db2d0e4195571",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body M 后台正文、表格、常规列表/Regular",
+          "id": "S:f90912cb96a898d28ddfe94a74e6b0bc9b2479db,",
+          "key": "f90912cb96a898d28ddfe94a74e6b0bc9b2479db",
+          "description": "正文",
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body M 后台正文、表格、常规列表/Mudium",
+          "id": "S:01295cb2139a3716ed44bc70cf55d86f068a9a59,",
+          "key": "01295cb2139a3716ed44bc70cf55d86f068a9a59",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body M 后台正文、表格、常规列表/Bold",
+          "id": "S:3c34c993c2494053ef904ad3d8a4798c1668ff2a,",
+          "key": "3c34c993c2494053ef904ad3d8a4798c1668ff2a",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 179.99999523162842
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body S 辅助信息、次要描述/Regular",
+          "id": "S:86576f8227259282f006a56363830bdcb6c20a1b,",
+          "key": "86576f8227259282f006a56363830bdcb6c20a1b",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body S 辅助信息、次要描述/Mudium",
+          "id": "S:f9efce1430f3e6e9a305b06dae4d548210a0d28d,",
+          "key": "f9efce1430f3e6e9a305b06dae4d548210a0d28d",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Body S 辅助信息、次要描述/Bold",
+          "id": "S:59b08d41af324a16960c2ead4c5fc13443bde020,",
+          "key": "59b08d41af324a16960c2ead4c5fc13443bde020",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 13,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Caption 时间、说明、辅助标签/Regular",
+          "id": "S:9d2a86740260a92bc6708823196fa10ff2b4755f,",
+          "key": "9d2a86740260a92bc6708823196fa10ff2b4755f",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Caption 时间、说明、辅助标签/Mudium",
+          "id": "S:87b69bcec4c4d57db77ce0893f206d84e3a78b60,",
+          "key": "87b69bcec4c4d57db77ce0893f206d84e3a78b60",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Medium",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        },
+        {
+          "name": "PC端/Caption 时间、说明、辅助标签/Bold",
+          "id": "S:5553895d4339c112d9f23353e51e14d4752bed30,",
+          "key": "5553895d4339c112d9f23353e51e14d4752bed30",
+          "description": null,
+          "fontFamily": "PingFang SC",
+          "fontStyle": "Semibold",
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PERCENT",
+            "value": 150
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          }
+        }
+      ],
+      "paintStyles": [
+        {
+          "name": "基本色/brand",
+          "id": "S:053ae914a3f9b6b47d651323f0ba714ceea4feea,",
+          "key": "053ae914a3f9b6b47d651323f0ba714ceea4feea",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#062574"
+        },
+        {
+          "name": "基本色/red",
+          "id": "S:bdda0c3e243b5864a3cc42583558b79a35f1b1fc,",
+          "key": "bdda0c3e243b5864a3cc42583558b79a35f1b1fc",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#f5222d"
+        },
+        {
+          "name": "基本色/orange",
+          "id": "S:ea587e418b3b2a4078d925528b5379220658a048,",
+          "key": "ea587e418b3b2a4078d925528b5379220658a048",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#f56e3d"
+        },
+        {
+          "name": "基本色/yellow",
+          "id": "S:e419d3790abb242f8d8afd0876dacf473ed3bb5b,",
+          "key": "e419d3790abb242f8d8afd0876dacf473ed3bb5b",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#ea9500"
+        },
+        {
+          "name": "基本色/gold",
+          "id": "S:169a04d6d53a8568a66ea0763115c39be43aedf1,",
+          "key": "169a04d6d53a8568a66ea0763115c39be43aedf1",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#e2bb70"
+        },
+        {
+          "name": "基本色/green",
+          "id": "S:db5c518b6c351b5c6beb9319feed06d7d78c4192,",
+          "key": "db5c518b6c351b5c6beb9319feed06d7d78c4192",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#07ad8f"
+        },
+        {
+          "name": "基本色/teal",
+          "id": "S:bdfcdd969b2bebb935020f3dff022b59eb7a4962,",
+          "key": "bdfcdd969b2bebb935020f3dff022b59eb7a4962",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#12c9e7"
+        },
+        {
+          "name": "基本色/darkblue",
+          "id": "S:d5a1cf5b9a4ba1ae4bc2f9636886eb0dd381bd5d,",
+          "key": "d5a1cf5b9a4ba1ae4bc2f9636886eb0dd381bd5d",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#095aa6"
+        },
+        {
+          "name": "基本色/purple",
+          "id": "S:7f22e175f0125c88ec90723b0a5030672df26c06,",
+          "key": "7f22e175f0125c88ec90723b0a5030672df26c06",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#767ad8"
+        },
+        {
+          "name": "组件背景/1",
+          "id": "S:ee225edb1994547ab03815c0848cd4539ecbedf9,",
+          "key": "ee225edb1994547ab03815c0848cd4539ecbedf9",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#61c87a"
+        },
+        {
+          "name": "组件背景/2",
+          "id": "S:d9b6b901c1cdfc5fda87357daa8aa00bab3c7ccf,",
+          "key": "d9b6b901c1cdfc5fda87357daa8aa00bab3c7ccf",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#e9fea3"
+        },
+        {
+          "name": "组件背景/3",
+          "id": "S:e8c9571ea45225fdc94eb33cf6971e48ae12aec5,",
+          "key": "e8c9571ea45225fdc94eb33cf6971e48ae12aec5",
+          "description": null,
+          "paintType": "SOLID",
+          "color": "#f7cbc3"
+        }
+      ],
+      "effectStyles": [
+        {
+          "name": "投影/浅",
+          "id": "S:3e75c4305bffa855ee44fe765a26f1ab177138ab,",
+          "key": "3e75c4305bffa855ee44fe765a26f1ab177138ab",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/中",
+          "id": "S:63297c81678c2e7b60f34c092d27cd4728c8b0e9,",
+          "key": "63297c81678c2e7b60f34c092d27cd4728c8b0e9",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/重",
+          "id": "S:0fbd080f996dddc1193732217e2c2326944258e9,",
+          "key": "0fbd080f996dddc1193732217e2c2326944258e9",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW",
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "投影/底栏投影",
+          "id": "S:b2c75daa505b97bea8111ba596c104a6ceb51bc9,",
+          "key": "b2c75daa505b97bea8111ba596c104a6ceb51bc9",
+          "description": null,
+          "effectTypes": [
+            "DROP_SHADOW",
+            "DROP_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/上",
+          "id": "S:da6be3d169d2bd60e4212ec884854c7b01822eee,",
+          "key": "da6be3d169d2bd60e4212ec884854c7b01822eee",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/上右",
+          "id": "S:b4ef68804946b5692ac16a405ac2d63f9fd75cf1,",
+          "key": "b4ef68804946b5692ac16a405ac2d63f9fd75cf1",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/右",
+          "id": "S:0e178760db304031ab93de631f4507f1c640fcc6,",
+          "key": "0e178760db304031ab93de631f4507f1c640fcc6",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        },
+        {
+          "name": "分割线/下",
+          "id": "S:413257571e27198df45e5b7b1f8b27ba58202f77,",
+          "key": "413257571e27198df45e5b7b1f8b27ba58202f77",
+          "description": null,
+          "effectTypes": [
+            "INNER_SHADOW"
+          ]
+        }
+      ]
+    }
+  }
+}

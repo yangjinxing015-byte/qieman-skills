@@ -6,15 +6,15 @@
 
 | `name` | 层级 | 路径 | 职责 |
 |--------|------|------|------|
-| `qieman-ui-design` | L0 | `qieman-ui-design/SKILL.md` | 品牌 token、通用 App 组件与页面 Pattern |
-| `qieman-sell-popup-design` | L1 | `qieman-sell-popup-design/SKILL.md` | 卖出/赎回/营销类底部挽留弹窗 |
-| `qieman-chart-design` | L2 | `qieman-chart-design/SKILL.md` | 曲线、走势图、饼图等图表与数据可视化 |
+| `qieman-ui-design` | L0 | `qieman-ui-design/SKILL.md` | App 执行 token / 页面壳；卖出挽留弹窗在 `references/sell-popup.md`；**extends `qieman-foundation`** |
+| `qieman-chart-design` | L2 | `qieman-chart-design/SKILL.md` | 双向图 / 柱状 / 横向柱 / 折线 / 区域折线 / 饼图 / 环图 / 旭日 / 资金流 / 桑基 / 树图 / 仪表盘 / 雷达 / 相关性（`QiemanChart.render`） |
+| `qieman-ui-ux-design` | L2 | `qieman-ui-ux-design/SKILL.md` | React + shadcn/ui + Tailwind UI/UX；**extends L0** |
 
 ## 调用路由（Agent 必读）
 
-收到用户指令或提示词时，按关键词匹配 **先读 L0，再叠加 L1/L2**：
+收到用户指令或提示词时，按关键词匹配 **先读 `qieman-foundation`，再读 L0，再叠加 L1/L2**：
 
-### 1. 通用 App UI → 仅 `qieman-ui-design`
+### 1. 通用 App UI → `qieman-foundation` + `qieman-ui-design`
 
 **触发词（含同义表述）：**
 
@@ -25,10 +25,13 @@
 **调用：**
 
 ```bash
+npx openskills read qieman-foundation
 npx openskills read qieman-ui-design
 ```
 
-### 2. 弹窗 / 挽留 → `qieman-ui-design` + `qieman-sell-popup-design`
+> L0 已 `extends: qieman-foundation`。冲突时：375 HTML 色值/字号/间距以 L0 `tokens.yaml` 为准；品牌禁区与金融合规以 foundation 为准。
+
+### 2. 弹窗 / 挽留 → foundation + `qieman-ui-design`
 
 **触发词（含同义表述）：**
 
@@ -39,43 +42,65 @@ npx openskills read qieman-ui-design
 **调用：**
 
 ```bash
+npx openskills read qieman-foundation
 npx openskills read qieman-ui-design
-npx openskills read qieman-sell-popup-design
 ```
 
-> L1 必须在 L0 之上叠加；弹窗几何与交互以 L1 为准，品牌色与字体气质以 L0 为准。
+读完 `qieman-ui-design` 后，立刻读它的 `references/sell-popup.md` 和 `references/sell-popup-tokens.yaml`，并复制 `assets/templates/retention-sheet.html`。不要再读 `qieman-sell-popup-design`。弹窗几何与交互以 `sell-popup.md` 为准。
 
-### 3. 含图表的 App UI → `qieman-ui-design` + `qieman-chart-design`
+### 3. React / Web UI·UX → foundation + L0 + `qieman-ui-ux-design`
+
+**触发词（含同义表述）：**
+
+- UI/UX、且慢 Web、React 界面、shadcn、Tailwind
+- 可访问组件、主题自定义、深色模式、响应式布局、设计系统、组件库
+
+**调用：**
+
+```bash
+npx openskills read qieman-foundation
+npx openskills read qieman-ui-design
+npx openskills read qieman-ui-ux-design
+```
+
+> 375 单文件 App HTML 仍走规则 1。本条只用于 React / Next / Vite 落地。
+
+### 4. 含图表的 App UI → foundation + L0 + `qieman-chart-design`
 
 **触发词（含同义表述）：**
 
 - 在 **规则 1** 的 UI 类触发词基础上，额外出现：
 - 图表设计、数据可视化、数据图表
-- 曲线、走势图、折线图、K 线
-- 饼图、柱状图、环形图、面积图
-- 持仓分布、收益曲线、净值走势
+- 曲线、走势图、折线图、区域折线图、面积图、K 线
+- 饼图、环图、柱状图、横向柱、环形图、面积图、旭日图、资金流、桑基图、进度占比、横向占比、四笔钱、树图、仪表盘、网状图、雷达图、相关性
+- 持仓分布、收益曲线、净值走势、板块涨跌、能力雷达
 
 **调用：**
 
 ```bash
+npx openskills read qieman-foundation
 npx openskills read qieman-ui-design
 npx openskills read qieman-chart-design
 ```
 
-### 4. 组合场景
+### 5. 组合场景
 
 | 场景 | 调用 skill |
 |------|------------|
-| App 页内卖出挽留弹窗 | `qieman-ui-design` + `qieman-sell-popup-design` |
-| App 页内图表（无弹窗） | `qieman-ui-design` + `qieman-chart-design` |
-| 图表页 + 卖出挽留弹窗 | `qieman-ui-design` + `qieman-chart-design` + `qieman-sell-popup-design` |
+| App 页内卖出挽留弹窗 | foundation + L0，并读 `references/sell-popup.md` |
+| App 页内图表（无弹窗） | foundation + L0 + `qieman-chart-design` |
+| 图表页 + 卖出挽留弹窗 | foundation + L0 + chart，弹窗读 `references/sell-popup.md` |
+| React / shadcn Web 页 | foundation + L0 + `qieman-ui-ux-design` |
+| React 页内图表 | foundation + L0 + ui-ux + `qieman-chart-design` |
 
 ## 分层关系
 
 ```
-qieman-ui-design (L0)
-├── qieman-sell-popup-design (L1, extends L0)
-└── qieman-chart-design (L2, extends L0)
+qieman-foundation
+└── qieman-ui-design (L0, extends foundation)
+    ├── references/sell-popup.md（卖出挽留，在 L0 内）
+    ├── qieman-chart-design (L2, extends L0)
+    └── qieman-ui-ux-design (L2, extends L0)
 ```
 
-L0 token / 组件 / 页面壳见 `qieman-ui-design/SKILL.md` 与 `qieman-ui-design/references/`。全库目录与分层见 [`../README.md`](../README.md)。
+L0 token / 组件 / 页面壳见 `qieman-ui-design/SKILL.md`。底层品牌 / 合规见 [`../foundation/qieman-foundation/SKILL.md`](../foundation/qieman-foundation/SKILL.md)。全库目录见 [`../README.md`](../README.md)。

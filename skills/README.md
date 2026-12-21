@@ -1,6 +1,6 @@
 # qieman skills
 
-> **包更新日期**：2026-09-09（各文件以头部信息栏「更新日期」为准，由 `scripts/sync-updated-at.py` 同步）
+> **包更新日期**：2026-12-14（各文件以头部信息栏「更新日期」为准，由 `scripts/sync-updated-at.py` 同步）
 
 且慢设计 skill 集合。官方约定：**文件夹名 = `SKILL.md` 的 `name` 字段**。L0 规范在 `SKILL.md` + `references/`（token 真源 `references/tokens.yaml`）；其余 skill 以各目录 `SKILL.md` 为准。
 
@@ -10,8 +10,11 @@
 qieman-skills/
 ├── app-design/                          App 界面与组件
 │   ├── qieman-ui-design                 L0
+│   ├── yingmi-ui-design                  盈米界面
 │   ├── qieman-sell-popup-design           L1
-│   └── qieman-chart-design                L2
+│   ├── qieman-chart-design                L2
+│   ├── qieman-ui-acceptance-automation    走查验收
+│   └── figma-ui-acceptance-namer          画板验收命名
 ├── marketing-design/                    营销传播
 │   ├── qieman-h5-design                 L2
 │   ├── qieman-vip-design                 L2
@@ -28,8 +31,11 @@ qieman-skills/
 | 用户意图 / 触发词 | 调用 skill |
 |------------------|------------|
 | UI 界面、UI 设计、且慢 App 设计 | `qieman-ui-design` |
+| 盈米、盈米界面、盈米功能、盈米UI、盈米交互、盈米实验室、yimgmi、yingmi | `yingmi-ui-design` |
 | 弹窗设计、营销类弹窗、卖出挽留弹窗 | `qieman-ui-design` + `qieman-sell-popup-design` |
 | 上述 UI 类 + 图表设计、曲线、走势图、饼图等 | `qieman-ui-design` + `qieman-chart-design` |
+| UI 走查、设计还原验收、走查报告、设计师签单 | `qieman-ui-acceptance-automation` |
+| 执行 UI 验收命名、一键命名画板、截图映射表 | `figma-ui-acceptance-namer` |
 
 完整路由表与组合场景见 [`app-design/README.md`](app-design/README.md)。
 
@@ -56,8 +62,11 @@ qieman-skills/
 | 分类 | 文件夹 | `name` | 层级 | 完整规范 | 更新日期 |
 |------|--------|--------|------|----------|----------|
 | `app-design` | `qieman-ui-design` | `qieman-ui-design` | L0 | `SKILL.md` + `references/` | 2026-09-09 |
+| `app-design` | `yingmi-ui-design` | `yingmi-ui-design` | — | `SKILL.md` + `references/` | 2026-12-10 |
 | `app-design` | `qieman-sell-popup-design` | `qieman-sell-popup-design` | L1 | `SKILL.md` | 2026-07-02 |
 | `app-design` | `qieman-chart-design` | `qieman-chart-design` | L2 | `SKILL.md` | 2026-07-02 |
+| `app-design` | `qieman-ui-acceptance-automation` | `qieman-ui-acceptance-automation` | — | `SKILL.md` + `references/` | 2026-11-03 |
+| `app-design` | `figma-ui-acceptance-namer` | `figma-ui-acceptance-namer` | — | `SKILL.md` + `references/` | 2026-12-14 |
 | `marketing-design` | `qieman-h5-design` | `qieman-h5-design` | L2 | `SKILL.md` | 2026-07-02 |
 | `marketing-design` | `qieman-vip-design` | `qieman-vip-design` | L2 | `SKILL.md` | 2026-07-02 |
 | `marketing-design` | `qieman-vip-advisor-visual-design` | `qieman-vip-advisor-visual-design` | — | `SKILL.md` | — |

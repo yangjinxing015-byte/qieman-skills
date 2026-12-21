@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>历史数据 · 市场温度计</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="lib/qieman-charts.css" />
+  <style>
+    /* token 真源：L0 tokens.yaml + L2 chart tokens */
+    :root {
+      --brand-primary: #1B88EE;
+      --brand-primary-pressed: #0F78D4;
+      --brand-primary-faded: #F0F6FF;
+      --text-primary: #333333;
+      --text-secondary: #606060;
+      --text-tertiary: #999999;
+      --text-disabled: #CCCCCC;
+      --text-inverse: #FFFFFF;
+      --semantic-error: #FA440C;
+      --semantic-warning: #EA9500;
+      --semantic-success: #07AD8F;
+      --surface-page: #F9FAFB;
+      --surface-card: #FFFFFF;
+      --surface-card-muted: #F7F7F7;
+      --border-default: #D8D8D8;
+      --on-primary: #FFFFFF;
+      --chart-01: #69B1F4;
+      --chart-02: #F88D72;
+      --chart-03: #FBCA74;
+      --chart-04: #7DD4C4;
+      --chart-05: #ADAFE8;
+      --chart-06: #68E0F3;
+      --chart-07: #3A7BB8;
+      --chart-band-01: #E6F7F4;
+      --chart-band-02: #CDEFE9;
+      --chart-band-03: #FFF0D6;
+      --chart-band-04: #FEEDE9;
+      --chart-band-05: #FDDBD3;
+      --chart-line: #3A7BB8;
+      --chart-tooltip: #3B4145;
+      --font-sans: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
+      --font-number: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
+      --radius-xs: 4px;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-xl: 24px;
+      --radius-pill: 9999px;
+      --space-xs: 8px;
+      --space-sm: 12px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-h5-safe: 16px;
+      --icon-size-sm: 16px;
+      --icon-size-md: 20px;
+      --icon-size-lg: 24px;
+      --phone-w: 375px;
+      --phone-h: 812px;
+      --page-mask: rgba(15, 37, 64, 0.42);
+      --seg-track: #F0F0F0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    html, body { height: 100%; overflow: hidden; }
+
+    body {
+      font-family: var(--font-sans);
+      font-synthesis: none;
+      color: var(--text-primary);
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 0%, rgba(27, 136, 238, 0.12), transparent 55%),
+        #E8EEF5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .stage { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .stage-label { font-size: 13px; line-height: 1.45; color: var(--text-tertiary); }
+
+    .phone {
+      width: var(--phone-w);
+      height: var(--phone-h);
+      background: var(--surface-page);
+      border-radius: 40px;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 24px 64px rgba(30, 62, 98, 0.18);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .status-bar {
+      height: 44px;
+      padding: 14px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: var(--font-number);
+      background: var(--surface-card);
+      flex-shrink: 0;
+    }
+    .status-icons { display: flex; align-items: center; gap: 5px; font-size: 15px; }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 44px;
+      padding: 0 var(--space-h5-safe);
+      background: var(--surface-card);
+      flex-shrink: 0;
+    }
+    .nav-btn {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .nav-btn i { font-size: var(--icon-size-lg); line-height: 1; }
+    .nav-btn:active { opacity: 0.55; }
+    .nav-title { font-size: 17px; font-weight: 500; line-height: 25px; }
+
+    .index-tabs {
+      display: flex;
+      gap: 22px;
+      padding: 8px 16px 0;
+      background: var(--surface-card);
+      flex-shrink: 0;
+    }
+    .index-tab {
+      flex: 1;
+      min-height: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+      color: var(--text-secondary);
+    }
+    .index-tab i {
+      display: block;
+      width: 22px;
+      height: 3px;
+      border-radius: 1.5px;
+      background: transparent;
+    }
+    .index-tab.is-active { color: var(--brand-primary); }
+    .index-tab.is-active i { background: var(--brand-primary); }
+
+    .scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px 16px 20px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .scroll::-webkit-scrollbar { width: 0; }
+
+    .section { margin-bottom: 24px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .section-head h2 {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+    }
+    .section-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-tertiary);
+    }
+    .section-link i { font-size: var(--icon-size-md); line-height: 1; }
+    .section-link:active { opacity: 0.7; }
+
+    .qdm-chart-host { width: 100%; }
+    .qdm-chart-card { width: 100%; }
+
+    .temp-card .qdm-chart-title { display: none; }
+    .temp-card .qdm-legend-swatch { width: 10px; height: 10px; }
+    .temp-card .qdm-legend-label { color: var(--text-tertiary); }
+
+    .temp-now {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 4px;
+    }
+    .temp-now strong {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1;
+    }
+    .temp-now span {
+      margin-left: 2px;
+      font-size: 12px;
+      color: var(--text-tertiary);
+    }
+    .expand-btn {
+      width: 20px;
+      height: 20px;
+      border-radius: 12px;
+      background: var(--brand-primary-faded);
+      color: var(--brand-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .expand-btn i { font-size: 12px; line-height: 1; }
+
+    .period-chips {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-top: 4px;
+    }
+    .period-chips button {
+      height: 24px;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+    .period-chips button.is-active {
+      background: var(--brand-primary-faded);
+      color: var(--brand-primary);
+      font-weight: 500;
+    }
+
+    .compare-card .qdm-chart-head .qdm-chart-legend { display: none; }
+    .compare-card .qdm-chart-card { gap: 16px; }
+    .band-legend {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      width: 100%;
+      gap: 4px;
+    }
+    .band-legend span {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 2px;
+      flex: 1;
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--text-tertiary);
+      text-align: left;
+    }
+    .band-legend i {
+      width: 10px;
+      height: 10px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .hold-seg {
+      display: flex;
+      width: 100%;
+      background: var(--seg-track);
+      border-radius: var(--radius-xl);
+      padding: 4px;
+    }
+    .hold-seg button {
+      flex: 1;
+      min-height: 28px;
+      border-radius: 16px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+    }
+    .hold-seg button.is-active {
+      background: var(--surface-card);
+      color: var(--brand-primary);
+    }
+
+    .disclosure {
+      margin: 8px 0 24px;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-tertiary);
+    }
+
+    .home-indicator {
+      position: absolute;
+      left: 50%;
+      bottom: 8px;
+      transform: translateX(-50%);
+      width: 134px;
+      height: 5px;
+      border-radius: 100px;
+      background: #020202;
+      pointer-events: none;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--page-mask);
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+    .overlay.is-open { opacity: 1; visibility: visible; }
+
+    .sheet {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--surface-card);
+      border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+      padding: 12px 16px 28px;
+      z-index: 50;
+      transform: translateY(105%);
+      transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+      max-height: 80%;
+      overflow: auto;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .sheet.is-open {
+      transform: translateY(0);
+      visibility: visible;
+      pointer-events: auto;
+    }
+    .sheet-handle {
+      width: 36px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--border-default);
+      margin: 4px auto 16px;
+    }
+    .sheet-title {
+      font-size: 17px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .sheet p {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+    .sheet-cancel {
+      width: 100%;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-card-muted);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .full-layer {
+      position: absolute;
+      inset: 0;
+      background: var(--surface-page);
+      z-index: 55;
+      display: none;
+      flex-direction: column;
+    }
+    .full-layer.is-open { display: flex; }
+    .full-layer .qdm-chart-card { width: calc(100% - 32px); margin: 0 16px; }
+
+    .toast {
+      position: absolute;
+      left: 50%;
+      bottom: 80px;
+      transform: translateX(-50%) translateY(12px);
+      background: rgba(51, 51, 51, 0.92);
+      color: var(--text-inverse);
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .toast.is-show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <p class="stage-label">市场温度计 · 历史数据 · 可交互原型</p>
+    <div class="phone" id="app">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons" aria-hidden="true">
+          <i class="ri-signal-wifi-fill"></i>
+          <i class="ri-battery-fill"></i>
+        </div>
+      </div>
+
+      <header class="nav">
+        <button class="nav-btn" type="button" id="btnBack" aria-label="返回">
+          <i class="ri-arrow-left-s-line"></i>
+        </button>
+        <h1 class="nav-title">历史数据</h1>
+        <span class="nav-btn" aria-hidden="true"></span>
+      </header>
+
+      <nav class="index-tabs" aria-label="指数">
+        <button class="index-tab is-active" type="button" data-index="allA">全A指数<i></i></button>
+        <button class="index-tab" type="button" data-index="hs300">沪深300<i></i></button>
+        <button class="index-tab" type="button" data-index="zz500">中证500<i></i></button>
+      </nav>
+
+      <main class="scroll">
+        <section class="section">
+          <div class="section-head">
+            <h2>历史温度</h2>
+            <button class="section-link" type="button" id="btnTempRule">
+              用近10年数据来计算当前温度<i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="qdm-chart-host temp-card" id="tempChart"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2>历史不同温带买入效果对比</h2>
+            <button class="section-link" type="button" id="btnExplain">
+              说明<i class="ri-question-line" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="qdm-chart-host compare-card" id="winChart"></div>
+        </section>
+
+        <section class="section">
+          <div class="qdm-chart-host compare-card" id="drawdownChart"></div>
+        </section>
+
+        <section class="section">
+          <div class="qdm-chart-host compare-card" id="annualChart"></div>
+        </section>
+
+        <aside class="disclosure">
+          数据来源：wind资讯<br />
+          统计时间：2012/12/14～2022/10/24<br />
+          且慢估值数据仅供参考，不构成任何投资建议<br />
+          历史数据不预示未来表现。市场有风险，投资需谨慎。
+        </aside>
+      </main>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+      <div class="overlay" id="overlay"></div>
+
+      <div class="sheet" id="sheetRule" role="dialog" aria-modal="true" aria-labelledby="sheetRuleTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetRuleTitle">当前温度怎么算</h3>
+        <p>当前温度用近 10 年估值分位映射到 0–100°C。温度越低，表示相对历史区间越便宜；越高表示越贵。</p>
+        <p>本页为界面原型，曲线与柱状图均为示例数据，不代表真实市场点位，也不构成买卖建议。</p>
+        <button class="sheet-cancel" type="button" data-close>我知道了</button>
+      </div>
+
+      <div class="sheet" id="sheetExplain" role="dialog" aria-modal="true" aria-labelledby="sheetExplainTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetExplainTitle">买入效果怎么看</h3>
+        <p>「盈利概率」统计在该温度区间买入后，持有到期录得正收益的占比。「平均最大浮亏」是持有期内的平均最大回撤。「平均年化收益」按持有区间年化，历史测算不预示未来。</p>
+        <p>对比仅用于理解不同估值区间的历史差异，不能保证任一温度买入都会盈利。</p>
+        <button class="sheet-cancel" type="button" data-close>我知道了</button>
+      </div>
+
+      <div class="full-layer" id="fullLayer">
+        <header class="nav">
+          <button class="nav-btn" type="button" id="btnCloseFull" aria-label="关闭放大">
+            <i class="ri-arrow-left-s-line"></i>
+          </button>
+          <h2 class="nav-title">历史温度</h2>
+          <span class="nav-btn" aria-hidden="true"></span>
+        </header>
+        <div class="qdm-chart-host temp-card" id="tempChartFull" style="padding: 16px 0;"></div>
+      </div>
+
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+  </div>
+
+  <script src="lib/qieman-charts.js"></script>
+  <script>
+    (function () {
+      var BANDS = [
+        "var(--chart-band-01)",
+        "var(--chart-band-02)",
+        "var(--chart-band-03)",
+        "var(--chart-band-04)",
+        "var(--chart-band-05)"
+      ];
+      var LABELS = ["低估买入", "较低估买入", "正常估值买入", "较高估值买入", "高估买入"];
+      var PERIODS = [
+        { id: "1y", label: "近1年" },
+        { id: "3y", label: "近3年" },
+        { id: "5y", label: "近5年" },
+        { id: "ytd", label: "今年以来" },
+        { id: "all", label: "成立以来" }
+      ];
+      var HOLDS = [
+        { id: 1, label: "持有1年" },
+        { id: 3, label: "持有3年" },
+        { id: 5, label: "持有5年" }
+      ];
+
+      function items(values, texts) {
+        return values.map(function (value, i) {
+          return { label: LABELS[i], value: value, text: texts[i], color: BANDS[i] };
+        });
+      }
+
+      var DATA = {
+        allA: {
+          name: "全A指数",
+          current: { temp: 22, date: "2022-10-12" },
+          periods: {
+            "1y": { line: [38, 33, 28, 24, 22, 26, 31], x: ["06-01", "06-10", "04-8", "05-8", "06-30"] },
+            "3y": { line: [62, 48, 36, 28, 22, 34, 41], x: ["20-06", "21-01", "21-08", "22-03", "22-10"] },
+            "5y": { line: [71, 58, 44, 30, 22, 36, 40], x: ["18-10", "19-10", "20-10", "21-10", "22-10"] },
+            ytd: { line: [46, 40, 34, 28, 24, 22, 23], x: ["01-01", "03-01", "05-01", "07-01", "10-12"] },
+            all: { line: [55, 42, 68, 31, 22, 48, 36], x: ["12-12", "15-06", "18-01", "20-03", "22-10"] }
+          },
+          hold: {
+            1: {
+              win: items([70.75, 55.75, 40.75, 20.75, 0.75], ["70.75%", ">55.75%", ">40.75%", ">20.75%", ">0.75%"]),
+              drawdown: items([-0.75, -5.75, -7.75, -20.75, -25.6], ["-0.75%", "-5.75%", "-7.75%", "-20.75%", "-25.6%"]),
+              annual: items([-0.75, -5.75, -7.75, -20.75, -25.6], ["-0.75%", "-5.75%", "-7.75%", "-20.75%", "-25.6%"])
+            },
+            3: {
+              win: items([82.4, 71.2, 58.6, 36.1, 12.8], ["82.4%", "71.2%", "58.6%", "36.1%", "12.8%"]),
+              drawdown: items([-2.1, -8.4, -12.6, -18.9, -23.2], ["-2.1%", "-8.4%", "-12.6%", "-18.9%", "-23.2%"]),
+              annual: items([8.6, 5.2, 2.4, -3.1, -6.8], ["8.6%", "5.2%", "2.4%", "-3.1%", "-6.8%"])
+            },
+            5: {
+              win: items([90.1, 81.5, 69.3, 48.2, 21.4], ["90.1%", "81.5%", "69.3%", "48.2%", "21.4%"]),
+              drawdown: items([-4.3, -10.2, -14.8, -19.5, -24.1], ["-4.3%", "-10.2%", "-14.8%", "-19.5%", "-24.1%"]),
+              annual: items([11.2, 7.8, 4.1, -0.9, -4.6], ["11.2%", "7.8%", "4.1%", "-0.9%", "-4.6%"])
+            }
+          }
+        },
+        hs300: {
+          name: "沪深300",
+          current: { temp: 31, date: "2022-10-12" },
+          periods: {
+            "1y": { line: [48, 42, 37, 33, 31, 34, 36], x: ["06-01", "06-10", "04-8", "05-8", "06-30"] },
+            "3y": { line: [70, 55, 41, 33, 31, 39, 44], x: ["20-06", "21-01", "21-08", "22-03", "22-10"] },
+            "5y": { line: [78, 61, 49, 36, 31, 40, 43], x: ["18-10", "19-10", "20-10", "21-10", "22-10"] },
+            ytd: { line: [52, 47, 40, 35, 32, 31, 33], x: ["01-01", "03-01", "05-01", "07-01", "10-12"] },
+            all: { line: [60, 48, 72, 38, 31, 51, 42], x: ["12-12", "15-06", "18-01", "20-03", "22-10"] }
+          },
+          hold: {
+            1: {
+              win: items([66.2, 51.4, 38.8, 18.6, 2.1], ["66.2%", "51.4%", "38.8%", "18.6%", "2.1%"]),
+              drawdown: items([-1.8, -6.9, -9.4, -22.1, -27.3], ["-1.8%", "-6.9%", "-9.4%", "-22.1%", "-27.3%"]),
+              annual: items([-1.2, -4.8, -8.1, -19.4, -24.0], ["-1.2%", "-4.8%", "-8.1%", "-19.4%", "-24.0%"])
+            },
+            3: {
+              win: items([78.6, 67.0, 54.2, 33.5, 10.9], ["78.6%", "67.0%", "54.2%", "33.5%", "10.9%"]),
+              drawdown: items([-3.4, -9.1, -13.8, -20.4, -25.0], ["-3.4%", "-9.1%", "-13.8%", "-20.4%", "-25.0%"]),
+              annual: items([7.1, 4.0, 1.6, -4.2, -7.5], ["7.1%", "4.0%", "1.6%", "-4.2%", "-7.5%"])
+            },
+            5: {
+              win: items([86.8, 76.9, 64.5, 44.0, 18.7], ["86.8%", "76.9%", "64.5%", "44.0%", "18.7%"]),
+              drawdown: items([-5.6, -11.4, -16.2, -21.0, -26.4], ["-5.6%", "-11.4%", "-16.2%", "-21.0%", "-26.4%"]),
+              annual: items([9.8, 6.4, 3.2, -1.8, -5.4], ["9.8%", "6.4%", "3.2%", "-1.8%", "-5.4%"])
+            }
+          }
+        },
+        zz500: {
+          name: "中证500",
+          current: { temp: 18, date: "2022-10-12" },
+          periods: {
+            "1y": { line: [34, 29, 24, 20, 18, 21, 25], x: ["06-01", "06-10", "04-8", "05-8", "06-30"] },
+            "3y": { line: [58, 44, 30, 21, 18, 27, 33], x: ["20-06", "21-01", "21-08", "22-03", "22-10"] },
+            "5y": { line: [66, 51, 38, 24, 18, 29, 32], x: ["18-10", "19-10", "20-10", "21-10", "22-10"] },
+            ytd: { line: [40, 33, 27, 22, 19, 18, 20], x: ["01-01", "03-01", "05-01", "07-01", "10-12"] },
+            all: { line: [50, 37, 63, 26, 18, 44, 29], x: ["12-12", "15-06", "18-01", "20-03", "22-10"] }
+          },
+          hold: {
+            1: {
+              win: items([73.1, 59.0, 43.2, 23.8, 3.4], ["73.1%", "59.0%", "43.2%", "23.8%", "3.4%"]),
+              drawdown: items([-0.6, -4.9, -7.1, -18.6, -22.8], ["-0.6%", "-4.9%", "-7.1%", "-18.6%", "-22.8%"]),
+              annual: items([0.4, -3.6, -6.2, -17.8, -21.5], ["0.4%", "-3.6%", "-6.2%", "-17.8%", "-21.5%"])
+            },
+            3: {
+              win: items([84.7, 73.5, 60.8, 38.9, 14.2], ["84.7%", "73.5%", "60.8%", "38.9%", "14.2%"]),
+              drawdown: items([-1.9, -7.6, -11.5, -17.4, -21.7], ["-1.9%", "-7.6%", "-11.5%", "-17.4%", "-21.7%"]),
+              annual: items([9.4, 6.1, 3.0, -2.4, -5.9], ["9.4%", "6.1%", "3.0%", "-2.4%", "-5.9%"])
+            },
+            5: {
+              win: items([91.6, 83.2, 71.0, 50.5, 23.6], ["91.6%", "83.2%", "71.0%", "50.5%", "23.6%"]),
+              drawdown: items([-3.8, -9.5, -13.9, -18.8, -23.3], ["-3.8%", "-9.5%", "-13.9%", "-18.8%", "-23.3%"]),
+              annual: items([12.5, 8.6, 4.8, -0.3, -3.9], ["12.5%", "8.6%", "4.8%", "-0.3%", "-3.9%"])
+            }
+          }
+        }
+      };
+
+      var state = { index: "allA", period: "1y", hold: { win: 1, drawdown: 1, annual: 1 } };
+      var toastTimer = null;
+
+      var el = {
+        overlay: document.getElementById("overlay"),
+        toast: document.getElementById("toast"),
+        fullLayer: document.getElementById("fullLayer")
+      };
+
+      function current() { return DATA[state.index]; }
+
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add("is-show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.toast.classList.remove("is-show"); }, 1800);
+      }
+
+      function closeLayers() {
+        el.overlay.classList.remove("is-open");
+        document.querySelectorAll(".sheet.is-open").forEach(function (n) { n.classList.remove("is-open"); });
+      }
+
+      function openSheet(id) {
+        closeLayers();
+        el.overlay.classList.add("is-open");
+        document.getElementById(id).classList.add("is-open");
+      }
+
+      function periodChips() {
+        return (
+          '<div class="period-chips" role="tablist" aria-label="温度区间">' +
+          PERIODS.map(function (p) {
+            return '<button type="button" data-period="' + p.id + '"' +
+              (p.id === state.period ? ' class="is-active"' : "") + ">" + p.label + "</button>";
+          }).join("") +
+          "</div>"
+        );
+      }
+
+      function bandLegend() {
+        var names = ["低估买入", "较低估<br>买入", "正常估值<br>买入", "较高估值<br>买入", "高估<br>买入"];
+        return (
+          '<div class="band-legend" aria-hidden="true">' +
+          names.map(function (name, i) {
+            return '<span><i style="background:' + BANDS[i] + '"></i>' + name + "</span>";
+          }).join("") +
+          "</div>"
+        );
+      }
+
+      function holdSeg(kind) {
+        return (
+          '<div class="hold-seg" data-kind="' + kind + '" role="tablist">' +
+          HOLDS.map(function (h) {
+            return '<button type="button" data-hold="' + h.id + '"' +
+              (h.id === state.hold[kind] ? ' class="is-active"' : "") + ">" + h.label + "</button>";
+          }).join("") +
+          "</div>"
+        );
+      }
+
+      function renderTemp(targetId, withChrome) {
+        var data = current();
+        var period = data.periods[state.period];
+        QiemanChart.render(document.getElementById(targetId), {
+          type: "bidirectional",
+          variant: "band-line",
+          title: "历史温度",
+          legends: [
+            { label: "低估", color: BANDS[0] },
+            { label: "较低估", color: BANDS[1] },
+            { label: "合适", color: BANDS[2] },
+            { label: "较高估", color: BANDS[3] },
+            { label: "高估", color: BANDS[4] }
+          ],
+          yLabels: ["100°C", "80°C", "60°C", "40°C", "20°C", "0°C"],
+          xLabels: period.x,
+          line: period.line
+        });
+        if (!withChrome) return;
+        var card = document.querySelector("#" + targetId + " .qdm-chart-card");
+        var head = card.querySelector(".qdm-chart-head");
+        var now = document.createElement("div");
+        now.className = "temp-now";
+        now.innerHTML =
+          "<div><strong>" + data.current.temp + "°C</strong><span>（" + data.current.date + "）</span></div>" +
+          '<button class="expand-btn" type="button" id="btnExpand" aria-label="放大图表"><i class="ri-fullscreen-line"></i></button>';
+        card.insertBefore(now, head);
+        card.insertAdjacentHTML("beforeend", periodChips());
+      }
+
+      function renderCompare(id, kind, title, variant, yLabels) {
+        var pack = current().hold[state.hold[kind]];
+        QiemanChart.render(document.getElementById(id), {
+          type: "bidirectional",
+          variant: variant,
+          title: title,
+          yLabels: yLabels,
+          items: pack[kind]
+        });
+        var card = document.querySelector("#" + id + " .qdm-chart-card");
+        var plot = card.querySelector(".qdm-chart-plot");
+        var wrap = document.createElement("div");
+        wrap.innerHTML = holdSeg(kind);
+        card.insertBefore(wrap.firstChild, plot);
+        card.insertAdjacentHTML("beforeend", bandLegend());
+      }
+
+      function renderAll() {
+        renderTemp("tempChart", true);
+        renderCompare("winChart", "win", "盈利概率", "positive", ["100%", "50%", "0%"]);
+        renderCompare("drawdownChart", "drawdown", "平均最大浮亏", "negative", ["0%", "-30%"]);
+        renderCompare("annualChart", "annual", "平均年化收益", "negative", ["0%", "-30%"]);
+      }
+
+      document.querySelector(".index-tabs").addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-index]");
+        if (!btn) return;
+        state.index = btn.getAttribute("data-index");
+        document.querySelectorAll(".index-tab").forEach(function (t) {
+          t.classList.toggle("is-active", t === btn);
+        });
+        renderAll();
+      });
+
+      document.querySelector(".scroll").addEventListener("click", function (e) {
+        var periodBtn = e.target.closest("[data-period]");
+        if (periodBtn) {
+          state.period = periodBtn.getAttribute("data-period");
+          renderTemp("tempChart", true);
+          return;
+        }
+        var holdBtn = e.target.closest("[data-hold]");
+        if (holdBtn) {
+          var seg = holdBtn.closest("[data-kind]");
+          state.hold[seg.getAttribute("data-kind")] = Number(holdBtn.getAttribute("data-hold"));
+          renderAll();
+          return;
+        }
+        if (e.target.closest("#btnExpand")) {
+          el.fullLayer.classList.add("is-open");
+          renderTemp("tempChartFull", false);
+        }
+      });
+
+      document.getElementById("btnBack").addEventListener("click", function () {
+        showToast("原型演示，无上一页");
+      });
+      document.getElementById("btnTempRule").addEventListener("click", function () { openSheet("sheetRule"); });
+      document.getElementById("btnExplain").addEventListener("click", function () { openSheet("sheetExplain"); });
+      document.getElementById("btnCloseFull").addEventListener("click", function () {
+        el.fullLayer.classList.remove("is-open");
+      });
+      el.overlay.addEventListener("click", closeLayers);
+      document.querySelectorAll("[data-close]").forEach(function (btn) {
+        btn.addEventListener("click", closeLayers);
+      });
+      window.addEventListener("resize", function () {
+        renderAll();
+        if (el.fullLayer.classList.contains("is-open")) renderTemp("tempChartFull", false);
+      });
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", renderAll);
+      } else {
+        renderAll();
+      }
+    })();
+  </script>
+</body>
+</html>

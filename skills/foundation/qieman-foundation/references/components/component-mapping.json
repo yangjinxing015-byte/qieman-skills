@@ -1,0 +1,4550 @@
+{
+  "schemaVersion": 1,
+  "extractedAt": "2026-12-14",
+  "readOnly": true,
+  "basis": "只统计指定画板内的 INSTANCE。主组件名、Key、变体名来自 getMainComponentAsync。组件集和具体变体分开记。库索引对不上时 libraryIndex 为 null，没有用相似名称补 Key。",
+  "pages": [
+    {
+      "userLabel": "投顾首页",
+      "requirement": "投顾首页定制方案与信息流",
+      "pageType": "投顾首页",
+      "fileKey": "KnbVQuaZ2lsIbJYQBLAV9j",
+      "fileName": "2024-Q3-首页改版",
+      "nodeId": "3391:259340",
+      "frameName": "iPhone 13 mini - 439",
+      "figmaPageName": "2025.724 首页定制方案卡片优化100%",
+      "url": "https://www.figma.com/design/KnbVQuaZ2lsIbJYQBLAV9j/2024-Q3-%E9%A6%96%E9%A1%B5%E6%94%B9%E7%89%88?node-id=3391-259340",
+      "width": 375,
+      "height": 4310,
+      "instanceTotal": 236,
+      "mainComponentCount": 113,
+      "components": [
+        {
+          "name": "arrow-right-s-line",
+          "componentSetKey": null,
+          "standaloneKey": "1cf5443a0e0255cf065c6d6dbf38a5eb44bba48b",
+          "remote": true,
+          "instanceCount": 13,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 13
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008439",
+          "componentSetKey": "04cd4b52aff7fca465b1e264c54654920add38cc",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 12,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=月",
+              "count": 9
+            },
+            {
+              "name": "Property 1=on",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008233",
+          "componentSetKey": null,
+          "standaloneKey": "ece46361f0c81465f8303212aeabbc24d65ab34c",
+          "remote": true,
+          "instanceCount": 9,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 9
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007687",
+          "componentSetKey": null,
+          "standaloneKey": "75995a498bcbd8250fa9213a04f6eadba48ffaf1",
+          "remote": false,
+          "instanceCount": 7,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 7
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Component 23",
+          "componentSetKey": "75874648a7fd0cf6723c3d351561d2911e0eee83",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=arrow-right-s-line",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Component 2",
+          "componentSetKey": "a095f603a9ca98c1de98dd6820e30990812de7c1",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=star-s-fill",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "star-s-fill",
+          "componentSetKey": null,
+          "standaloneKey": "fd95b3fa4dbd00d7333d12febff6c8a25033adf1",
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007770",
+          "componentSetKey": null,
+          "standaloneKey": "8e1110b33a696c1b5a2f5f024fe132595cc14f6a",
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "按钮",
+          "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "color=primary, variant=outline, size=small, status=default, rounded=on, full width=on",
+              "count": 2
+            },
+            {
+              "name": "color=primary, variant=solid, size=small, status=default, rounded=on, full width=on",
+              "count": 2
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "按钮",
+            "nodeId": "22008:192900"
+          }
+        },
+        {
+          "name": "母版/bnt",
+          "componentSetKey": "c31935d671e3ad81a27b3ad0bb517ace571d1475",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=small",
+              "count": 4
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/bnt",
+            "nodeId": "22008:193441"
+          }
+        },
+        {
+          "name": "Frame 427319222",
+          "componentSetKey": "5563737b28df048beca5d51e49760fd3e5bb041c",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 3
+            },
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/tab",
+            "nodeId": "22235:51615"
+          }
+        },
+        {
+          "name": "母版/2",
+          "componentSetKey": null,
+          "standaloneKey": "d1a22dc5f904b824949a798f560e4c862b157b7e",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/2",
+            "nodeId": "22235:51609"
+          }
+        },
+        {
+          "name": "Frame 1986",
+          "componentSetKey": null,
+          "standaloneKey": "78ea06e915dd13b351a5f16713e527773d7eb79e",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1984",
+          "componentSetKey": null,
+          "standaloneKey": "02c59438466020293ed77f28048173575fc02f62",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "引号",
+          "componentSetKey": null,
+          "standaloneKey": "58646054e2189aed3bdd234c28430b33363a23a3",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "话题标签",
+          "componentSetKey": "6975f2d99911e14d950ade22667c604c8941b4e2",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=策略",
+              "count": 2
+            },
+            {
+              "name": "Property 1=官方",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 2023",
+          "componentSetKey": null,
+          "standaloneKey": "2905c0a40093ca85b83b9c09a4f960f8c7c269b2",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/off",
+          "componentSetKey": null,
+          "standaloneKey": "fa64bab34d92bbf58592f8835967b406ad2679e3",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427321002",
+          "componentSetKey": "11e987945e3d614030c8060af7f888d8d0322f1a",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "二级组件/Tab",
+          "componentSetKey": "6e49e524c895a1c8c73e6956f64c0432f7318233",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 2
+            },
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "二级组件/Tab",
+            "nodeId": "22235:51620"
+          }
+        },
+        {
+          "name": "Frame 1000007845",
+          "componentSetKey": null,
+          "standaloneKey": "e25b64cfa57758cf58e63348003e5812cc090f78",
+          "remote": false,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008761",
+          "componentSetKey": "11770854034bfd0bb20a0f905c7fac11737dbfdc",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 3,
+          "variantCount": 3,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008021",
+          "componentSetKey": "8c8d3f027082de47f3ee7ca3c35fbdac07bfdcdd",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "小顾",
+          "componentSetKey": null,
+          "standaloneKey": "9b4d7ed817a81e84e1a84bc969c9c02c603910f0",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon",
+          "componentSetKey": "5ef874bdcbf5a9db490303515ad5ea69b18fd3ea",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=全球专区✅",
+              "count": 1
+            },
+            {
+              "name": "Property 1=高端理财",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008756",
+          "componentSetKey": "9593a74f5a9ed1003ae4399d873cc3ef973107cc",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "子tab选项卡✅",
+          "componentSetKey": "c6c837235a55c0e4c8124c479ef3d91eb3f8ec7b",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "等级=一级,尺寸=大,活动=tab1,数量=4",
+              "count": 1
+            },
+            {
+              "name": "等级=二级,尺寸=大,活动=tab1,数量=4",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "子tab选项卡✅",
+            "nodeId": "22235:51266"
+          }
+        },
+        {
+          "name": "Frame 1000008765",
+          "componentSetKey": "aefb2a7ee9b5fa6425b8f440c50270df5937f909",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant4",
+              "count": 1
+            },
+            {
+              "name": "Property 1=运营图",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame",
+          "componentSetKey": null,
+          "standaloneKey": "26275b5ad90d43c236e1129640226acce4311acf",
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008026",
+          "componentSetKey": null,
+          "standaloneKey": "e08847ec7a925960e5c75e3cf26b87557d74b914",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Component 15",
+          "componentSetKey": "b68024d60198508c6f05f01ba5e9bf24c2f4b492",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 1000008490",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Frame 1000007689",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008660",
+          "componentSetKey": "9cb1b058f5ba347a60891f6303cea96a84c297a8",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 325",
+          "componentSetKey": "b3b985c8adfcd37a413b6da6c6bf7ded9f42dc26",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant4",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008681",
+          "componentSetKey": null,
+          "standaloneKey": "f6c77c202aa054012066c98ab3c7d79b912b5b4e",
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007766",
+          "componentSetKey": null,
+          "standaloneKey": "3d21b8b6a542716573f89e4758b0c8b664557523",
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008511",
+          "componentSetKey": "05515893de70ed474e0868e91779d3609585fb78",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007773",
+          "componentSetKey": "109dfc8ff5fca5c387f35a95fb201569469c8a10",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "大V文章-标题+正文+图+评论",
+          "componentSetKey": null,
+          "standaloneKey": "22a7b1f57622b4c91c5af16a53defdbaffa75484",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "头像",
+          "componentSetKey": "d681d5db119273da5645fc6153eabf28baab6e02",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=用户1",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "同行天数",
+          "componentSetKey": "af08561ddb276a131f85d0c48721a3eab9ffb667",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=同行天数",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "小徽章 （佩戴）",
+          "componentSetKey": "a514c54449d6adc62493e7f57976f0202281dd28",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=新手进阶",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "关注按钮",
+          "componentSetKey": "48c9b12ba6a3d1716b7107385b7e86aad17051c7",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=互相关注",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "按钮icon",
+          "componentSetKey": "2a654a4db6c146548a12472795835fefe406cbef",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=互相关注",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "内容类型/状态",
+          "componentSetKey": "8d3757123e0a74c6b603e24f2d0dbec22941d476",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=精华2",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "标签行",
+          "componentSetKey": null,
+          "standaloneKey": "f31de73e770a87e85a869f0c92e5529c4e777f25",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "小组标签",
+          "componentSetKey": "196a205f00d74c0213f63e6f4ca7d52c681a4980",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=养老",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "chat-thread-line",
+          "componentSetKey": null,
+          "standaloneKey": "c5de8fc071a56bd629d94b0bfe18f165fb531d8b",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "话题/小组icon",
+          "componentSetKey": "73b7d1d934bba2156dd91701a7798fc1933b3132",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=组合icon",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "操作行",
+          "componentSetKey": null,
+          "standaloneKey": "7d31f26c18f17a6359f6abc61d1439bf5ff31f2a",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "点赞",
+          "componentSetKey": null,
+          "standaloneKey": "9d74408b7b0285b604303c1c6c5eceb892e21702",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "消息",
+          "componentSetKey": null,
+          "standaloneKey": "d714c21ca48c9c5549c69128815b8a20db211c07",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "证监会",
+          "componentSetKey": "896e4ea4744992b7f16d0a7aff0d2f26f7812732",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=平安",
+              "count": 1
+            },
+            {
+              "name": "Property 1=且慢",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "规模",
+          "componentSetKey": "5033ac5ee36aa0498cff32be6b89d5a0bf11064b",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007766",
+          "componentSetKey": "6abf0e8a5652e585ffd015e97768a83871152ee1",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=搜索",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "iPhone X (or newer)",
+          "componentSetKey": "91d69c167a748e97b7e634add5be2e6157792e22",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Time",
+          "componentSetKey": "e8c4d38370622abb1f0688ec68f1ca9922b3c169",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008651",
+          "componentSetKey": "5a83638a05855d657ae760b168c8173ddfd0f9f0",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "search-line",
+          "componentSetKey": null,
+          "standaloneKey": "90aab18bcaaf249f27a7bb724c682fb2135b84ee",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Component 10",
+          "componentSetKey": "9c60174fa59826309d770ae5f3446c2dd8de728b",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=通知",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "通知",
+          "componentSetKey": "6d8da6b6acb4fd485f8aeda531d871595057517e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=notification-2-line",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "消息提醒标签",
+          "componentSetKey": "7bf361d1ff165c1d1d4349da22ec3c6f50eded47",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=圆点8px",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "消息提醒标签",
+            "nodeId": "2602:30615"
+          }
+        },
+        {
+          "name": "Frame 1000008729",
+          "componentSetKey": "8fb417e20728088159f7c5acc52273e24aebab1a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319105",
+          "componentSetKey": "c94608990a3e2331688d58eec0cf96eae1fb129e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008630",
+          "componentSetKey": "7789c305375f24a17fee5f534a2a487005d68c66",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "稳钱配置",
+          "componentSetKey": "b3bcddf54a58e577c9d5867d0fb2e7cb719bb50f",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=icon-蓝色",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427321012",
+          "componentSetKey": null,
+          "standaloneKey": "c42f0602358fdb764b6ba2e0529e347c8302d702",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon",
+          "componentSetKey": null,
+          "standaloneKey": "2eb361679ab20a35f69e7aa68f86331f9e99f56c",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006980",
+          "componentSetKey": "e1d8d2ed74fa64014509c7bef77433f6efff6485",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=保险",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008792",
+          "componentSetKey": "a90e2f7d646e04f5c2b7b33490f0ba4df60974f6",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008791",
+          "componentSetKey": null,
+          "standaloneKey": "7463d5d23be7b6a69c10c6e9089c2800a9141519",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008779",
+          "componentSetKey": "c02f3ddd5c5bcde45792f1879c20bc16c5a00627",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "圆形",
+          "componentSetKey": null,
+          "standaloneKey": "e505d8cc878f3fc6dc621dca2c2c19e5b61ca448",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008780",
+          "componentSetKey": "82a3253888f41c06742661899f39ad6d556e67e1",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame",
+          "componentSetKey": "aa3837e4388089054c7d968c4e4e637e4fb6c81b",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant4",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007845",
+          "componentSetKey": null,
+          "standaloneKey": "75b54a47852e3da4d7dc0755dc23bc960ef3ae72",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "list-settings-line",
+          "componentSetKey": null,
+          "standaloneKey": "9558a5c25ad94a4b42baa6322648ec9e7e80d450",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008050",
+          "componentSetKey": null,
+          "standaloneKey": "c2d4a385628dc167099856cbdd9f7753493aa8cc",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007766",
+          "componentSetKey": null,
+          "standaloneKey": "b56e82bda0ad76169c3544c91aa1501806898e92",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "information-line",
+          "componentSetKey": null,
+          "standaloneKey": "97cdf2e81e8e80d9a43950aa79893725bf7ea52b",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007767",
+          "componentSetKey": "46720e5d83a73e8e7041a65e90f5d0db17fcedee",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008778",
+          "componentSetKey": null,
+          "standaloneKey": "0bbb584fa94448e0451bfc05caab3f3c47fa5a75",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008697",
+          "componentSetKey": "0b4bbff13a356a32711ca2cc849ae3dad4539985",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "攒钱",
+          "componentSetKey": "ed509d446355b51e93ad87534950af6046390ead",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 1000008670",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008433",
+          "componentSetKey": "57b1d67ad2eb3723d3ca769a9775c0a958d787fb",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant4",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007680",
+          "componentSetKey": "598f7eb3c76cb782723c11fb4111b287d14d80fe",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008430",
+          "componentSetKey": "1cacb4e5ab5a2d701654958d473d042f33e7ff70",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant7",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "攒钱计划",
+          "componentSetKey": "a2cef8cbe0be64b1f5c0f62730947b042a5338c2",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007838",
+          "componentSetKey": "2ca0ae6e72a2c8969006b3e651a4a9d3eb1dfd88",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007846",
+          "componentSetKey": null,
+          "standaloneKey": "35de99ace9c6688058262c21e263794ec39f1713",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008788",
+          "componentSetKey": "b711a1952a6e2c31a5f30d24f5bdb56c86644b3c",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008787",
+          "componentSetKey": null,
+          "standaloneKey": "fca84d519c1663d3fa163875548884e0180d39c9",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Group 1000007769",
+          "componentSetKey": "cf6a121775cffac0df1f735285343ece8c20ab7f",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "小场景",
+          "componentSetKey": "6766daab770c79966842ee59bb6054ce1f418b24",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=风景25",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008797",
+          "componentSetKey": null,
+          "standaloneKey": "3279811c83a39cd150919c28ac6d9e955efd2876",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008781",
+          "componentSetKey": "24d96d806a2e2d80ea34b175fcc47aede363a99c",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008799",
+          "componentSetKey": "f68fb73d2d77025a03ff4306e5fe63ec5a1f5ed7",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Component 25",
+          "componentSetKey": "9a785d938117a5fd5b715397a272d98d8563424f",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 1000008782",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008021",
+          "componentSetKey": "7575465db3fe18302c2619f42a5ac34211cf35f1",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "send-plane-fill",
+          "componentSetKey": null,
+          "standaloneKey": "d381c518657ce7b1c2cd4ff592f9b3d89fd84075",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000007741",
+          "componentSetKey": null,
+          "standaloneKey": "3b002d05b6dd418a415b62f5591937d5637c21ce",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008556",
+          "componentSetKey": null,
+          "standaloneKey": "a1b8df68754df797c1235759e1930cd447665468",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/Default",
+          "componentSetKey": null,
+          "standaloneKey": "ad8537eab942462fbda1860162e1a98e501bd9dc",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/Default",
+          "componentSetKey": null,
+          "standaloneKey": "faa1153ca916e6f5a443044fb3fd5751aea81f49",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/母版",
+          "componentSetKey": null,
+          "standaloneKey": "b44ce299441a4ade7bad4f6f4238fbc1d291e7c6",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar",
+          "componentSetKey": "0bba08bde211b8fff5e41cec5119a2d0985be1e9",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "首页",
+          "componentSetKey": "75c97ca11058e9bc0f81dde81a4127f2152620dd",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "资产",
+          "componentSetKey": "c12e3f916ff7faff071f19bdeeea64b61ec8ce73",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "f963200df2974801be15b2dfaa41a28aa4489574",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "3690d890050f508d0a5389bcfc10e7bb1800e349",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "投顾",
+            "nodeId": "14:5645"
+          }
+        },
+        {
+          "name": "发现-2",
+          "componentSetKey": "83bd83fe2675a4644a2a94164a0114d8178fa578",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的-3",
+          "componentSetKey": "5afa1fb9505a108a8d18c9846383510e6c35ddca",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的",
+          "componentSetKey": "69e7556b87a076daf6311b6322093dc3f3dd02de",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "我的",
+            "nodeId": "14:5648"
+          }
+        },
+        {
+          "name": "iOS / home / indicator / SF",
+          "componentSetKey": null,
+          "standaloneKey": "3484a2845f293f2275f6e2833f586a1ada9434bb",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        }
+      ],
+      "modules": [
+        {
+          "module": "顶部搜索",
+          "observedName": "Frame 1000007766",
+          "componentSetKey": "6abf0e8a5652e585ffd015e97768a83871152ee1",
+          "variant": "Property 1=搜索",
+          "remote": false,
+          "role": "页头",
+          "libraryIndex": null
+        },
+        {
+          "module": "定制方案卡",
+          "observedName": "Frame 1000008729",
+          "componentSetKey": "8fb417e20728088159f7c5acc52273e24aebab1a",
+          "variant": "Property 1=Default",
+          "remote": false,
+          "role": "首屏卡片",
+          "libraryIndex": null
+        },
+        {
+          "module": "信息流卡片",
+          "observedName": "Frame 1000008765",
+          "componentSetKey": "aefb2a7ee9b5fa6425b8f440c50270df5937f909",
+          "variant": "Property 1=Variant4 / Property 1=运营图",
+          "remote": false,
+          "role": "内容卡",
+          "libraryIndex": null
+        },
+        {
+          "module": "大V文章",
+          "observedName": "大V文章-标题+正文+图+评论",
+          "componentSetKey": "22a7b1f57622b4c91c5af16a53defdbaffa75484",
+          "variant": null,
+          "remote": true,
+          "role": "内容卡",
+          "libraryIndex": null
+        },
+        {
+          "module": "页面内按钮",
+          "observedName": "按钮",
+          "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+          "variant": "color=primary, size=small, rounded=on, full width=on；variant 有 outline 和 solid",
+          "remote": true,
+          "role": "卡片操作",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "按钮",
+            "nodeId": "22008:192900"
+          }
+        },
+        {
+          "module": "底部菜单",
+          "observedName": "bar/Default",
+          "componentSetKey": "ad8537eab942462fbda1860162e1a98e501bd9dc",
+          "variant": null,
+          "remote": true,
+          "role": "底部导航",
+          "libraryIndex": null
+        }
+      ]
+    },
+    {
+      "userLabel": "基金详情页",
+      "requirement": "策略详情展示与转入",
+      "pageType": "策略详情页",
+      "actualFrameNameNote": "链接节点的画板名是「策略详情页+不发车」，按画板原文记录，没有改成基金详情。",
+      "fileKey": "H7fsiFizkiOPvwlkFVfrlH",
+      "fileName": "2025策略详情迭代UI稿",
+      "nodeId": "5744:137219",
+      "frameName": "策略详情页+不发车",
+      "figmaPageName": "2025.8.11 策略详情增加大类资产视图 100%",
+      "url": "https://www.figma.com/design/H7fsiFizkiOPvwlkFVfrlH/2025%E7%AD%96%E7%95%A5%E8%AF%A6%E6%83%85%E8%BF%AD%E4%BB%A3UI%E7%A8%BF?node-id=5744-137219",
+      "width": 375,
+      "height": 3958,
+      "instanceTotal": 122,
+      "mainComponentCount": 67,
+      "components": [
+        {
+          "name": "Frame 1000007395",
+          "componentSetKey": "08b9bd833bb91f615c7869d76c2f8cdada552371",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 9,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 9
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "常规-文本标签",
+          "componentSetKey": "0e0bf38d2a407ef379742bf0c7a0b92f5cc4952d",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 6,
+          "variantCount": 4,
+          "topVariants": [
+            {
+              "name": "Property 1=小, Property 2=背景2, Property 3=橙色",
+              "count": 2
+            },
+            {
+              "name": "Property 1=中, Property 2=背景1, Property 3=蓝色",
+              "count": 2
+            },
+            {
+              "name": "Property 1=小, Property 2=描边, Property 3=深蓝",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "常规-文本标签",
+            "nodeId": "473:9398"
+          }
+        },
+        {
+          "name": "Frame 7379",
+          "componentSetKey": null,
+          "standaloneKey": "a3842931954f0cdf205e8b86577fdca02fea48d1",
+          "remote": true,
+          "instanceCount": 6,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 6
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "17pt小标题",
+          "componentSetKey": "5cf1b616d37eb9fd0cfe83844dc5aaa44b63e2bf",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "状态=组合3",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "二级组件/tab",
+          "componentSetKey": "d80159dd113939abe6b8aaade67680be1e021d1e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "tab=置灰",
+              "count": 4
+            },
+            {
+              "name": "tab=高亮",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "arrow-right-s-line",
+          "componentSetKey": null,
+          "standaloneKey": "1cf5443a0e0255cf065c6d6dbf38a5eb44bba48b",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 2029",
+          "componentSetKey": null,
+          "standaloneKey": "9fd091c0297501322279728d68005991fc13b7d0",
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon-问",
+          "componentSetKey": null,
+          "standaloneKey": "a566fd9b28635b3d893fc70d144a1615446e8d73",
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 739",
+          "componentSetKey": null,
+          "standaloneKey": "b280aab768f29affc726734bb0b3aaa29378a361",
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "箭头",
+          "componentSetKey": null,
+          "standaloneKey": "728f74dbc5608028ca7f1ed7257a84a2daa7de83",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1912",
+          "componentSetKey": null,
+          "standaloneKey": "008308932675fb9f17582d6706161bd4cb39995e",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "发车文章",
+          "componentSetKey": "7e9297c108a66dc78c1573482bc119fa55b204f4",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "二级组件/Tab",
+          "componentSetKey": "8b8b0f34bfe66805f16bb795a4fe4277de674e3a",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=高亮",
+              "count": 1
+            },
+            {
+              "name": "Property 1=置灰",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/曲线示意",
+          "componentSetKey": "62885c54a90813c9cf340d073ceeeadd5eb1baf9",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant5",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/组件",
+          "componentSetKey": null,
+          "standaloneKey": "975ebe6ac0ab33cec4263a98fde92b0743b5d5c9",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/icon确认",
+          "componentSetKey": "ab637669d117c273c93a6d6e995be6252973f1af",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=最大回撤",
+              "count": 1
+            },
+            {
+              "name": "Property 1=菱形-历史最高",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/组件2",
+          "componentSetKey": null,
+          "standaloneKey": "244cf7d514998bb5df87388214eadbe5d91fbe62",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "箭头4",
+          "componentSetKey": null,
+          "standaloneKey": "0067b34abfcb812fa12815ea4b4c446483d1692f",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 7308",
+          "componentSetKey": null,
+          "standaloneKey": "dd84ab5c36f91cae4e3503e57cf088b895280f18",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "arrow",
+          "componentSetKey": "625467deacd47fe780bb7f16481beabf2a39c62e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=arrow-right-s-line",
+              "count": 1
+            },
+            {
+              "name": "Property 1=arrow-down-s-line",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 2192",
+          "componentSetKey": "11bc905047efbb54d498fb5b06738cd0a3b7a40e",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "封面",
+          "componentSetKey": "a73de950682cff4551a755f1f083c438ccd96d04",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427320018",
+          "componentSetKey": null,
+          "standaloneKey": "c57df573cb4316930b19e98846b04d6a0caa92ae",
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 7276",
+          "componentSetKey": "4f04193ee85d8235c2ed42897291c32a7c178eec",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 427319922",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant5",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319956",
+          "componentSetKey": "ba8c827c8cab33212c7a445c2835e9a487d75285",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "常规-文本标签",
+          "componentSetKey": null,
+          "standaloneKey": "e48e95f2b6273c9ff26a27eb9bbf15e8ace987de",
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319941",
+          "componentSetKey": "b75feb172e81a5600326f1ea60dc139be99fbead",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "_文章链接",
+          "componentSetKey": null,
+          "standaloneKey": "d73d129cc70692416e7fc57a7c0a42192093ad85",
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 384",
+          "componentSetKey": "fca9e753e49813f328e457776b8503c4e93f55e1",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "tab=高亮",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "顶部导航-常规",
+          "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "模式=light, 类型=常规, 文本=off, icon=1, 小标题=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "顶部导航-常规",
+            "nodeId": "22287:143116"
+          }
+        },
+        {
+          "name": "iPhone X",
+          "componentSetKey": "1e943e0f8152cd655043162491cab0c6d709ae77",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "导航/导航",
+            "nodeId": "22287:143767"
+          }
+        },
+        {
+          "name": "iPhone X (or newer)",
+          "componentSetKey": "91d69c167a748e97b7e634add5be2e6157792e22",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Time",
+          "componentSetKey": "e8c4d38370622abb1f0688ec68f1ca9922b3c169",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/导航",
+          "componentSetKey": "467ba8298d31f7bdc90ca45b6c86725547c91d42",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "导航/导航",
+            "nodeId": "22305:139048"
+          }
+        },
+        {
+          "name": "arrow-left-s-line",
+          "componentSetKey": null,
+          "standaloneKey": "34f5e73a4512cb348f80a3f93f891151c212e198",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "share-box-fill",
+          "componentSetKey": null,
+          "standaloneKey": "f641838781ada782698db9351a70198b1155d398",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "常规-文本标签",
+          "componentSetKey": null,
+          "standaloneKey": "5ce99cbd4e911e235fad58768e34aa993319e20b",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "3690d890050f508d0a5389bcfc10e7bb1800e349",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "投顾",
+            "nodeId": "14:5645"
+          }
+        },
+        {
+          "name": "Frame 427320703",
+          "componentSetKey": "13b72a8d2e0ec416e1e30d686de1b9646ddfeccb",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "按钮",
+          "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "color=primary, variant=outline, size=small, status=default, rounded=on, full width=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "按钮",
+            "nodeId": "22008:192900"
+          }
+        },
+        {
+          "name": "母版/bnt",
+          "componentSetKey": "c31935d671e3ad81a27b3ad0bb517ace571d1475",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=small",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/bnt",
+            "nodeId": "22008:193441"
+          }
+        },
+        {
+          "name": "Group 427319537",
+          "componentSetKey": "c898acdd7bd73a2991dc4ceb90c90d5cdac749af",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=1",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/主tab选项卡",
+          "componentSetKey": "9e5ad38b50dac2e4c058d9010e746212e9f878a7",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "主tab选项卡",
+          "componentSetKey": "698927f2a2d643437bdb922380018608f04c7bef",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "分段=2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "放大收起",
+          "componentSetKey": null,
+          "standaloneKey": "4ee5518aa1e02c9a64b062b00bc4e8354137d163",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Rectangle 34624239/Default",
+          "componentSetKey": null,
+          "standaloneKey": "814f1e144137def6ce0136ddef864c2657464335",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "Rectangle 34624239/Default",
+            "nodeId": "13210:211893"
+          }
+        },
+        {
+          "name": "母版/曲线组件",
+          "componentSetKey": "10156482732c2d80885960e78a2b1644a188c43a",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=319",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "母版/曲线样式",
+          "componentSetKey": "9bb70f9a52980bf274806d29f7c45392161e04f2",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "类型=三列,样式=3-3,状态=默认,尺寸=285",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 7546",
+          "componentSetKey": null,
+          "standaloneKey": "bc49eec22fb23d983262d8131924744938319bd4",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "Frame 7546",
+            "nodeId": "13210:209730"
+          }
+        },
+        {
+          "name": "子tab选项卡（三）",
+          "componentSetKey": "aa78b5902eae08a97293cbb04fcd92f7cebc6e76",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "tab=5",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "策略亮点",
+          "componentSetKey": "0a9cdfcc4e908fed43838768f0778bd8bf3549f0",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427321217",
+          "componentSetKey": "69706321bed826b7b326b8a5305091f4b832dd0e",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=25.3.20",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "头像",
+          "componentSetKey": "385ae5e9f59161830231edf5b8153685a9449e3a",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427320873",
+          "componentSetKey": "5288847684b386a3d59525a4d8b0d26744f825b6",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427320824",
+          "componentSetKey": "50b13a381864eda05218b8b9e6d510fd900ff6dd",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=郭老师",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "认证母版",
+          "componentSetKey": null,
+          "standaloneKey": "7c675fd67b232bd85f947c4ddb752865078c807e",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000008907",
+          "componentSetKey": "27a41bf23c69308a56e87f3bdf676002b63e0bfc",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 1000007395",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "arrow-down-s-fill",
+          "componentSetKey": null,
+          "standaloneKey": "46df8935eedae514957ef052937db84ca0abecd9",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "确定饼图1",
+          "componentSetKey": "b413812290a3346ac92f87b3dac8bee9b46a229e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=基金分类",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "策略亮点",
+          "componentSetKey": "9632d54ebf86eceadde668f66ceaa7f3bb72cc92",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 2189",
+          "componentSetKey": "23e227b24e758fc6be914a8e88d68d28ee81f91f",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "且慢logo",
+          "componentSetKey": "b76379b9dc362d4b157b79a90975b6fa3d2940ed",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=且慢logo-平面",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "问号",
+          "componentSetKey": null,
+          "standaloneKey": "c82f2c0500d9e1df6798d3b0b3241264171fc70c",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "收藏",
+          "componentSetKey": null,
+          "standaloneKey": "0d510e6fdf718fd395f0446ae10dfe7b5adb25f2",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "更多介绍",
+          "componentSetKey": null,
+          "standaloneKey": "cbbeffaff92b19985b510e597b8738f9ef88867b",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "介绍",
+          "componentSetKey": null,
+          "standaloneKey": "c72d904037b1b827aa793ac2a9c936a77f0d788c",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "按钮/Home指示器",
+          "componentSetKey": null,
+          "standaloneKey": "eb0e770297c240270529b0b80f987b5593f48e0c",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        }
+      ],
+      "modules": [
+        {
+          "module": "顶部导航",
+          "observedName": "顶部导航-常规",
+          "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+          "variant": "模式=light, 类型=常规, 文本=off, icon=1, 小标题=off",
+          "remote": true,
+          "role": "页头",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "顶部导航-常规",
+            "nodeId": "22287:143116"
+          }
+        },
+        {
+          "module": "业绩图表卡",
+          "observedName": "Group 427319537",
+          "componentSetKey": "c898acdd7bd73a2991dc4ceb90c90d5cdac749af",
+          "variant": "Property 1=1",
+          "remote": true,
+          "role": "数据卡",
+          "libraryIndex": null
+        },
+        {
+          "module": "小节标题",
+          "observedName": "17pt小标题",
+          "componentSetKey": "5cf1b616d37eb9fd0cfe83844dc5aaa44b63e2bf",
+          "variant": "状态=组合3",
+          "remote": true,
+          "role": "卡片标题",
+          "libraryIndex": null
+        },
+        {
+          "module": "标签",
+          "observedName": "常规-文本标签",
+          "componentSetKey": "0e0bf38d2a407ef379742bf0c7a0b92f5cc4952d",
+          "variant": "小/背景2/橙色；中/背景1/蓝色",
+          "remote": true,
+          "role": "标签",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "常规-文本标签",
+            "nodeId": "473:9398"
+          }
+        },
+        {
+          "module": "分段切换",
+          "observedName": "二级组件/tab",
+          "componentSetKey": "d80159dd113939abe6b8aaade67680be1e021d1e",
+          "variant": "tab=置灰；tab=高亮",
+          "remote": true,
+          "role": "图表切换",
+          "libraryIndex": null
+        },
+        {
+          "module": "底部操作",
+          "observedName": null,
+          "componentSetKey": null,
+          "variant": null,
+          "remote": null,
+          "role": "定投与转入是画板内的 FRAME 和文字，没有挂到组件实例",
+          "libraryIndex": null
+        }
+      ]
+    },
+    {
+      "userLabel": "资产页面",
+      "requirement": "老用户资产总览与持仓列表",
+      "pageType": "资产页",
+      "fileKey": "1H72oJaofrdz9tL01PX9hr",
+      "fileName": "💰-资产页UI稿-（2.0）",
+      "nodeId": "222:137023",
+      "frameName": "iPhone 13 mini - 58",
+      "figmaPageName": "2024.2资产页-老用户 100% （已上线）",
+      "url": "https://www.figma.com/design/1H72oJaofrdz9tL01PX9hr/%F0%9F%92%B0-%E8%B5%84%E4%BA%A7%E9%A1%B5UI%E7%A8%BF-%EF%BC%882.0%EF%BC%89?node-id=222-137023",
+      "width": 375,
+      "height": 2156,
+      "instanceTotal": 123,
+      "mainComponentCount": 60,
+      "components": [
+        {
+          "name": "Frame 1000006908",
+          "componentSetKey": "cf6c7fadf03b98553006f50392df6088183613b9",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 16,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 16
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "常规-文本标签",
+          "componentSetKey": "0e0bf38d2a407ef379742bf0c7a0b92f5cc4952d",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=小, Property 2=描边, Property 3=蓝色",
+              "count": 4
+            },
+            {
+              "name": "Property 1=小, Property 2=背景2, Property 3=绿色",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "常规-文本标签",
+            "nodeId": "473:9398"
+          }
+        },
+        {
+          "name": "Frame 427321002",
+          "componentSetKey": "11e987945e3d614030c8060af7f888d8d0322f1a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon-彩色ok",
+          "componentSetKey": "d863dddcd5bebc83fe152dbdc190a7042c56831e",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 5,
+          "variantCount": 5,
+          "topVariants": [
+            {
+              "name": "Property 1=收益日历",
+              "count": 1
+            },
+            {
+              "name": "Property 1=交易记录",
+              "count": 1
+            },
+            {
+              "name": "Property 1=买入",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006876",
+          "componentSetKey": "2008aff09be29bb664786107e07c98ad0c0e5a25",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 5,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=账户",
+              "count": 4
+            },
+            {
+              "name": "Property 1=四笔钱",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon",
+          "componentSetKey": "11effe3d60125190a40d99b9b60f5f6af17b43cb",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 4,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 3
+            },
+            {
+              "name": "Property 1=information-line",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "arrow-right-s-line",
+          "componentSetKey": null,
+          "standaloneKey": "7c6bcddef4611f6ca67497eec3b793104b238c5c",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319222",
+          "componentSetKey": "5563737b28df048beca5d51e49760fd3e5bb041c",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 3
+            },
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/tab",
+            "nodeId": "22235:51615"
+          }
+        },
+        {
+          "name": "母版/2",
+          "componentSetKey": null,
+          "standaloneKey": "d1a22dc5f904b824949a798f560e4c862b157b7e",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/2",
+            "nodeId": "22235:51609"
+          }
+        },
+        {
+          "name": "账户",
+          "componentSetKey": "67877b15e82c89cc827afa363135ce82818659f4",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "icon彩色",
+          "componentSetKey": "936903e14c82682c02d5553ae0317375af80f849",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 3,
+          "topVariants": [
+            {
+              "name": "Property 1=父母养老",
+              "count": 2
+            },
+            {
+              "name": "Property 1=教育",
+              "count": 1
+            },
+            {
+              "name": "Property 1=购房",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "灰色",
+          "componentSetKey": "4323cb47061201dca10affcccddc8ccb9ce4bcb6",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 3,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant8",
+              "count": 2
+            },
+            {
+              "name": "Property 1=深造",
+              "count": 1
+            },
+            {
+              "name": "Property 1=Variant9",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/off",
+          "componentSetKey": null,
+          "standaloneKey": "fa64bab34d92bbf58592f8835967b406ad2679e3",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "数据指标",
+          "componentSetKey": null,
+          "standaloneKey": "ae106f131c9964a16b415d16fc3ba95e13ba3472",
+          "remote": false,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "按钮",
+          "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 2,
+          "topVariants": [
+            {
+              "name": "color=neutral, variant=faded, size=small, status=default, rounded=off, full width=on",
+              "count": 1
+            },
+            {
+              "name": "color=primary, variant=solid, size=small, status=default, rounded=off, full width=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "按钮",
+            "nodeId": "22008:192900"
+          }
+        },
+        {
+          "name": "母版/bnt",
+          "componentSetKey": "c31935d671e3ad81a27b3ad0bb517ace571d1475",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=small",
+              "count": 2
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "母版/bnt",
+            "nodeId": "22008:193441"
+          }
+        },
+        {
+          "name": "运营",
+          "componentSetKey": "004f6557df826d738590f00618a2d8a7ef379e08",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bill-fill",
+          "componentSetKey": "d0feaaf3b492832785f4e26e98a58a326a3c96a2",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319961",
+          "componentSetKey": "86b304a9a229f417490e970ac981c4f592ad387a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Frame 1000006931",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006931",
+          "componentSetKey": "759ed47eea22e9456fb73301d870788f011da537",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 2,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 2
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "BG",
+          "componentSetKey": "b208adc4699515bdc8704e83f9b5d0c01e312ab2",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006982",
+          "componentSetKey": "fde7e3d56f28aa4ab936da336fdcae27ff111f94",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant4",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "顶部导航-常规",
+          "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "模式=light, 类型=一级页, 文本=off, icon=0, 小标题=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "顶部导航-常规",
+            "nodeId": "22287:143116"
+          }
+        },
+        {
+          "name": "iPhone X",
+          "componentSetKey": "1e943e0f8152cd655043162491cab0c6d709ae77",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "导航/导航",
+            "nodeId": "22287:143767"
+          }
+        },
+        {
+          "name": "iPhone X (or newer)",
+          "componentSetKey": "91d69c167a748e97b7e634add5be2e6157792e22",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Time",
+          "componentSetKey": "e8c4d38370622abb1f0688ec68f1ca9922b3c169",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Mode=Light, Type=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006981",
+          "componentSetKey": "e226ff551d34c0495c5ea5cbc5dc11f023f588bd",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Light",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "小顾",
+          "componentSetKey": null,
+          "standaloneKey": "9b4d7ed817a81e84e1a84bc969c9c02c603910f0",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006980",
+          "componentSetKey": "e1d8d2ed74fa64014509c7bef77433f6efff6485",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=保险",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "菜单",
+          "componentSetKey": null,
+          "standaloneKey": "740d2010cb99d47bf7f032d23ef279a56b1a4073",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006949",
+          "componentSetKey": "4e791df387b179902b3aac3eb1826b7cc4784b35",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=常规",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "eye-line",
+          "componentSetKey": "eb10656fb95d6b8b123495d640d1026913d06a7a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006905",
+          "componentSetKey": "ae0d2592b48b0d707a79666879770b67dd779715",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427320995",
+          "componentSetKey": "7ebfc0a331843fe2a4171c878f9ad8439f41ac2a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=5个",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006879/小顾陪伴",
+          "componentSetKey": null,
+          "standaloneKey": "a1277d10b687bea488e3783b0b2584582a1093e9",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006978",
+          "componentSetKey": "89feaf65652b8d8ed47210a6ba0647cf2f1e3d6a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=爱心",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "close-line",
+          "componentSetKey": null,
+          "standaloneKey": "7b84f9d7c349b462441c8a87f58820aff6d1208f",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006906",
+          "componentSetKey": "c34985ca96b89394d4670c13c02d00d8e35fb062",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=账户",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006940",
+          "componentSetKey": "079fad5706e4576c680890c877ca061678f1bb40",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006940/Variant4",
+          "componentSetKey": null,
+          "standaloneKey": "ac384559e7206a8825ef9fe86159722adf0777f4",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319988",
+          "componentSetKey": "2488ed3e6cc2fb3e42d6b369c28b94dc8e0a8187",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "子tab选项卡✅",
+          "componentSetKey": "c6c837235a55c0e4c8124c479ef3d91eb3f8ec7b",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "等级=二级,尺寸=大,活动=tab1,数量=4",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "子tab选项卡✅",
+            "nodeId": "22235:51266"
+          }
+        },
+        {
+          "name": "Frame 1000006937",
+          "componentSetKey": "55330585295805e6f877ac9aec74b3fcad987d2a",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427320195",
+          "componentSetKey": "9eb23dec42e5d4488359dd183db0079bcc917018",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant2",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006988",
+          "componentSetKey": "b3901c4c739963e420b989853d60b5e12681d769",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=add-line",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "add-line",
+          "componentSetKey": null,
+          "standaloneKey": "81ed4424f100f515238c8929a5915ff7a645c398",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "保险",
+          "componentSetKey": "60492cac0389ae7541559a424ecb1e4f1c91d891",
+          "standaloneKey": null,
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar",
+          "componentSetKey": null,
+          "standaloneKey": "46c6003eb0c6e80b7d8599ac939277a55be71745",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/Default",
+          "componentSetKey": null,
+          "standaloneKey": "0812f655b6d7c9018610142bf0fa786d510e8ad3",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/Default",
+          "componentSetKey": null,
+          "standaloneKey": "faa1153ca916e6f5a443044fb3fd5751aea81f49",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/母版",
+          "componentSetKey": null,
+          "standaloneKey": "b44ce299441a4ade7bad4f6f4238fbc1d291e7c6",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "首页",
+          "componentSetKey": "75c97ca11058e9bc0f81dde81a4127f2152620dd",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "资产",
+          "componentSetKey": "c12e3f916ff7faff071f19bdeeea64b61ec8ce73",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "f963200df2974801be15b2dfaa41a28aa4489574",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "3690d890050f508d0a5389bcfc10e7bb1800e349",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "投顾",
+            "nodeId": "14:5645"
+          }
+        },
+        {
+          "name": "bar",
+          "componentSetKey": "0bba08bde211b8fff5e41cec5119a2d0985be1e9",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "发现-2",
+          "componentSetKey": "83bd83fe2675a4644a2a94164a0114d8178fa578",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的-3",
+          "componentSetKey": "5afa1fb9505a108a8d18c9846383510e6c35ddca",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的",
+          "componentSetKey": "69e7556b87a076daf6311b6322093dc3f3dd02de",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "我的",
+            "nodeId": "14:5648"
+          }
+        },
+        {
+          "name": "iOS / home / indicator / SF",
+          "componentSetKey": null,
+          "standaloneKey": "3484a2845f293f2275f6e2833f586a1ada9434bb",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        }
+      ],
+      "modules": [
+        {
+          "module": "页头",
+          "observedName": "Frame 1000006982",
+          "componentSetKey": "fde7e3d56f28aa4ab936da336fdcae27ff111f94",
+          "variant": "Property 1=Variant4",
+          "remote": false,
+          "role": "页头",
+          "libraryIndex": null
+        },
+        {
+          "module": "资产摘要卡",
+          "observedName": "Frame 1000006949",
+          "componentSetKey": "4e791df387b179902b3aac3eb1826b7cc4784b35",
+          "variant": "Property 1=常规",
+          "remote": false,
+          "role": "资产数字",
+          "libraryIndex": null
+        },
+        {
+          "module": "快捷入口",
+          "observedName": "Frame 427320995",
+          "componentSetKey": "7ebfc0a331843fe2a4171c878f9ad8439f41ac2a",
+          "variant": "Property 1=5个",
+          "remote": false,
+          "role": "金刚位",
+          "libraryIndex": null
+        },
+        {
+          "module": "持仓账户卡",
+          "observedName": "账户",
+          "componentSetKey": "67877b15e82c89cc827afa363135ce82818659f4",
+          "variant": "Property 1=Default",
+          "remote": false,
+          "role": "持仓列表",
+          "libraryIndex": null
+        },
+        {
+          "module": "标签",
+          "observedName": "常规-文本标签",
+          "componentSetKey": "0e0bf38d2a407ef379742bf0c7a0b92f5cc4952d",
+          "variant": "小/描边/蓝色；小/背景2/绿色",
+          "remote": true,
+          "role": "标签",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "常规-文本标签",
+            "nodeId": "473:9398"
+          }
+        },
+        {
+          "module": "卡片按钮",
+          "observedName": "按钮",
+          "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+          "variant": "rounded=off, full width=on；neutral faded 与 primary solid",
+          "remote": true,
+          "role": "卡片操作",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "按钮",
+            "nodeId": "22008:192900"
+          }
+        },
+        {
+          "module": "底部菜单",
+          "observedName": "bar",
+          "componentSetKey": "46c6003eb0c6e80b7d8599ac939277a55be71745",
+          "variant": null,
+          "remote": false,
+          "role": "底部导航",
+          "libraryIndex": null
+        }
+      ]
+    },
+    {
+      "userLabel": "个人中心",
+      "requirement": "个人中心与新手权益入口",
+      "pageType": "个人中心",
+      "fileKey": "HSlvUP3485n9H1feQlfsfw",
+      "fileName": "👤-我的页",
+      "nodeId": "1563:14047",
+      "frameName": "Component 64",
+      "figmaPageName": "2025.11.24 新手版增加权益入口",
+      "url": "https://www.figma.com/design/HSlvUP3485n9H1feQlfsfw/%F0%9F%91%A4-%E6%88%91%E7%9A%84%E9%A1%B5?node-id=1563-14047",
+      "width": 375,
+      "height": 1105,
+      "instanceTotal": 44,
+      "mainComponentCount": 24,
+      "components": [
+        {
+          "name": "消息/1行2列",
+          "componentSetKey": null,
+          "standaloneKey": "9ce8c1225a566d6928ee60b2d050d65ffff8c463",
+          "remote": true,
+          "instanceCount": 12,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 12
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000006509",
+          "componentSetKey": null,
+          "standaloneKey": "8137f4add05c7467cf420b6a85d53e630611c6fb",
+          "remote": true,
+          "instanceCount": 5,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 5
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/off",
+          "componentSetKey": null,
+          "standaloneKey": "fa64bab34d92bbf58592f8835967b406ad2679e3",
+          "remote": true,
+          "instanceCount": 4,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 4
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "分割线",
+          "componentSetKey": "281d5327309e55fe81da0f03257a8637e77e7381",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 3,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "尺寸=343",
+              "count": 3
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427319551",
+          "componentSetKey": null,
+          "standaloneKey": "42d16a64ff6ce682ab14dd5f3e5e048e88acc21f",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/Default",
+          "componentSetKey": null,
+          "standaloneKey": "faa1153ca916e6f5a443044fb3fd5751aea81f49",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar/母版",
+          "componentSetKey": null,
+          "standaloneKey": "b44ce299441a4ade7bad4f6f4238fbc1d291e7c6",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "首页",
+          "componentSetKey": "75c97ca11058e9bc0f81dde81a4127f2152620dd",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "资产",
+          "componentSetKey": "c12e3f916ff7faff071f19bdeeea64b61ec8ce73",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "f963200df2974801be15b2dfaa41a28aa4489574",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "投顾",
+          "componentSetKey": "3690d890050f508d0a5389bcfc10e7bb1800e349",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "投顾",
+            "nodeId": "14:5645"
+          }
+        },
+        {
+          "name": "发现-2",
+          "componentSetKey": "83bd83fe2675a4644a2a94164a0114d8178fa578",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "bar",
+          "componentSetKey": "0bba08bde211b8fff5e41cec5119a2d0985be1e9",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的-3",
+          "componentSetKey": "5afa1fb9505a108a8d18c9846383510e6c35ddca",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "我的",
+          "componentSetKey": "69e7556b87a076daf6311b6322093dc3f3dd02de",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "高亮=on",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "我的",
+            "nodeId": "14:5648"
+          }
+        },
+        {
+          "name": "iOS / home / indicator / SF",
+          "componentSetKey": null,
+          "standaloneKey": "3484a2845f293f2275f6e2833f586a1ada9434bb",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "顶部导航-常规",
+          "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "模式=light, 类型=常规, 文本=on, icon=0, 小标题=off",
+              "count": 1
+            }
+          ],
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "顶部导航-常规",
+            "nodeId": "22287:143116"
+          }
+        },
+        {
+          "name": "男",
+          "componentSetKey": null,
+          "standaloneKey": "775f8394118eda0fe003e2ac7a0a8284956bec8b",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 427321296/Variant3",
+          "componentSetKey": null,
+          "standaloneKey": "8628df9391c169c7ccf6a1a9e175379ffad284dd",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000009410",
+          "componentSetKey": "25cc8495f52379fa1d45cae14c332da55212b61e",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Variant3",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame",
+          "componentSetKey": "ff9a3f3679673435eaa07f77e9f101bb55752132",
+          "standaloneKey": null,
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "Property 1=Default",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "条形",
+          "componentSetKey": null,
+          "standaloneKey": "a23b8ba39c4d374080f8482a852fad9c2ef01f47",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "消息列表",
+          "componentSetKey": null,
+          "standaloneKey": "3562eea1ef113ea828ea5a6f0616a63e20353279",
+          "remote": true,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        },
+        {
+          "name": "Frame 1000009377",
+          "componentSetKey": null,
+          "standaloneKey": "1990a7874e17a1af7a708b0eac1fe64e13676293",
+          "remote": false,
+          "instanceCount": 1,
+          "variantCount": 1,
+          "topVariants": [
+            {
+              "name": "(standalone)",
+              "count": 1
+            }
+          ],
+          "libraryIndex": null
+        }
+      ],
+      "modules": [
+        {
+          "module": "顶部导航",
+          "observedName": "顶部导航-常规",
+          "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+          "variant": "模式=light, 类型=常规, 文本=on, icon=0, 小标题=off",
+          "remote": true,
+          "role": "页头",
+          "libraryIndex": {
+            "library": "qieman-mobile",
+            "name": "顶部导航-常规",
+            "nodeId": "22287:143116"
+          }
+        },
+        {
+          "module": "权益条",
+          "observedName": "Frame 1000009410",
+          "componentSetKey": "25cc8495f52379fa1d45cae14c332da55212b61e",
+          "variant": "Property 1=Variant3",
+          "remote": true,
+          "role": "入口",
+          "libraryIndex": null
+        },
+        {
+          "module": "菜单行",
+          "observedName": "消息/1行2列",
+          "componentSetKey": "9ce8c1225a566d6928ee60b2d050d65ffff8c463",
+          "variant": null,
+          "remote": true,
+          "role": "列表行",
+          "libraryIndex": null
+        },
+        {
+          "module": "分割线",
+          "observedName": "分割线",
+          "componentSetKey": "281d5327309e55fe81da0f03257a8637e77e7381",
+          "variant": "尺寸=343",
+          "remote": true,
+          "role": "列表分隔",
+          "libraryIndex": null
+        },
+        {
+          "module": "底部菜单",
+          "observedName": "Frame 427319551",
+          "componentSetKey": "42d16a64ff6ce682ab14dd5f3e5e048e88acc21f",
+          "variant": null,
+          "remote": true,
+          "role": "底部导航",
+          "libraryIndex": null
+        }
+      ],
+      "inventoryNote": "该画板是 COMPONENT。实例清单按第一次完整遍历的 44 个实例、24 个主组件记录。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+---
+description: 更新任何 Skill 时必须保留迭代记录。创建或修改 SKILL.md、skill 目录时，追加 references/changelog.md，不删旧条目。
+globs: **/SKILL.md
+alwaysApply: false
+---
+
+# Skill 迭代记录
+
+每一次 skill 更新都保留迭代记录。
+
+改规则、资源、版本或结构时，同一轮完成：
+
+1. 在该 skill 的 `references/changelog.md` **追加**一条，放在旧条目之上。没有文件就新建。
+2. 不删除、不改写已有条目。
+3. `SKILL.md` 基本信息保留 **迭代说明**，链到 `references/changelog.md`。没有这一行就补上。
+4. 同步改版本号和更新日期。
+5. 条目写清日期、版本、相对上一版改了什么。
+
+```markdown
+## 2026-12-10 · 1.1.0 标题
+
+相对上一版改了什么。
+```
+
+记录放 `references/changelog.md`。不写入 `prd.md`，也不把整份历史贴进 `SKILL.md` 正文。

@@ -57,8 +57,8 @@
       --chart-cash: #DBEBFF;
       --chart-wallet: #EA9500;
 
-      --font-sans: PingFang SC, MiSans, system-ui, -apple-system, sans-serif;
-      --font-number: MiSans, DIN Alternate, PingFang SC, system-ui, sans-serif;
+      --font-sans: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
+      --font-number: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
       --font-mono: Courier New, ui-monospace, monospace;
 
       --radius-none: 0px;
@@ -79,17 +79,34 @@
       --space-xxl: 48px;
       --space-section: 64px;
       --space-h5-safe: 16px;
+      --space-pc-safe: 32px;
+      --space-pc-safe-wide: 48px;
 
       --shadow-none: none;
       --shadow-card-soft: 0 2px 8px rgba(27, 136, 238, 0.06);
       --shadow-floating: 0 8px 24px rgba(30, 62, 98, 0.08);
+      --shadow-toast-heavy: 0 15px 32px rgba(0, 0, 0, 0.10), 0 -2px 15px rgba(0, 0, 0, 0.04);
 
-      --icon-size-sm: 16px;
-      --icon-size-md: 20px;
-      --icon-size-lg: 24px;
-      --icon-size-xl: 32px;
+      --icon-size-12: 12px;
+      --icon-size-14: 14px;
+      --icon-size-16: 16px;
+      --icon-size-18: 18px;
+      --icon-size-20: 20px;
+      --icon-size-22: 22px;
+      --icon-size-24: 24px;
+      --icon-size-28: 28px;
+      --icon-size-32: 32px;
+      --icon-size-36: 36px;
+      --icon-size-48: 48px;
+      --icon-size-sm: var(--icon-size-16);
+      --icon-size-md: var(--icon-size-20);
+      --icon-size-lg: var(--icon-size-24);
+      --icon-size-xl: var(--icon-size-32);
 
       --phone-w: 375px;
+      --phone-h: 812px;
+      --canvas-w: var(--phone-w);
+      --canvas-h: var(--phone-h);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -99,6 +116,7 @@
     body {
       min-height: 100vh;
       font-family: var(--font-sans);
+      font-synthesis: none;
       color: var(--text-primary);
       background: var(--surface-page);
       -webkit-font-smoothing: antialiased;
@@ -106,7 +124,7 @@
 
     .phone {
       width: var(--phone-w);
-      min-height: 100vh;
+      min-height: var(--phone-h);
       margin: 0 auto;
       background: var(--surface-page);
       display: flex;
@@ -117,19 +135,32 @@
     .nav {
       display: flex;
       align-items: center;
-      justify-content: space-between;
       height: 44px;
       padding: 0 var(--space-h5-safe);
-      background: var(--surface-card);
-      border-bottom: 1px solid var(--border-default);
+      background: transparent;
       flex-shrink: 0;
     }
 
-    .nav img { height: 20px; width: auto; }
+    .nav-back,
+    .nav-side {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      min-width: 0;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+    .nav-side { justify-content: flex-end; }
+    .nav-back i { font-size: 24px; color: var(--text-primary); line-height: 1; }
     .nav-title {
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.35;
+      flex: 1;
+      margin: 0;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+      color: var(--text-primary);
     }
 
     .scroll {
@@ -218,13 +249,16 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 12px 24px;
+      width: 100%;
+      min-height: 49px;
+      padding: 12px 32px;
       background: var(--brand-primary);
       color: var(--on-primary);
-      font-size: 16px;
-      font-weight: 600;
-      border-radius: var(--radius-sm);
+      border: 0.5px solid var(--border-primary);
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 25px;
+      border-radius: var(--radius-pill);
     }
 
     .btn-primary:active {
@@ -290,25 +324,35 @@
     .toast {
       position: absolute;
       left: 50%;
-      bottom: calc(56px + env(safe-area-inset-bottom, 0px) + 16px);
-      transform: translateX(-50%);
-      background: rgba(51, 51, 51, 0.92);
-      color: var(--text-inverse);
-      font-size: 14px;
-      padding: 10px 18px;
-      border-radius: var(--radius-sm);
-      z-index: 20;
+      top: 50%;
+      transform: translate(-50%, -50%);
       display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      max-width: 240px;
+      padding: 16px 40px;
+      background: var(--surface-card);
+      color: var(--text-secondary);
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.4;
+      text-align: center;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-toast-heavy);
+      z-index: 30;
+      pointer-events: none;
     }
+    .toast i { font-size: 24px; line-height: 1; color: var(--brand-primary); }
   </style>
 </head>
 <body>
   <!-- 产出放到项目目录时，把 logo 路径改成可访问的 SVG；源文件在 assets/logos/ -->
   <div class="phone">
     <header class="nav">
-      <img src="../logos/且慢logo/且慢logo-Regular.svg" alt="且慢" height="20" />
-      <span class="nav-title">页面标题</span>
-      <i class="ri-information-line icon-standard" aria-hidden="true"></i>
+      <button class="nav-back" type="button" aria-label="返回"><i class="ri-arrow-left-s-line" aria-hidden="true"></i></button>
+      <h1 class="nav-title">页标题</h1>
+      <span class="nav-side"></span>
     </header>
     <main class="scroll">
       <section class="summary-card">
@@ -347,7 +391,7 @@
       <a href="#"><i class="ri-group-line" aria-hidden="true"></i>圈子</a>
       <a href="#"><i class="ri-user-line" aria-hidden="true"></i>我的</a>
     </nav>
-    <div class="toast" role="status">已保存</div>
+    <div class="toast" role="status"><i class="ri-checkbox-circle-line" aria-hidden="true"></i><p>操作成功</p></div>
   </div>
 </body>
 </html>

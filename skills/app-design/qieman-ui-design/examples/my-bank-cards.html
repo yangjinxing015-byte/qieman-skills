@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>我的银行卡 · 且慢 App 原型</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet" />
+  <style>
+    /* token 真源：../references/tokens.yaml → 映射规则见 SKILL.md */
+    :root {
+      --brand-primary: #1B88EE;
+      --brand-primary-pressed: #0F78D4;
+      --brand-primary-focus: #1580E0;
+      --brand-poster: #3180EC;
+      --brand-primary-faded: #F0F6FF;
+
+      --text-primary: #333333;
+      --text-secondary: #606060;
+      --text-tertiary: #999999;
+      --text-disabled: #CCCCCC;
+      --text-inverse: #FFFFFF;
+
+      --semantic-error: #FA440C;
+      --semantic-warning: #EA9500;
+      --semantic-success: #07AD8F;
+      --semantic-error-faded: #FEEDE9;
+      --semantic-warning-faded: #FFFAEF;
+
+      --surface-page: #F9FAFB;
+      --surface-card: #FFFFFF;
+      --surface-card-subtle: #F9FAFB;
+      --surface-card-muted: #F7F7F7;
+      --surface-summary: #DBEBFF;
+
+      --border-default: #D8D8D8;
+      --border-primary: #1B88EE;
+      --border-primary-subtle: #9CCBF8;
+      --border-warning-subtle: #FFDC9E;
+      --border-error-subtle: #FAB6A5;
+
+      --on-primary: #FFFFFF;
+      --on-dark: #FFFFFF;
+
+      --font-sans: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
+      --font-number: PingFang SC, Hiragino Sans GB, Noto Sans SC, Microsoft YaHei, system-ui, sans-serif;
+      --font-mono: Courier New, ui-monospace, monospace;
+
+      --radius-none: 0px;
+      --radius-xs: 4px;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 24px;
+      --radius-pill: 9999px;
+      --radius-full: 9999px;
+
+      --space-xxs: 4px;
+      --space-xs: 8px;
+      --space-sm: 12px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-xxl: 48px;
+      --space-h5-safe: 16px;
+
+      --shadow-none: none;
+      --shadow-card-soft: 0 2px 8px rgba(27, 136, 238, 0.06);
+      --shadow-floating: 0 8px 24px rgba(30, 62, 98, 0.08);
+
+      --icon-size-sm: 16px;
+      --icon-size-md: 20px;
+      --icon-size-lg: 24px;
+      --icon-size-xl: 32px;
+
+      --phone-w: 375px;
+      --phone-h: 812px;
+      --upgrade-start: #EDD3C4;
+      --upgrade-mid: #FCF7ED;
+      --upgrade-end: #FBDED1;
+      --upgrade-text: #68391C;
+      --page-mask: rgba(15, 37, 64, 0.42);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+    input { font: inherit; color: inherit; }
+
+    html, body { height: 100%; overflow: hidden; }
+    body {
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      font-synthesis: none;
+      color: var(--text-primary);
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 0%, rgba(27, 136, 238, 0.12), transparent 55%),
+        #E8EEF5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .stage { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .stage-label { font-size: 13px; line-height: 1.45; color: var(--text-tertiary); }
+
+    .phone {
+      width: var(--phone-w);
+      height: var(--phone-h);
+      background: var(--surface-page);
+      border-radius: 40px;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 24px 64px rgba(30, 62, 98, 0.18);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 430px;
+      background: linear-gradient(180deg, #DFECFF 6.68%, rgba(237, 246, 254, 0) 98.36%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .status-bar {
+      height: 44px;
+      padding: 14px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: var(--font-number);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 2;
+    }
+    .status-icons {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 15px;
+      color: var(--text-primary);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 44px;
+      padding: 0 var(--space-h5-safe);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 2;
+    }
+    .nav-btn {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      color: var(--text-primary);
+    }
+    .nav-btn i { font-size: var(--icon-size-lg); line-height: 1; }
+    .nav-btn:active { opacity: 0.55; }
+    .nav-title {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+      text-align: center;
+    }
+
+    .scroll {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px 16px 34px;
+      position: relative;
+      z-index: 1;
+    }
+    .scroll::-webkit-scrollbar { width: 0; }
+
+    .page-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 32px;
+      margin-bottom: var(--space-lg);
+    }
+    .page-head h1 {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 32px;
+    }
+    .add-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 44px;
+      padding: 0 2px 0 8px;
+      color: var(--brand-primary);
+      font-size: 14px;
+      line-height: 22px;
+    }
+    .add-link i { font-size: var(--icon-size-md); line-height: 1; }
+    .add-link:active { opacity: 0.7; }
+    .add-link:disabled { color: var(--text-disabled); }
+
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .bank-card {
+      background: var(--surface-card);
+      border-radius: var(--radius-md);
+      padding: 20px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 50px;
+      text-align: left;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+    .card-head-toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+      text-align: left;
+      min-height: 44px;
+    }
+    .card-head-main {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .bank-logo {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      border-radius: var(--radius-full);
+      overflow: hidden;
+      background: var(--surface-card);
+    }
+    .bank-logo img,
+    .bank-logo svg {
+      width: 32px;
+      height: 32px;
+      display: block;
+    }
+    .bank-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-inverse);
+      font-size: 13px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .card-name {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+    }
+    .card-no {
+      margin-top: 2px;
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-secondary);
+      font-family: var(--font-number);
+    }
+    .card-head-side {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .upgrade-tag {
+      height: 20px;
+      padding: 1px 8px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(240deg, var(--upgrade-start) 7.15%, var(--upgrade-mid) 44.6%, var(--upgrade-end) 78.67%);
+      color: var(--upgrade-text);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 17px;
+      white-space: nowrap;
+    }
+    .chevron {
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-tertiary);
+      transition: transform 0.2s ease;
+    }
+    .chevron i { font-size: var(--icon-size-md); line-height: 1; }
+    .bank-card.is-collapsed .chevron { transform: rotate(180deg); }
+
+    .card-meta {
+      padding-bottom: var(--space-md);
+      border-bottom: 0.5px solid var(--border-default);
+    }
+    .limit-text {
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--text-tertiary);
+    }
+    .bank-card.is-collapsed .card-body { display: none; }
+    .bank-card.is-collapsed .card-meta {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .bank-card.is-collapsed .limit-text { display: none; }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 44px;
+      text-align: left;
+      gap: 12px;
+    }
+    .row-label {
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-primary);
+    }
+    .row-value {
+      display: inline-flex;
+      align-items: center;
+      font-size: 15px;
+      line-height: 23px;
+      color: var(--text-secondary);
+      font-family: var(--font-number);
+    }
+    .row-value i {
+      font-size: var(--icon-size-md);
+      color: var(--text-tertiary);
+      line-height: 1;
+    }
+    .row:active { opacity: 0.72; }
+    .row.is-neutral .row-value { color: var(--text-primary); }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      background: var(--surface-card-subtle);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+    .actions button {
+      flex: 1;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 15px;
+      line-height: 23px;
+    }
+    .actions button:active { background: var(--surface-card-muted); }
+    .actions .act-change { color: var(--brand-primary); }
+    .actions .act-delete { color: var(--semantic-error); }
+    .actions i { font-size: var(--icon-size-md); line-height: 1; }
+    .actions .divider {
+      width: 0.5px;
+      height: 13px;
+      background: var(--border-default);
+      flex-shrink: 0;
+    }
+
+    .disclosure {
+      margin-top: var(--space-md);
+      padding: 0;
+      color: var(--text-tertiary);
+      font-size: 13px;
+      line-height: 21px;
+    }
+    .disclosure li {
+      margin-left: 19.5px;
+      text-align: justify;
+    }
+    .disclosure li + li { margin-top: 0; }
+
+    .empty {
+      background: var(--surface-card);
+      border-radius: var(--radius-md);
+      padding: 32px 16px;
+      text-align: center;
+    }
+    .empty i {
+      font-size: 40px;
+      color: var(--text-disabled);
+      line-height: 1;
+    }
+    .empty p {
+      margin-top: 8px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text-tertiary);
+    }
+
+    .home-indicator {
+      position: absolute;
+      left: 50%;
+      bottom: 8px;
+      transform: translateX(-50%);
+      width: 134px;
+      height: 5px;
+      border-radius: 100px;
+      background: #020202;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--page-mask);
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+    .overlay.is-open { opacity: 1; visibility: visible; }
+
+    .sheet {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--surface-card);
+      border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+      padding: 12px 16px calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 50;
+      transform: translateY(105%);
+      transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+      max-height: 88%;
+      overflow: auto;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .sheet.is-open {
+      transform: translateY(0);
+      visibility: visible;
+      pointer-events: auto;
+      z-index: 51;
+    }
+    .sheet-handle {
+      width: 36px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--border-default);
+      margin: 4px auto 16px;
+    }
+    .sheet-title {
+      font-size: 17px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .sheet-desc {
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--text-tertiary);
+      margin-bottom: 16px;
+    }
+    .sheet-list button {
+      width: 100%;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 8px;
+      font-size: 16px;
+      border-radius: var(--radius-sm);
+      text-align: left;
+    }
+    .sheet-list button:active { background: var(--surface-card-muted); }
+    .sheet-list button.is-selected {
+      background: var(--brand-primary-faded);
+      color: var(--brand-primary);
+    }
+    .sheet-cancel {
+      margin-top: 8px;
+      height: 48px;
+      width: 100%;
+      border-radius: var(--radius-sm);
+      background: var(--surface-card-muted);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .field { margin-bottom: 16px; }
+    .field label {
+      display: block;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .field input {
+      width: 100%;
+      height: 44px;
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: 0 12px;
+      background: var(--surface-card);
+      font-size: 16px;
+      outline: none;
+    }
+    .field input:focus {
+      border-color: var(--border-primary);
+      box-shadow: 0 0 0 3px rgba(27, 136, 238, 0.12);
+    }
+    .field-error {
+      display: none;
+      margin-top: 6px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--semantic-error);
+    }
+    .field.is-error input {
+      border-color: var(--border-error-subtle);
+      background: var(--semantic-error-faded);
+    }
+    .field.is-error .field-error { display: block; }
+
+    .sheet-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .btn-secondary {
+      flex: 1;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-card);
+      color: var(--brand-primary);
+      border: 1px solid var(--border-primary);
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .btn-primary {
+      flex: 1.2;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--brand-primary);
+      color: var(--on-primary);
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .btn-primary:disabled { background: var(--text-disabled); }
+    .btn-primary:active:not(:disabled) {
+      background: var(--brand-primary-pressed);
+      transform: scale(0.98);
+    }
+    .btn-danger {
+      flex: 1.2;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--semantic-error);
+      color: var(--text-inverse);
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .btn-danger:active { transform: scale(0.98); }
+
+    .dialog {
+      position: absolute;
+      left: 32px;
+      right: 32px;
+      top: 50%;
+      transform: translateY(-50%) scale(0.96);
+      background: var(--surface-card);
+      border-radius: var(--radius-md);
+      padding: 24px 20px 16px;
+      z-index: 55;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    }
+    .dialog.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(-50%) scale(1);
+    }
+    .dialog h3 {
+      font-size: 17px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .dialog p {
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+    .dialog .notice {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: var(--surface-card-muted);
+      border-radius: var(--radius-sm);
+      font-size: 11px;
+      line-height: 1.45;
+      color: var(--text-tertiary);
+    }
+    .dialog .sheet-actions { margin-top: 20px; }
+
+    .toast {
+      position: absolute;
+      left: 50%;
+      bottom: 80px;
+      transform: translateX(-50%) translateY(12px);
+      background: rgba(51, 51, 51, 0.92);
+      color: var(--text-inverse);
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      white-space: nowrap;
+      max-width: calc(100% - 48px);
+    }
+    .toast.is-show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .icon-standard { color: var(--text-tertiary); font-size: var(--icon-size-md); line-height: 1; }
+    .icon-primary { color: var(--brand-primary); font-size: var(--icon-size-md); line-height: 1; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <p class="stage-label">我的银行卡 · 可交互原型 · 数据均为占位</p>
+    <div class="phone" id="app">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons" aria-hidden="true">
+          <i class="ri-signal-wifi-fill"></i>
+          <i class="ri-battery-fill"></i>
+        </div>
+      </div>
+
+      <header class="nav">
+        <button class="nav-btn" type="button" id="btnBack" aria-label="返回">
+          <i class="ri-arrow-left-s-line"></i>
+        </button>
+        <h2 class="nav-title">我的银行卡</h2>
+        <span class="nav-btn" aria-hidden="true"></span>
+      </header>
+
+      <main class="scroll">
+        <div class="page-head">
+          <h1>银行卡</h1>
+          <button class="add-link" type="button" id="btnAdd">
+            <i class="ri-add-circle-fill" aria-hidden="true"></i>添加银行卡
+          </button>
+        </div>
+        <section class="card-list" id="cardList" aria-label="已绑定银行卡"></section>
+        <aside class="disclosure">
+          <ul>
+            <li>除个人养老金资金账户外，每个用户最多只能绑定5张银行卡，只可以绑定认证用户本人的银行卡。</li>
+            <li>为保证资金安全，且慢遵循同卡进出原则，不同银行卡的基金资产将分开管理。若您某银行卡已无法使用，请在“我的-设置-银行卡”点击该银行卡操作“更换银行卡”。更换后，原银行卡的基金资产将归属于新银行卡。</li>
+          </ul>
+        </aside>
+      </main>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+      <div class="overlay" id="overlay"></div>
+
+      <div class="sheet" id="sheetBank" role="dialog" aria-modal="true" aria-labelledby="sheetBankTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetBankTitle">选择银行</h3>
+        <p class="sheet-desc" id="sheetBankDesc">仅展示示例银行。本原型不校验真实卡号，不发起绑卡。</p>
+        <div class="sheet-list" id="bankOptions"></div>
+        <button class="sheet-cancel" type="button" data-close>取消</button>
+      </div>
+
+      <div class="sheet" id="sheetBind" role="dialog" aria-modal="true" aria-labelledby="sheetBindTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetBindTitle">添加银行卡</h3>
+        <p class="sheet-desc">请输入卡号后四位用于列表展示。只可绑定认证用户本人的银行卡。</p>
+        <div class="field" id="fieldLast4">
+          <label for="inputLast4">卡号后四位</label>
+          <input id="inputLast4" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="例如 4741" />
+          <p class="field-error" id="errLast4">请输入 4 位数字</p>
+        </div>
+        <div class="sheet-actions">
+          <button class="btn-secondary" type="button" data-close>取消</button>
+          <button class="btn-primary" type="button" id="btnConfirmBind">确认添加</button>
+        </div>
+      </div>
+
+      <div class="sheet" id="sheetPhone" role="dialog" aria-modal="true" aria-labelledby="sheetPhoneTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetPhoneTitle">绑卡手机号</h3>
+        <p class="sheet-desc" id="phoneCurrent">当前号码将以脱敏形式展示。</p>
+        <div class="field" id="fieldPhone">
+          <label for="inputPhone">新手机号</label>
+          <input id="inputPhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="off" placeholder="11 位大陆手机号" />
+          <p class="field-error" id="errPhone">请输入 11 位大陆手机号</p>
+        </div>
+        <aside class="disclosure" style="margin: 0 0 16px;">更换后仅更新本页展示，不发送验证码，不构成真实换绑。</aside>
+        <div class="sheet-actions">
+          <button class="btn-secondary" type="button" data-close>取消</button>
+          <button class="btn-primary" type="button" id="btnConfirmPhone">保存展示</button>
+        </div>
+      </div>
+
+      <div class="sheet" id="sheetUpgrade" role="dialog" aria-modal="true" aria-labelledby="sheetUpgradeTitle">
+        <div class="sheet-handle"></div>
+        <h3 class="sheet-title" id="sheetUpgradeTitle">升级支付限额</h3>
+        <p class="sheet-desc" id="upgradeDesc">当前示例额度：单笔 3 万元，单日 3 万元，单月 90 万元。升级需跳转银行完成身份核验。</p>
+        <aside class="disclosure" style="margin: 0 0 16px;">本页为界面原型，不会跳转银行或发起真实认证。历史额度不预示未来可用额度。</aside>
+        <div class="sheet-actions">
+          <button class="btn-secondary" type="button" data-close>取消</button>
+          <button class="btn-primary" type="button" id="btnConfirmUpgrade">我知道了</button>
+        </div>
+      </div>
+
+      <div class="dialog" id="dialogDelete" role="dialog" aria-modal="true" aria-labelledby="dialogDeleteTitle">
+        <h3 id="dialogDeleteTitle">确认删卡</h3>
+        <p id="dialogDeleteText">删除后该卡将无法用于本账户的申购与赎回。请确认你已了解同卡进出规则。</p>
+        <div class="notice">本原型仅更新本地列表，不发起真实解绑或资金划转。历史操作不预示未来结果。</div>
+        <div class="sheet-actions">
+          <button class="btn-secondary" type="button" data-close>取消</button>
+          <button class="btn-danger" type="button" id="btnConfirmDelete">确认删除</button>
+        </div>
+      </div>
+
+      <div class="dialog" id="dialogChange" role="dialog" aria-modal="true" aria-labelledby="dialogChangeTitle">
+        <h3 id="dialogChangeTitle">更换银行卡</h3>
+        <p>更换后，原银行卡名下的基金资产将归属于新银行卡。且慢遵循同卡进出原则，请确认新卡为认证用户本人账户。</p>
+        <div class="notice">本原型不校验真实卡号，不发起更换申请，也不构成投资建议。</div>
+        <div class="sheet-actions">
+          <button class="btn-secondary" type="button" data-close>取消</button>
+          <button class="btn-primary" type="button" id="btnConfirmChange">选择新卡</button>
+        </div>
+      </div>
+
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const BANKS = {
+        cmb: { id: "cmb", name: "招商银行", logo: "assets/cmb.svg" },
+        pingan: { id: "pingan", name: "平安银行", logo: "assets/pingan.svg" },
+        icbc: { id: "icbc", name: "工商银行", logo: "assets/icbc.svg" },
+        ccb: { id: "ccb", name: "建设银行", mark: "建", color: "#003B8E" },
+        abc: { id: "abc", name: "农业银行", mark: "农", color: "#319C8B" }
+      };
+
+      const MAX_REGULAR = 5;
+      const DEFAULT_PHONE = "15000009211";
+      const DEFAULT_LIMIT = "单笔3万元，单日3万元，单月90万元";
+
+      let cards = [
+        { id: "pension", bankId: "cmb", name: "个人养老金资金账户", last4: "4741", phone: DEFAULT_PHONE, kind: "pension", expanded: true, upgraded: true },
+        { id: "cmb-1", bankId: "cmb", name: "招商银行", last4: "4741", phone: DEFAULT_PHONE, kind: "regular", expanded: true, upgraded: false },
+        { id: "pingan-1", bankId: "pingan", name: "平安银行", last4: "4741", phone: DEFAULT_PHONE, kind: "regular", expanded: true, upgraded: false },
+        { id: "icbc-1", bankId: "icbc", name: "工商银行", last4: "4741", phone: DEFAULT_PHONE, kind: "regular", expanded: true, upgraded: false }
+      ];
+
+      let pendingAction = null;
+      let toastTimer = null;
+
+      const el = {
+        list: document.getElementById("cardList"),
+        add: document.getElementById("btnAdd"),
+        overlay: document.getElementById("overlay"),
+        toast: document.getElementById("toast"),
+        bankOptions: document.getElementById("bankOptions"),
+        sheetBankTitle: document.getElementById("sheetBankTitle"),
+        sheetBankDesc: document.getElementById("sheetBankDesc"),
+        inputLast4: document.getElementById("inputLast4"),
+        fieldLast4: document.getElementById("fieldLast4"),
+        inputPhone: document.getElementById("inputPhone"),
+        fieldPhone: document.getElementById("fieldPhone"),
+        phoneCurrent: document.getElementById("phoneCurrent"),
+        upgradeDesc: document.getElementById("upgradeDesc"),
+        dialogDeleteText: document.getElementById("dialogDeleteText")
+      };
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function maskPhone(phone) {
+        const digits = String(phone).replace(/\D/g, "");
+        if (digits.length < 7) return "***********";
+        return digits.slice(0, 3) + "****" + digits.slice(-4);
+      }
+
+      function regularCount() {
+        return cards.filter((card) => card.kind === "regular").length;
+      }
+
+      function bankLogo(bank) {
+        if (bank.logo) {
+          return '<span class="bank-logo"><img src="' + bank.logo + '" width="32" height="32" alt="" /></span>';
+        }
+          return '<span class="bank-mark" style="background:' + bank.color + '" aria-hidden="true">' + escapeHtml(bank.mark) + "</span>";
+      }
+
+      function render() {
+        el.add.disabled = regularCount() >= MAX_REGULAR;
+        if (!cards.length) {
+          el.list.innerHTML = '<div class="empty"><i class="ri-bank-card-line" aria-hidden="true"></i><p>暂无绑定银行卡</p></div>';
+          return;
+        }
+        el.list.innerHTML = cards.map((card) => {
+          const bank = BANKS[card.bankId];
+          const collapsed = card.expanded ? "" : " is-collapsed";
+          const phoneClass = card.kind === "pension" ? " is-neutral" : "";
+          const upgrade = card.kind === "regular" && !card.upgraded
+            ? '<button class="upgrade-tag" type="button" data-act="upgrade" data-id="' + card.id + '">去升级</button>'
+            : "";
+          const limit = card.kind === "regular"
+            ? '<p class="limit-text">' + (card.upgraded ? "单笔20万元，单日20万元，单月100万元" : DEFAULT_LIMIT) + "</p>"
+            : "";
+          const payment = card.kind === "regular"
+            ? '<button class="row" type="button" data-act="upgrade" data-id="' + card.id + '"><span class="row-label">支付通道</span><span class="row-value">' + (card.upgraded ? "已升级限额" : "升级支付限额") + '<i class="ri-arrow-right-s-line" aria-hidden="true"></i></span></button>'
+            : "";
+          return (
+            '<article class="bank-card' + collapsed + '" data-id="' + card.id + '">' +
+              '<div class="card-meta">' +
+                '<div class="card-head">' +
+                  '<button class="card-head-toggle" type="button" data-act="toggle" data-id="' + card.id + '">' +
+                    '<span class="card-head-main">' + bankLogo(bank) +
+                      '<span><div class="card-name">' + escapeHtml(card.name) + '</div>' +
+                      '<div class="card-no">**** ' + escapeHtml(card.last4) + "</div></span></span>" +
+                  "</button>" +
+                  '<span class="card-head-side">' + upgrade +
+                    '<button class="chevron" type="button" data-act="toggle" data-id="' + card.id + '" aria-label="展开或收起">' +
+                      '<i class="ri-arrow-up-s-line" aria-hidden="true"></i></button>' +
+                  "</span></div>" + limit +
+              "</div>" +
+              '<div class="card-body">' +
+                '<button class="row' + phoneClass + '" type="button" data-act="phone" data-id="' + card.id + '">' +
+                  '<span class="row-label">绑卡手机号</span>' +
+                  '<span class="row-value">' + maskPhone(card.phone) + '<i class="ri-arrow-right-s-line" aria-hidden="true"></i></span>' +
+                "</button>" + payment +
+                '<div class="actions">' +
+                  '<button class="act-change" type="button" data-act="change" data-id="' + card.id + '"><i class="ri-exchange-box-line" aria-hidden="true"></i>换卡</button>' +
+                  '<span class="divider" aria-hidden="true"></span>' +
+                  '<button class="act-delete" type="button" data-act="delete" data-id="' + card.id + '"><i class="ri-bank-card-line" aria-hidden="true"></i>删卡</button>' +
+                "</div>" +
+              "</div>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      function showToast(message) {
+        el.toast.textContent = message;
+        el.toast.classList.add("is-show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.toast.classList.remove("is-show");
+        }, 1800);
+      }
+
+      function closeLayers() {
+        el.overlay.classList.remove("is-open");
+        document.querySelectorAll(".sheet.is-open, .dialog.is-open").forEach(function (node) {
+          node.classList.remove("is-open");
+        });
+      }
+
+      function openLayer(id) {
+        closeLayers();
+        el.overlay.classList.add("is-open");
+        document.getElementById(id).classList.add("is-open");
+      }
+
+      function findCard(id) {
+        return cards.find(function (card) { return card.id === id; });
+      }
+
+      function renderBankOptions(mode) {
+        el.bankOptions.innerHTML = Object.keys(BANKS).map(function (key) {
+          const bank = BANKS[key];
+          return '<button type="button" data-bank="' + bank.id + '">' + bankLogo(bank) + escapeHtml(bank.name) + "</button>";
+        }).join("");
+        el.bankOptions.querySelectorAll("button").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const bank = BANKS[btn.getAttribute("data-bank")];
+            if (mode === "add") {
+              pendingAction = { type: "add", bankId: bank.id };
+              el.fieldLast4.classList.remove("is-error");
+              el.inputLast4.value = "";
+              document.getElementById("sheetBindTitle").textContent = "添加" + bank.name;
+              openLayer("sheetBind");
+              el.inputLast4.focus({ preventScroll: true });
+              return;
+            }
+            const card = findCard(pendingAction && pendingAction.cardId);
+            if (!card) return;
+            card.bankId = bank.id;
+            if (card.kind !== "pension") card.name = bank.name;
+            card.upgraded = false;
+            closeLayers();
+            render();
+            showToast("已更换展示银行卡");
+          });
+        });
+      }
+
+      function openAdd() {
+        if (regularCount() >= MAX_REGULAR) {
+          showToast("最多绑定5张银行卡");
+          return;
+        }
+        el.sheetBankTitle.textContent = "选择银行";
+        el.sheetBankDesc.textContent = "除个人养老金资金账户外，每个用户最多绑定 5 张卡。本原型不发起真实绑卡。";
+        renderBankOptions("add");
+        openLayer("sheetBank");
+      }
+
+      el.list.addEventListener("click", function (event) {
+        const trigger = event.target.closest("[data-act]");
+        if (!trigger) return;
+        const id = trigger.getAttribute("data-id");
+        const act = trigger.getAttribute("data-act");
+        const card = findCard(id);
+        if (!card) return;
+
+        if (act === "toggle") {
+          card.expanded = !card.expanded;
+          render();
+          return;
+        }
+        if (act === "phone") {
+          pendingAction = { type: "phone", cardId: id };
+          el.fieldPhone.classList.remove("is-error");
+          el.inputPhone.value = "";
+          el.phoneCurrent.textContent = "当前号码 " + maskPhone(card.phone) + "（已脱敏）";
+          openLayer("sheetPhone");
+          return;
+        }
+        if (act === "upgrade") {
+          if (card.upgraded) {
+            showToast("该卡已升级限额");
+            return;
+          }
+          pendingAction = { type: "upgrade", cardId: id };
+          el.upgradeDesc.textContent = card.name + " 当前示例额度：" + DEFAULT_LIMIT + "。升级需跳转银行完成身份核验。";
+          openLayer("sheetUpgrade");
+          return;
+        }
+        if (act === "change") {
+          pendingAction = { type: "change", cardId: id };
+          openLayer("dialogChange");
+          return;
+        }
+        if (act === "delete") {
+          pendingAction = { type: "delete", cardId: id };
+          el.dialogDeleteText.textContent = card.kind === "pension"
+            ? "个人养老金资金账户删除后将无法继续使用该账户办理相关业务。请确认你已了解规则。"
+            : "删除后该卡将无法用于本账户的申购与赎回。请确认你已了解同卡进出规则。";
+          openLayer("dialogDelete");
+        }
+      });
+
+      document.getElementById("btnConfirmBind").addEventListener("click", function () {
+        const last4 = el.inputLast4.value.replace(/\D/g, "");
+        if (!/^\d{4}$/.test(last4)) {
+          el.fieldLast4.classList.add("is-error");
+          return;
+        }
+        el.fieldLast4.classList.remove("is-error");
+        if (!pendingAction || pendingAction.type !== "add") return;
+        if (regularCount() >= MAX_REGULAR) {
+          showToast("最多绑定5张银行卡");
+          return;
+        }
+        const bank = BANKS[pendingAction.bankId];
+        cards.push({
+          id: bank.id + "-" + Date.now(),
+          bankId: bank.id,
+          name: bank.name,
+          last4: last4,
+          phone: DEFAULT_PHONE,
+          kind: "regular",
+          expanded: true,
+          upgraded: false
+        });
+        closeLayers();
+        render();
+        showToast("已添加银行卡");
+      });
+
+      document.getElementById("btnConfirmPhone").addEventListener("click", function () {
+        const phone = el.inputPhone.value.replace(/\D/g, "");
+        if (!/^1\d{10}$/.test(phone)) {
+          el.fieldPhone.classList.add("is-error");
+          return;
+        }
+        el.fieldPhone.classList.remove("is-error");
+        const card = findCard(pendingAction && pendingAction.cardId);
+        if (!card) return;
+        card.phone = phone;
+        closeLayers();
+        render();
+        showToast("已更新展示号码");
+      });
+
+      document.getElementById("btnConfirmUpgrade").addEventListener("click", function () {
+        const card = findCard(pendingAction && pendingAction.cardId);
+        if (card) card.upgraded = true;
+        closeLayers();
+        render();
+        showToast("已更新示例限额");
+      });
+
+      document.getElementById("btnConfirmDelete").addEventListener("click", function () {
+        const id = pendingAction && pendingAction.cardId;
+        cards = cards.filter(function (card) { return card.id !== id; });
+        closeLayers();
+        render();
+        showToast("已从列表移除");
+      });
+
+      document.getElementById("btnConfirmChange").addEventListener("click", function () {
+        el.sheetBankTitle.textContent = "选择新银行卡";
+        el.sheetBankDesc.textContent = "更换后原卡资产将归属于新卡。本原型只更新展示，不发起真实更换。";
+        renderBankOptions("change");
+        openLayer("sheetBank");
+      });
+
+      document.getElementById("btnBack").addEventListener("click", function () {
+        showToast("原型演示，无上一页");
+      });
+      el.add.addEventListener("click", openAdd);
+      el.overlay.addEventListener("click", closeLayers);
+      document.querySelectorAll("[data-close]").forEach(function (btn) {
+        btn.addEventListener("click", closeLayers);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "source": "qieman-ui-design SKILL.md (partial source-derived token subset, September 2026)",
+  "colors": {
+    "brand-primary": "#1B88EE", "brand-primary-pressed": "#0F78D4", "brand-primary-focus": "#1580E0",
+    "surface-page": "#F9FAFB", "surface-card": "#FFFFFF", "text-primary": "#333333",
+    "text-secondary": "#606060", "text-tertiary": "#999999", "border-default": "#D8D8D8",
+    "semantic-error": "#FA440C", "semantic-warning": "#EA9500", "semantic-success": "#07AD8F"
+  },
+  "rounded_px": {"xs": 4, "sm": 8, "md": 12, "lg": 20, "xl": 24, "pill": 9999},
+  "spacing_px": {"xxs": 4, "xs": 8, "sm": 12, "md": 16, "lg": 24, "xl": 32, "xxl": 48, "section": 64},
+  "typography_px": {"body": 16, "title-sm": 18, "title-md": 20, "title-lg": 24}
+}

@@ -8,12 +8,20 @@
 
 ## Buttons
 
-- `{components.button-primary}`：唯一主操作（立即领取 / 生成报告 / 确认配置）。最小高度 44px。页面同时只突出一个主按钮。
-- `{components.button-primary-pressed}`：按下，`{colors.brand-primary-pressed}` + `scale(0.98)`。移动端不以 hover 作为核心状态。
+视觉真源：[Figma 按钮](https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/%F0%9F%8C%9FQieman-Design-Mobile?node-id=22008-192900) · 完整案例 [`button.md`](button.md)。
+
+- `{components.button-primary}`：唯一主操作。默认 `large` + `solid` + `primary` + 胶囊 + 全宽，高 49px，字 17 Regular。
+- `{components.button-secondary}`：`outline` 主色描边，不与主按钮抢层级。
+- `{components.button-faded}`：浅蓝底 `{colors.brand-primary-faded}`，卡片内次操作。
+- `{components.button-text}` / `{components.text-link}`：协议、规则、详情。不要把大段文字设成链接色。
+- `{components.button-warning}`：危险确认，不得当页上唯一主 CTA。
+- `{components.button-inverse}`：深蓝 / 海报底上的白底主色字。
+- `{components.button-md}` / `{components.button-sm}`：卡片内 39px / 工具条 31px；热区仍 ≥ 44px。
+- `{components.button-double}`：主文 + 辅文（费用 / 到账），直角 4px。
+- `{components.button-icon-text}`：24px 图标 + 文案，无底。
+- `{components.button-primary-pressed}`：`{colors.brand-primary-pressed}` + `scale(0.98)`。移动端不以 hover 为核状态。
 - `{components.button-primary-focus}`：键盘焦点，2px 主色轮廓。
-- `{components.button-primary-disabled}`：禁用，勿降低对比到不可读后再当可点。
-- `{components.button-secondary}`：白底蓝字蓝边，不与主按钮抢层级。
-- `{components.text-link}`：协议、规则、详情。不要把大段文字设成链接色。
+- `{components.button-primary-disabled}`：`opacity: 0.4` + 底 `{colors.text-tertiary}`。
 
 ## Tags
 
@@ -44,7 +52,7 @@
 
 ## 导航与 Toast
 
-顶栏 / 页内 Tab / 底栏 / Toast 见 [`navigation.md`](navigation.md)。标准 App 页默认带 `{components.tab-bar}`；二级页去掉底栏。Toast 禁止替代风险确认。
+顶栏见 [`nav-bar.md`](nav-bar.md)。页内 Tab / 底栏见 [`navigation.md`](navigation.md)。Toast 见 [`toast.md`](toast.md)。标准 App 页默认带 `{components.tab-bar}`；二级页去掉底栏。Toast 禁止替代风险确认。
 
 ## 组合节奏（标准 App 页）
 

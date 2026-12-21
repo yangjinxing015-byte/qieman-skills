@@ -1,0 +1,4505 @@
+{
+  "schemaVersion": 1,
+  "extractedAt": "2026-12-14",
+  "readOnly": true,
+  "note": "libraries 是两个组件库来源。links 是逐节点链接。不保存 Token、密码或其它授权凭证。",
+  "libraries": [
+    {
+      "id": "qieman-mobile",
+      "name": "🌟Qieman Design Mobile",
+      "fileKey": "jflpIzZBUNd9HbH70guNFV",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/",
+      "role": "且慢移动端组件库。自动调用优先使用这一库里已发布的组件集 Key。"
+    },
+    {
+      "id": "yingmi-design-system",
+      "name": "🌟Yingmi Design System",
+      "fileKey": "urw7v3yFYdpBgvyDmieoCQ",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/",
+      "role": "盈米设计系统。与且慢库页面结构相近，Key 不能混用。"
+    }
+  ],
+  "links": [
+    {
+      "library": "qieman-mobile",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/left button-back",
+      "nodeId": "0:13540",
+      "componentSetKey": null,
+      "variantKey": "433455bbeea3439349f5cd48242e97022bbb3953",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=0-13540"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/right button-set",
+      "nodeId": "0:13546",
+      "componentSetKey": null,
+      "variantKey": "5db2d012e7a437571ceea3f583023c4f33f07af7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=0-13546"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "_2.图标icon/5.其它-未分类/编组 2/mark/longtime",
+      "nodeId": "0:13569",
+      "componentSetKey": null,
+      "variantKey": "8e3c0aee4b405ac63f9c76155df2a0871f8b0f14",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=0-13569"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/back button",
+      "nodeId": "0:13587",
+      "componentSetKey": null,
+      "variantKey": "467e99efd3f558219edf144e35e327f4d9351f9e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=0-13587"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子tab选项卡✅",
+      "nodeId": "22235:51266",
+      "componentSetKey": "c6c837235a55c0e4c8124c479ef3d91eb3f8ec7b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51266"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/tab",
+      "nodeId": "22235:51615",
+      "componentSetKey": "5563737b28df048beca5d51e49760fd3e5bb041c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51615"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "二级组件/Tab",
+      "nodeId": "22235:51620",
+      "componentSetKey": "6e49e524c895a1c8c73e6956f64c0432f7318233",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51620"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/切换按钮",
+      "nodeId": "22235:51627",
+      "componentSetKey": "5fe99186a349a5f43c61fffd326a44a7ef745cba",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51627"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "二级组件/月份",
+      "nodeId": "22235:51640",
+      "componentSetKey": "f01ca12905c0b99c689d451d54e29df905b146c7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51640"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "二级组件/tab",
+      "nodeId": "22235:51648",
+      "componentSetKey": "69ead05eeb6cbcc0430d94a56a368d8baab97cc7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51648"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "button",
+      "nodeId": "22287:140456",
+      "componentSetKey": "c567760784e82f5b9f6c330c810afc3b51e79096",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22287-140456"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "顶部导航-常规",
+      "nodeId": "22287:143116",
+      "componentSetKey": "eeeb1e1f7040ddf5c519b34d58699a93599f5364",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22287-143116"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部菜单",
+      "nodeId": "466:3879",
+      "componentSetKey": "c259ae1074cac30367a200bd9096633ad52679e3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=466-3879"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "导航/导航",
+      "nodeId": "22305:139048",
+      "componentSetKey": "467ba8298d31f7bdc90ca45b6c86725547c91d42",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22305-139048"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "导航/导航",
+      "nodeId": "22287:143767",
+      "componentSetKey": "1e943e0f8152cd655043162491cab0c6d709ae77",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22287-143767"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Tab / Item",
+      "nodeId": "29775:31551",
+      "componentSetKey": "1a0e3ceea98dcd8e084790476bafc75fb0569833",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31551"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "分段导航一",
+      "nodeId": "29775:31624",
+      "componentSetKey": "87841231ba5743667775d6274bda29c95f8a284f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31624"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "分段导航二",
+      "nodeId": "29775:31894",
+      "componentSetKey": "dae690c5f17ac55d7a0c364174a01b1b8787fcdb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31894"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Tab / Item / Basic",
+      "nodeId": "29775:31750",
+      "componentSetKey": "cdc4b0f04a687f8303adc326580e0e0f5ed47fa3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31750"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Tab / Item / Card",
+      "nodeId": "29775:31859",
+      "componentSetKey": "188755e2bfd384b3e2654fb6638279e34ab027b0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31859"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Tab / Item / Card Add",
+      "nodeId": "29775:31887",
+      "componentSetKey": "4b21bb75f180a371ce603e9330ed9f950945c64d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-31887"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/组件2",
+      "nodeId": "22287:140497",
+      "componentSetKey": null,
+      "variantKey": "789799e57fab552d6fd44fb0b3d5879f96d865ba",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22287-140497"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/tabbutton",
+      "nodeId": "22235:51262",
+      "componentSetKey": null,
+      "variantKey": "d45f261f51dbdf5b7df49264cb75d754f7aaba32",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51262"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/2",
+      "nodeId": "22235:51609",
+      "componentSetKey": null,
+      "variantKey": "d1a22dc5f904b824949a798f560e4c862b157b7e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22235-51609"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/小程序",
+      "nodeId": "22299:184127",
+      "componentSetKey": null,
+      "variantKey": "b339e0ad35f2ad1eb90481a2fb5a6efb72357090",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22299-184127"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "导航/Home指示器",
+      "nodeId": "473:8911",
+      "componentSetKey": null,
+      "variantKey": "cee875439b423fb844de5a70994e6b4fe724eb43",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-8911"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/按钮-说明文字",
+      "nodeId": "473:9493",
+      "componentSetKey": "c263c03ba8c5452c1899cf3aa1f67cf7c5a1dfcd",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-9493"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/协议注释",
+      "nodeId": "2627:36202",
+      "componentSetKey": "422d11485fcade6cfe40b5c6219e8e3d0273746f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2627-36202"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "按钮",
+      "nodeId": "22008:192900",
+      "componentSetKey": "939ff6856b66a9169e68a3122344599d1c76f9cb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22008-192900"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/bnt",
+      "nodeId": "22008:193441",
+      "componentSetKey": "c31935d671e3ad81a27b3ad0bb517ace571d1475",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22008-193441"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部按钮",
+      "nodeId": "22008:193464",
+      "componentSetKey": "307f45c0b4abf13566e01de947039660ef953ce7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22008-193464"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "PC ",
+      "nodeId": "29775:22629",
+      "componentSetKey": "12124bd77590d78f32cb039ffd5f6043e01c74a9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-22629"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/按钮-说明文字/母版/icon",
+      "nodeId": "15152:232521",
+      "componentSetKey": null,
+      "variantKey": "d5737c52abc01f54bcfd3f3fa1fd7ea4c56d2ccf",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=15152-232521"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "飘新",
+      "nodeId": "22330:19415",
+      "componentSetKey": "438aab953018a20bdf3c42c6f7dcf928c057c829",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22330-19415"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "头像组件",
+      "nodeId": "22307:145422",
+      "componentSetKey": "49de627239f6fdf45be86436e7f34b35770abc82",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22307-145422"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "九宫格-编辑",
+      "nodeId": "22282:4154",
+      "componentSetKey": "600b2d9255eae3414b8f3cda9ddbb62efb668325",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22282-4154"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "九宫格-展示",
+      "nodeId": "22307:176099",
+      "componentSetKey": "e0346bf5edbb10314cb1d4fdc43b053bb76de8f4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22307-176099"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Avatar",
+      "nodeId": "28595:121088",
+      "componentSetKey": "b6907da642f2642ac128fbb181df94e5be1d9f2a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-121088"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "消息提醒标签",
+      "nodeId": "22330:31846",
+      "componentSetKey": "a80e23032b82dd20274001a8c62b7196c93386bb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22330-31846"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "24飘新样式二",
+      "nodeId": "2606:30200",
+      "componentSetKey": "390d591b22a09e91a25a6a7bf5e2f95d25c4efc4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30200"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "24飘新样式一",
+      "nodeId": "2606:30209",
+      "componentSetKey": "2a4632fabb7a657883535d686665a429eb339ef7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30209"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "24飘新样式三",
+      "nodeId": "2606:30288",
+      "componentSetKey": "d06576e6daa606521efcb1f566629c368085a3c3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30288"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "原始图",
+      "nodeId": "22307:168946",
+      "componentSetKey": "02694a0273d82c75cc772db4b71da59ff9819158",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22307-168946"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "基础组件",
+      "nodeId": "22282:5361",
+      "componentSetKey": "7f18cf190049cfaf9580aa19a44da9f5003555d4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22282-5361"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "消息提醒标签",
+      "nodeId": "2602:30615",
+      "componentSetKey": "7bf361d1ff165c1d1d4349da22ec3c6f50eded47",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2602-30615"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "大V类型",
+      "nodeId": "22591:20025",
+      "componentSetKey": "46191c3efd1bbfbab584e0646fa8d0b5b8c909a5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22591-20025"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "基础头像OK",
+      "nodeId": "22282:4441",
+      "componentSetKey": "ab52f96a79277cdc178464839d8ce9364060626d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22282-4441"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "元组件",
+      "nodeId": "22282:4321",
+      "componentSetKey": "393dcdbf043ee83d1dff340b9ae3fddbf1b15859",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22282-4321"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "大V照片png",
+      "nodeId": "22303:120060",
+      "componentSetKey": "a6b44a4f45bef01b79208772e1dfa9c9aa9e5967",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22303-120060"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "avatar-add text",
+      "nodeId": "28595:121664",
+      "componentSetKey": null,
+      "variantKey": "1f0ac81214b7e33d4a50f23eac9546a07b1976b7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-121664"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Avatar Group",
+      "nodeId": "28595:121647",
+      "componentSetKey": null,
+      "variantKey": "ab552787dbfe01d703d01e1a957e52e761246b17",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-121647"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon母版/42x42圆",
+      "nodeId": "2604:30119",
+      "componentSetKey": null,
+      "variantKey": "ce0f170acac3f024d3d16a0c7e67f4005ecdbbd0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2604-30119"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon母版/24x24母版",
+      "nodeId": "2604:30100",
+      "componentSetKey": null,
+      "variantKey": "865a590fbe2ac63f1e1634d74d2535105fb200a0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2604-30100"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "32飘新样式一",
+      "nodeId": "2606:30449",
+      "componentSetKey": null,
+      "variantKey": "d9253c39efa0e4aa473245fe3dd343bb5238037d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30449"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "32飘新样式二",
+      "nodeId": "2606:30451",
+      "componentSetKey": null,
+      "variantKey": "efeb11fd0a82f69d8e46fc1dde14948c2744338b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30451"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "32飘新样式三",
+      "nodeId": "2606:30450",
+      "componentSetKey": null,
+      "variantKey": "ccadc320a6042d7b546772fb245afc60acfce5d9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2606-30450"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "42飘新样式一",
+      "nodeId": "2604:30124",
+      "componentSetKey": null,
+      "variantKey": "833cf72e78bc229403ed579d16ac876d67cd2c39",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2604-30124"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "输入框/单选",
+      "nodeId": "2560:30278",
+      "componentSetKey": "ef8755a82d97030e70310788035815cba209780d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2560-30278"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "输入框/输入",
+      "nodeId": "2560:30289",
+      "componentSetKey": "125841060f654ef80b4e76d42115cdfa46553527",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2560-30289"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规输入框-左文字",
+      "nodeId": "474:7866",
+      "componentSetKey": "ab34390c6454abd0c02f4246b31847f5ea62d148",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-7866"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "左文字+右（文字-icon）",
+      "nodeId": "474:8479",
+      "componentSetKey": "846b7d759dba6e952be2a51d56f28f8482a43087",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-8479"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "卡片金额输入框",
+      "nodeId": "474:8897",
+      "componentSetKey": "1c79cc7fd03e34f1a9c04e4fc2788fa4555f7322",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-8897"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规密码输入框",
+      "nodeId": "3165:38686",
+      "componentSetKey": "129c1ea7bbe453d030b313b3b8505f54193f7daa",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3165-38686"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "表单项",
+      "nodeId": "29780:56546",
+      "componentSetKey": "f103f66291482f4f09fcf5465f7f45a2c0405537",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56546"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/输入框",
+      "nodeId": "2560:30260",
+      "componentSetKey": null,
+      "variantKey": "4a42e2e6ca7502191e0ba071b7816a26d427614b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2560-30260"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "mask",
+      "nodeId": "3163:38618",
+      "componentSetKey": null,
+      "variantKey": "c36d55250c52f1117ab767a509c4c341991d5307",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3163-38618"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "输入框",
+      "nodeId": "29780:56589",
+      "componentSetKey": null,
+      "variantKey": "eea7a5e3c86a67790b266774989e737829ed2274",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56589"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "文本-NEW",
+      "nodeId": "22008:206631",
+      "componentSetKey": "84c683771d76723decfb4cedd2b9083731e88bdd",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=22008-206631"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "开关",
+      "nodeId": "474:9689",
+      "componentSetKey": "b9261cb13ae4f3f3934a129ff43a28340913116a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-9689"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "多选-圆形",
+      "nodeId": "27695:32419",
+      "componentSetKey": "f0288328f7375ff855e5d4a9ce2c5f40b216e59f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27695-32419"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "单选框",
+      "nodeId": "24418:190344",
+      "componentSetKey": "fc7d138f20ffe51555ccad63373297f8e4700b2d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24418-190344"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "多选-方形",
+      "nodeId": "24418:190329",
+      "componentSetKey": "9db276e548b6787f5f5ca86008985666fe3dffcb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24418-190329"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "信息流",
+      "nodeId": "3734:97549",
+      "componentSetKey": "68e268f4a15aea7e63d8cd7f2c4ef6d137cb8074",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-97549"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "1行3列",
+      "nodeId": "1575:13659",
+      "componentSetKey": "fb48371ffc6386025532ca96dc41d8868b2982fd",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1575-13659"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "默认样式",
+      "nodeId": "3734:92626",
+      "componentSetKey": "07663cb22725126215e321854ad3fc2372b7a2b3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-92626"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "1行2列",
+      "nodeId": "3734:97342",
+      "componentSetKey": "68cd6d8b9518439e064997b46da7dd1033e4b77d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-97342"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "强调结果",
+      "nodeId": "4621:110280",
+      "componentSetKey": "3509884d46adbfa30ed91b0b4fbb3fa8394da05e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=4621-110280"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "列表五（带图标样式）",
+      "nodeId": "3734:92818",
+      "componentSetKey": "0158b5fe5d872a8b35700f83b57b6f1601e41b35",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-92818"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "列表四（多行样式）",
+      "nodeId": "3734:92914",
+      "componentSetKey": "24f00fb3e48e2710491f08623a8b21001e28417b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-92914"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "折行",
+      "nodeId": "1575:13711",
+      "componentSetKey": null,
+      "variantKey": "53fff65b23d5483c070ce5ba6f9bf5cd3eff06fc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1575-13711"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "多行多列",
+      "nodeId": "3734:97392",
+      "componentSetKey": null,
+      "variantKey": "fb2318d4e935361ad06078c58bb582daa7a70dec",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3734-97392"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "列表",
+      "nodeId": "27422:15215",
+      "componentSetKey": null,
+      "variantKey": "bb5d7d3f8a8801a2ef123f8c93dd83df42573079",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15215"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "待输入",
+      "nodeId": "27422:15179",
+      "componentSetKey": null,
+      "variantKey": "e42feca22b9aba79e14e2fb8444e9578c210f603",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15179"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "已输入",
+      "nodeId": "27422:15177",
+      "componentSetKey": null,
+      "variantKey": "9ec00d7dcdf68288b6660a4c53670ed7a1556f4c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15177"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选项",
+      "nodeId": "27422:15181",
+      "componentSetKey": null,
+      "variantKey": "b453a05246267a5d6d5eabd1cd4a28b602317405",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15181"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "金额调整",
+      "nodeId": "27422:15180",
+      "componentSetKey": null,
+      "variantKey": "0970675ba556c4e526106a94aa95f3feda1e4f85",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15180"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择图标",
+      "nodeId": "27422:15178",
+      "componentSetKey": null,
+      "variantKey": "5cbe5c61b97f2b3eca57dabc3c909072e8782135",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15178"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "待确认",
+      "nodeId": "27422:15176",
+      "componentSetKey": null,
+      "variantKey": "97f2a9c8613945d02efe933f7a94e706bfb23948",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15176"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "开关",
+      "nodeId": "27422:15175",
+      "componentSetKey": null,
+      "variantKey": "d6bf001440bdfb59a1f5c84b9cea384d1ecd2aff",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27422-15175"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规",
+      "nodeId": "27426:24473",
+      "componentSetKey": null,
+      "variantKey": "bd615a2fa9034d5f62a9eceaed840412f1119cd1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27426-24473"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择",
+      "nodeId": "27426:24471",
+      "componentSetKey": null,
+      "variantKey": "5c34985d78e3035286ebb856434e93f6b24554c9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27426-24471"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "标签选项",
+      "nodeId": "24526:28301",
+      "componentSetKey": "e32e18d5ef133ed5dd20dbf1f890b52490d3826e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24526-28301"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规-文本标签",
+      "nodeId": "473:9398",
+      "componentSetKey": "0e0bf38d2a407ef379742bf0c7a0b92f5cc4952d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-9398"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon标签",
+      "nodeId": "473:8949",
+      "componentSetKey": "e90856949d30826304f56e821384a5192e7cb62b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-8949"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "文本标签3",
+      "nodeId": "473:9359",
+      "componentSetKey": "a18e42eac463cbb167ff3065aff2d5e649bc718c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-9359"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "特殊",
+      "nodeId": "473:9362",
+      "componentSetKey": "cde98ee322b15efd6e06cd7f5ba1995d4a152e03",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=473-9362"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "文本标签2",
+      "nodeId": "501:570",
+      "componentSetKey": "0a7cfcb518543ab17deca6d300e64dcf15d3b597",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=501-570"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "文本标签4",
+      "nodeId": "694:55",
+      "componentSetKey": "a84b6d2d702dd2e6cee28273245456ffcda10ee8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=694-55"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "走查tag",
+      "nodeId": "12949:147657",
+      "componentSetKey": "6092028874aed07f65275b8d005fa0cc1a97ae85",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=12949-147657"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "tag",
+      "nodeId": "28595:102362",
+      "componentSetKey": "6eb15d6141e29355999c1f45512297e1570a10ca",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-102362"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "tag stutus",
+      "nodeId": "28595:119072",
+      "componentSetKey": "45fbdfd9f0adc899dfb31babb8a541eea1d74b1a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-119072"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "line",
+      "nodeId": "29775:28334",
+      "componentSetKey": "b0feea048e725b318c09da0dec151fbacf2f4588",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28334"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "浅色",
+      "nodeId": "29775:28367",
+      "componentSetKey": "dd29bcf9e3eaac3182ce8e78d2279741e38ef790",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28367"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "line2",
+      "nodeId": "29775:28400",
+      "componentSetKey": "082367981096e43bd0f244058dbf999e18d9cf87",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28400"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "填充",
+      "nodeId": "29775:28433",
+      "componentSetKey": "242fc8c1b9414e84dce687d475fa8477d0e579b9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28433"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "基础",
+      "nodeId": "29775:28466",
+      "componentSetKey": "6c7d7b583c4dd089b8b541be1a26a0e3d0ccbba8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28466"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Status",
+      "nodeId": "29775:28483",
+      "componentSetKey": "e446002c2c3a5dea55ffc5144c3ca8119953c092",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-28483"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "说明气泡",
+      "nodeId": "25079:309",
+      "componentSetKey": null,
+      "variantKey": "c1e6f010f2a8fe66192334e3fa99ef907ad6ed55",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=25079-309"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/tag",
+      "nodeId": "28595:119064",
+      "componentSetKey": null,
+      "variantKey": "972caa89ef3ef47fccdda8b32587b5b7a8097248",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-119064"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "走查tag",
+      "nodeId": "29179:5503",
+      "componentSetKey": null,
+      "variantKey": "15edc19409ef09a227607d371d3faef931879fb2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29179-5503"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "提示条",
+      "nodeId": "474:10148",
+      "componentSetKey": "a000f728dc64218218fcd4b86cecdf93ef92ddd1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10148"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "信息提示条",
+      "nodeId": "474:10370",
+      "componentSetKey": "b8443ce78e5a19b55c79c637168b3c72723c4abc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10370"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "警告提示条",
+      "nodeId": "474:10421",
+      "componentSetKey": "b9b86362ee8005e88b42c57db188064fedf8e6cf",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10421"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "消息提示条",
+      "nodeId": "474:10700",
+      "componentSetKey": "5897357dd304bf694db1725335c56fe7f945f8a8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10700"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "alert",
+      "nodeId": "25023:16345",
+      "componentSetKey": "fa5770b9efdcd67c6e7ad08c4d6653c91a5d84da",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=25023-16345"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "app",
+      "nodeId": "474:10887",
+      "componentSetKey": "a1761c951d1c4320b0947bd35fbf5f7671646651",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10887"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "pc",
+      "nodeId": "29778:36798",
+      "componentSetKey": "57c3a476c8531304027b20c2e9d109e5d58184be",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-36798"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "弹窗",
+      "nodeId": "29778:24157",
+      "componentSetKey": "53c7204ba7310da332a97d0018ceaf9c18ad95eb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-24157"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/icon",
+      "nodeId": "29778:24433",
+      "componentSetKey": "f7e9116ff6935e3e05b4fd68f208d528e40f48b0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-24433"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "状态反馈",
+      "nodeId": "29778:24442",
+      "componentSetKey": "7ecc7379a7a97985de5d95edb1612f9fedb91337",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-24442"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "弹窗",
+      "nodeId": "29778:24456",
+      "componentSetKey": "1a235edb5749b809c321c722f2376830738f7c3b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-24456"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/悬浮组件",
+      "nodeId": "29781:62193",
+      "componentSetKey": "c106e179d427656e5ed0653fa9320265f4e13629",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29781-62193"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "悬浮组件",
+      "nodeId": "29781:62202",
+      "componentSetKey": "11a8bd642ca22ea4d1a55c4169ef393474b5eb9c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29781-62202"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/悬浮组件icon",
+      "nodeId": "26553:12399",
+      "componentSetKey": "7bcd8ef6c91e838ec3676593bf9e912962d10004",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=26553-12399"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/悬浮组件",
+      "nodeId": "26553:12432",
+      "componentSetKey": "34f2a960ead330482f70d770a69cf7081ee0ce21",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=26553-12432"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "悬浮组件",
+      "nodeId": "26553:12717",
+      "componentSetKey": "e935f2fa7e8e0b855e116be8720a0c8fbb9af864",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=26553-12717"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "01.常规",
+      "nodeId": "482:71",
+      "componentSetKey": "baf798ac1ba19cdf18806640d4b36764e75e58a5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=482-71"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 2145",
+      "nodeId": "3726:93223",
+      "componentSetKey": "c00116d9da3899d19a18ede714357c3589e2ebc1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3726-93223"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "分享弹窗",
+      "nodeId": "18639:270717",
+      "componentSetKey": "6cd13c6250a3fc8d410a51af36cdad8b4cf5e328",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=18639-270717"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "02.双按钮",
+      "nodeId": "14350:222764",
+      "componentSetKey": "57a0b3a0404d3987152de2503038893dab4ec92a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14350-222764"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择列表",
+      "nodeId": "1089:165",
+      "componentSetKey": "650f628525dfd48b31a2f500ddc7b6b9fbd19d8f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1089-165"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部弹窗状态",
+      "nodeId": "10418:137206",
+      "componentSetKey": "8ff74103206a47ac475e4f42b87930fa34053925",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=10418-137206"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "双按钮",
+      "nodeId": "14339:222492",
+      "componentSetKey": "6b6b14aba13a219b50a72ab4cdd7fa2fd6d04b97",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14339-222492"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "无标题文本弹窗",
+      "nodeId": "477:8293",
+      "componentSetKey": "b7b2371813fe246e1cef8bee82ebfb9c9a9fa5d6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=477-8293"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "带标题文本弹窗",
+      "nodeId": "477:8332",
+      "componentSetKey": "fa88954acaba947dead48c665b4142ab1e333948",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=477-8332"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "图文弹窗",
+      "nodeId": "482:3",
+      "componentSetKey": "de4643c8080345dc2ab7a1f0c41838846c62960b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=482-3"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "提示弹窗",
+      "nodeId": "1974:14612",
+      "componentSetKey": "6d3acbbabb839ef28e8fad686b6654fb21352dde",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1974-14612"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "iPhone 13 mini - 192",
+      "nodeId": "27078:58207",
+      "componentSetKey": "94acdc24464bb48e8d4dacbafa7a924aadc1a16b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=27078-58207"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/支付弹窗标题",
+      "nodeId": "501:508",
+      "componentSetKey": "09c4b629eadbaae485910fc376a49be7c8b22e0e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=501-508"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/选择账户列表",
+      "nodeId": "502:9622",
+      "componentSetKey": "325ce4488f913e09277eee3ee929dcd2f0df7b72",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=502-9622"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部弹窗主体",
+      "nodeId": "10418:137141",
+      "componentSetKey": "cd4643f05ce5ea41e1ae4f5a1eed331cc801eb5f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=10418-137141"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "悬浮弹窗",
+      "nodeId": "18777:280965",
+      "componentSetKey": null,
+      "variantKey": "7baea375e0e1c60c592ad6c5716fe65630ca4ad1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=18777-280965"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "悬浮弹窗-对比指数",
+      "nodeId": "18777:280925",
+      "componentSetKey": null,
+      "variantKey": "d3849727019193f89453e96f9725cee89c103d2e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=18777-280925"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付账户/2-1",
+      "nodeId": "501:362",
+      "componentSetKey": null,
+      "variantKey": "36c387fc2a73fbc0c515cc6ac79ec6803a73bc1f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=501-362"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付账户/1",
+      "nodeId": "502:9483",
+      "componentSetKey": null,
+      "variantKey": "68db39eac5402247f8d105081ed381abaeb33fe9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=502-9483"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付账户/3-1",
+      "nodeId": "506:917",
+      "componentSetKey": null,
+      "variantKey": "2547f8093325e63dded9416e380be11e695cfed2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=506-917"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付账户/3-2",
+      "nodeId": "506:1588",
+      "componentSetKey": null,
+      "variantKey": "6398dc474b97c5912e298d769322aedf98c8bc91",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=506-1588"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付账户/2-2",
+      "nodeId": "506:1314",
+      "componentSetKey": null,
+      "variantKey": "16900a8b697f457de9275d0adcb11e01b8c3433a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=506-1314"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "版本升级",
+      "nodeId": "506:2842",
+      "componentSetKey": null,
+      "variantKey": "68d117deacbf6af572e5541b629dcfafc531bcc3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=506-2842"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "带顶图弹窗",
+      "nodeId": "506:2809",
+      "componentSetKey": null,
+      "variantKey": "6d8fc1e9050ce8c5cea70d3f4d2b4561dadf4da0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=506-2809"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "客服咨询",
+      "nodeId": "2616:35644",
+      "componentSetKey": null,
+      "variantKey": "4c9af655bc536291e85b360a2edc2926f3957a46",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2616-35644"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "二维码",
+      "nodeId": "2616:35429",
+      "componentSetKey": null,
+      "variantKey": "a56f2633777c10256efd14f704e26df3fda1b863",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2616-35429"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "温馨提示",
+      "nodeId": "2616:35782",
+      "componentSetKey": null,
+      "variantKey": "9576bff4e506955d1eefb0734fbcf6254f992891",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2616-35782"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "专栏更新弹窗",
+      "nodeId": "2620:29741",
+      "componentSetKey": null,
+      "variantKey": "590fa821a0edac939b32f5c9de4e0a3ebc3fb0a3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2620-29741"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1992",
+      "nodeId": "3726:93003",
+      "componentSetKey": null,
+      "variantKey": "4823f65531f4a77506cbbe74cd122b2774fca9a8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3726-93003"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1987",
+      "nodeId": "3726:92007",
+      "componentSetKey": null,
+      "variantKey": "8a4380d5dc1605c2793cadcc6ef67b44e022db5f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3726-92007"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/空状态",
+      "nodeId": "1129:13850",
+      "componentSetKey": "d61b199d33c7958f8f2551a434f8e42f2d0ca7e4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1129-13850"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "空状态组合-单行",
+      "nodeId": "1563:13566",
+      "componentSetKey": "d14b162374685402564c05591562ed7c5e07744c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1563-13566"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/缺省插图",
+      "nodeId": "21459:77288",
+      "componentSetKey": "55939aaeedab4ea962098fa3071e4181cc06d22c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21459-77288"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "小顾缺省组合-new",
+      "nodeId": "21459:78985",
+      "componentSetKey": "4fd3b30c424260477848a3ab162bc09b2a57b9d6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21459-78985"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/小顾",
+      "nodeId": "21459:77238",
+      "componentSetKey": "fa21a5a2171648ecd17efe24e299a758f9ea0632",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21459-77238"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "小顾缺省组合-暗黑模式",
+      "nodeId": "21718:2733",
+      "componentSetKey": "902a331d5f4f2870bfa547f95e4c862fa8767adf",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21718-2733"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon",
+      "nodeId": "29778:32955",
+      "componentSetKey": "4b88477c8caa00677ff7c7bc6580751cd1d6cb1f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-32955"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Empty",
+      "nodeId": "29778:33005",
+      "componentSetKey": "e47d4b665c0266636dabdb586720e8854ebf31f9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-33005"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "小顾缺省组合+按钮",
+      "nodeId": "2555:16185",
+      "componentSetKey": null,
+      "variantKey": "3e71f97a30f3b737ca05abcad9f723dcdcd48d2b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2555-16185"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "结果页",
+      "nodeId": "477:8023",
+      "componentSetKey": "8c4318f94f19a09c6aa651c2d1b74ae1b1c14edd",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=477-8023"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon",
+      "nodeId": "25442:48227",
+      "componentSetKey": "18abac8ff15d97112178308f334b7abf082966a4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=25442-48227"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Result",
+      "nodeId": "29775:152914",
+      "componentSetKey": "2fd3fd79066d6c8bbe1dda05da08cf689e93074e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-152914"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "一级首页",
+      "nodeId": "13717:221222",
+      "componentSetKey": "1445353e166942f21a7508573830612cc071edc6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13717-221222"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/icon",
+      "nodeId": "13244:200718",
+      "componentSetKey": "ade72295502c26d163fe26646ef6855939568cf3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13244-200718"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "使用示例",
+      "nodeId": "13244:200776",
+      "componentSetKey": "537128ea51de64f575ea3704bcba69f155bb0077",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13244-200776"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/品牌icon",
+      "nodeId": "13244:200785",
+      "componentSetKey": "9a348404eb4ca3c3b4cb6a9c35535c36b845c27c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13244-200785"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/底部",
+      "nodeId": "13244:200807",
+      "componentSetKey": "10bce863407fc7459b50c16fce5722f4b7740235",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13244-200807"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/宫格菜单",
+      "nodeId": "13250:200077",
+      "componentSetKey": "21be03b3131f859f2d6312ae78fa11a1382ee27b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13250-200077"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "三级首页",
+      "nodeId": "13717:220909",
+      "componentSetKey": "c588f9d692a63b95aac468629b142530d81e3e45",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13717-220909"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "顶部导航-小程序",
+      "nodeId": "12067:142972",
+      "componentSetKey": "dc37eae8752682dda46358f827f282f3ec05eaba",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=12067-142972"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "loading",
+      "nodeId": "13717:220432",
+      "componentSetKey": null,
+      "variantKey": "8cdc733a3aa0cd6c23a8d68ffd6a29688d0e3cd0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13717-220432"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部菜单",
+      "nodeId": "13697:218532",
+      "componentSetKey": null,
+      "variantKey": "1b4915b478a8f9f8c294fd3ddbd9abe1c71568a6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13697-218532"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "标题栏菜单",
+      "nodeId": "13717:220687",
+      "componentSetKey": null,
+      "variantKey": "5048a58627595782d84bb00e3a6635623261cd50",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13717-220687"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/icon排版",
+      "nodeId": "13244:200715",
+      "componentSetKey": null,
+      "variantKey": "a3013b64a5bcd71828cbb42d0780fe66895cad5d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13244-200715"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/底部",
+      "nodeId": "13250:199996",
+      "componentSetKey": null,
+      "variantKey": "532c7f21a3a6b09e5e633c12f6ef0f1cdfe850bc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13250-199996"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "菜单",
+      "nodeId": "13250:199582",
+      "componentSetKey": null,
+      "variantKey": "1bdea213f321ee63a07e75b2c3624859f5e2bd90",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13250-199582"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/小程序",
+      "nodeId": "11490:140173",
+      "componentSetKey": null,
+      "variantKey": "34d1a69fddc140914ddd5bb7bef240ec0a35e954",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=11490-140173"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon-尺寸",
+      "nodeId": "28611:3652",
+      "componentSetKey": "bbd2a04df1e7fd21a19c3f122bdeba79acf2b503",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28611-3652"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "进度条",
+      "nodeId": "140:13005",
+      "componentSetKey": "12f06a2267ed18ca7ebcd1ef4e5e462b18c2241c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=140-13005"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "icon结果状态",
+      "nodeId": "474:10761",
+      "componentSetKey": "a6bb8b2d98c6cb5f6d1590b36024357b56ff63e6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=474-10761"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "官方图标",
+      "nodeId": "23985:105614",
+      "componentSetKey": "7d3c18e193cbb0d88b5ce4fd2e8d227d7dd6623b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23985-105614"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "首页",
+      "nodeId": "9:7159",
+      "componentSetKey": "1052c7494077603aee0fbfabbfe15927fbfb8199",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=9-7159"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "发现",
+      "nodeId": "14:5580",
+      "componentSetKey": "ef1d6a1380e70e4214f29fd7c8db9b08840b6b45",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14-5580"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "资产",
+      "nodeId": "14:5651",
+      "componentSetKey": "8dc7e46214643ed9e9ed17b42fb924cd23a51791",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14-5651"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "我的",
+      "nodeId": "14:5648",
+      "componentSetKey": "69e7556b87a076daf6311b6322093dc3f3dd02de",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14-5648"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "投顾",
+      "nodeId": "14:5645",
+      "componentSetKey": "3690d890050f508d0a5389bcfc10e7bb1800e349",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14-5645"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "卖出",
+      "nodeId": "3690:74722",
+      "componentSetKey": "b1d0fef7ccff802cb51ae3a56f22af110989b5a7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-74722"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/列表",
+      "nodeId": "1067:23",
+      "componentSetKey": null,
+      "variantKey": "8970dc4aa9c0f57d0ae3ab03e1fed594916ded71",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1067-23"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/标题",
+      "nodeId": "759:10219",
+      "componentSetKey": null,
+      "variantKey": "69e0fbb685aa6effa615c3cec90a79fc802c7f46",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=759-10219"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "微信",
+      "nodeId": "328:15056",
+      "componentSetKey": null,
+      "variantKey": "30f5f0b3227ffc0ff352850c2681b1918f411ff3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=328-15056"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "微信",
+      "nodeId": "535:9227",
+      "componentSetKey": null,
+      "variantKey": "3f710446af478d460b8a83d4050473f558851d69",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9227"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "朋友圈",
+      "nodeId": "535:9120",
+      "componentSetKey": null,
+      "variantKey": "129b22da68032f654697e4b47df3f53f72dcc6e5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9120"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Safari",
+      "nodeId": "535:9228",
+      "componentSetKey": null,
+      "variantKey": "6a6cfd941cce572f778b7b711390c7ae85742eb1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9228"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Safari",
+      "nodeId": "535:9138",
+      "componentSetKey": null,
+      "variantKey": "688c36d62bc3150f893f26c0374286a1fb69a0ab",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9138"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "提问",
+      "nodeId": "170:15937",
+      "componentSetKey": null,
+      "variantKey": "11c5ab18845cd7bfbc5e8403ad48e3cab8dc8d7b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=170-15937"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "分享封面 71",
+      "nodeId": "14477:228625",
+      "componentSetKey": "e0e6cb3a9dbf9059363edecf92497c5556c83860",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14477-228625"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "微信分享",
+      "nodeId": "14505:228812",
+      "componentSetKey": "bfac30f86da01942554d6c279f87beaca1c415a3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14505-228812"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "分享封面 72",
+      "nodeId": "14479:234752",
+      "componentSetKey": "6a2e5efd9b00ad48bcf6446fa33eacd3efefc1a9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14479-234752"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/微信分享",
+      "nodeId": "14479:234735",
+      "componentSetKey": null,
+      "variantKey": "703b6a9c4716e613beb8dbdf4c3dda967b944961",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14479-234735"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "弹窗/验证码",
+      "nodeId": "2578:26543",
+      "componentSetKey": "8f8bf2543d01856a339e1938ccd078c7a95bd01b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26543"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1292",
+      "nodeId": "2578:26663",
+      "componentSetKey": "5e46a1dba0b41df30a9577b093fcb40da1616240",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26663"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "交易密码带遮罩",
+      "nodeId": "2578:26704",
+      "componentSetKey": "d53e1404d41c4f587927010eb1b8ca35327ae5fc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26704"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/短信交易密码验证",
+      "nodeId": "2578:26568",
+      "componentSetKey": "82c0d78b81a8dcd6c54a007100d5ce5c0adcbf02",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26568"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "指纹验证",
+      "nodeId": "2578:26675",
+      "componentSetKey": "3f59aa7e2a9c3143cf6b47a75991f2d1172249ea",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26675"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/密码输入",
+      "nodeId": "488:8128",
+      "componentSetKey": "fa8823a23ff69cbd6167e8e01581c4b184275aae",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=488-8128"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "输入面板",
+      "nodeId": "23104:5780",
+      "componentSetKey": "e2a00db2b09601b96579b0035229998400e6d895",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23104-5780"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1234",
+      "nodeId": "2578:26644",
+      "componentSetKey": null,
+      "variantKey": "677113f4d29af85434cb29a700e6684784bf87b9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26644"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "设置交易密码",
+      "nodeId": "23052:44995",
+      "componentSetKey": null,
+      "variantKey": "530a62aea2fbb334e6b2b834da87a87e2a353758",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23052-44995"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/交易密码带遮罩",
+      "nodeId": "2578:26702",
+      "componentSetKey": null,
+      "variantKey": "746b81e809e27a7d5f47cfa8166513f75483ae3f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2578-26702"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择支付方式组合",
+      "nodeId": "2656:36767",
+      "componentSetKey": "541ab9a7fc2b5259e0f44a809722b6a24f2096e1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-36767"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "转换方式选择",
+      "nodeId": "2656:38546",
+      "componentSetKey": "2a90cf5b70a714959da661bbca1fc793444218f5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-38546"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择支付方式",
+      "nodeId": "2656:36727",
+      "componentSetKey": "abae4942745dfe8d0b9703367c862044e0362a5b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-36727"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付",
+      "nodeId": "554:2096",
+      "componentSetKey": "150df858251327bcfa98e77d3495870174139d7a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=554-2096"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/选择支付方式",
+      "nodeId": "23053:167330",
+      "componentSetKey": null,
+      "variantKey": "8af6959d5e234fb14e779ab2b6ec6b4d009480db",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23053-167330"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/支付",
+      "nodeId": "2656:36700",
+      "componentSetKey": null,
+      "variantKey": "7e22f05b98499f0eec9e448ee2e7ec72285d3592",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-36700"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/单一支付方式",
+      "nodeId": "2656:36704",
+      "componentSetKey": null,
+      "variantKey": "4935580c606f187bf5eb91639c70c9b111386e4a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-36704"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/选择支付方式",
+      "nodeId": "2656:36736",
+      "componentSetKey": null,
+      "variantKey": "bbf927645113c2a26ea27cb64ee1db05504a77b5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-36736"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/单一支付方式",
+      "nodeId": "2656:38526",
+      "componentSetKey": null,
+      "variantKey": "a00b418fc64d9a2606b5e63faaca0926b5928880",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-38526"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/选择转换方式",
+      "nodeId": "2656:38544",
+      "componentSetKey": null,
+      "variantKey": "47ff4ac5b73ffaddea16d828a382634fb7ae5035",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-38544"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319647",
+      "nodeId": "13210:209579",
+      "componentSetKey": "8f3722cb45a9faa90d8a617dd3162bd12e22a16a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209579"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319861",
+      "nodeId": "13210:209735",
+      "componentSetKey": "6f08647359db4cfa163e528d423d9c54a915efbc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209735"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319862",
+      "nodeId": "13210:209744",
+      "componentSetKey": "aef533460f24047b2eeb11e6029d776b1b5916f0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209744"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319863",
+      "nodeId": "13210:209779",
+      "componentSetKey": "e0416c0670b9428904108c1e2e49dce7310d87e5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209779"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "更多",
+      "nodeId": "13210:211959",
+      "componentSetKey": "dd2796debd5f8cbcba8d34fbac47b0db2a2b459e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-211959"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子tab选项卡（一）",
+      "nodeId": "13210:212561",
+      "componentSetKey": "3a48086c69f6232b1763496804e4d187e3a8bf87",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-212561"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319867",
+      "nodeId": "13210:222840",
+      "componentSetKey": "6cf31f6c2b71cf19636a0a6fd5628cbebc5d9a79",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-222840"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319868",
+      "nodeId": "13210:223276",
+      "componentSetKey": "8858548848c85cdc9080ec5af8c64aeb33afc665",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-223276"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319643",
+      "nodeId": "13210:209629",
+      "componentSetKey": "dfea7f9a0f51ba4f6a246ae6ba2ec41e7b1be184",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209629"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "收益率曲线",
+      "nodeId": "554:502",
+      "componentSetKey": "a93aa0d507863b93b83b5af385b3fa8da25191a2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=554-502"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/图表",
+      "nodeId": "2656:34976",
+      "componentSetKey": "04c96b881e8c1662eca1855819420db26e57a82f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-34976"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "图表组合",
+      "nodeId": "2656:35327",
+      "componentSetKey": "eeb8fb127da4e6cba0abf5c2203e4cd99b70a74c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-35327"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319866",
+      "nodeId": "13210:213083",
+      "componentSetKey": null,
+      "variantKey": "219db09ef92b9ad4b6ee532330d0ba7796dac4ea",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-213083"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319856",
+      "nodeId": "13210:201112",
+      "componentSetKey": null,
+      "variantKey": "51a5bc30ce2ce4429585c5ff678faff4d6e99d09",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-201112"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319860",
+      "nodeId": "13210:209566",
+      "componentSetKey": null,
+      "variantKey": "2ff832eedb3151d437ecea03378af8d3aa6bb6ab",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209566"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319638",
+      "nodeId": "13210:209572",
+      "componentSetKey": null,
+      "variantKey": "51b343ea21fed4cade2a268a66d51bc87add3286",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209572"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319669",
+      "nodeId": "13210:209626",
+      "componentSetKey": null,
+      "variantKey": "80fabf7ad637c1cfca09ffe214267de186a20fdc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209626"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 7546",
+      "nodeId": "13210:209730",
+      "componentSetKey": null,
+      "variantKey": "bc49eec22fb23d983262d8131924744938319bd4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209730"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319767",
+      "nodeId": "13210:209757",
+      "componentSetKey": null,
+      "variantKey": "2fe387bd93c118f6542aef6338afcf3283dc26af",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-209757"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Rectangle 34624239/Default",
+      "nodeId": "13210:211893",
+      "componentSetKey": null,
+      "variantKey": "814f1e144137def6ce0136ddef864c2657464335",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13210-211893"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "二维码",
+      "nodeId": "28538:3800",
+      "componentSetKey": "37e3e75e63424f13c10702d93824a114f0fc3718",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28538-3800"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Keyboard",
+      "nodeId": "24519:220434",
+      "componentSetKey": "482dc6d6c15c4622fbe08c31016017a9b40324d5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24519-220434"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "纵向",
+      "nodeId": "917:11581",
+      "componentSetKey": "91d9942d8695590645a4ef0e3bcb9b95e593a0cc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=917-11581"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "组合",
+      "nodeId": "922:11762",
+      "componentSetKey": "916614cd2e355976d81e365bd5e33b886f9a5161",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=922-11762"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/子级-状态",
+      "nodeId": "1000:11694",
+      "componentSetKey": "142e0173de1f2869e69a0b5be204239f170c3cc9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1000-11694"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "横向进度条3列",
+      "nodeId": "13288:203178",
+      "componentSetKey": "31c0f3703df9c7c481c3d32770fc6f5af80a206b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-203178"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "进度条2列",
+      "nodeId": "15140:230525",
+      "componentSetKey": "cc60522bfb02acc78b68e9e8ea9e02ec203b6b62",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=15140-230525"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/steps-item-icon",
+      "nodeId": "28598:121820",
+      "componentSetKey": "89f2f009a3431f630d6f91bd951509ec840bc31e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28598-121820"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/steps-item",
+      "nodeId": "28598:121829",
+      "componentSetKey": "695b9697c7dbb1237931faf48877c2febb25765f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28598-121829"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/steps mini-item",
+      "nodeId": "28598:121974",
+      "componentSetKey": "b8fdd48a8710a51af309473992061525e8a970b3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28598-121974"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Steps",
+      "nodeId": "28598:122039",
+      "componentSetKey": "19e5352531e8829698a0e2c56a132704087e4314",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28598-122039"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/子级-流程",
+      "nodeId": "917:11500",
+      "componentSetKey": "a4ff959a88381725d52a44fc6508628582cfd830",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=917-11500"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级/文本",
+      "nodeId": "913:11406",
+      "componentSetKey": "efff9e05113f842dd8d8dbae4a3d041db1ffb787",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=913-11406"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 985",
+      "nodeId": "13288:200834",
+      "componentSetKey": "f0ad39099b5a142bf1675bdbdad91f777182b30d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-200834"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "正确",
+      "nodeId": "13288:200958",
+      "componentSetKey": "034b4b1ee853e062f4382b8e4a24376c9688e513",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-200958"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "时间轴",
+      "nodeId": "922:11832",
+      "componentSetKey": "c5e2da90766fcb2313a3be6af5baa72117971ce5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=922-11832"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "买入流程-时间轴",
+      "nodeId": "735:1952",
+      "componentSetKey": "f07071390f196163031fe1844c9b78878118ccf6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=735-1952"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "进度指示",
+      "nodeId": "735:824",
+      "componentSetKey": "894666bbf34bc4063457814b89dc2d0c675677c9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=735-824"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级/进度条",
+      "nodeId": "1000:11838",
+      "componentSetKey": "43440b80373e1e784f9fea564968171084b0e422",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1000-11838"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Steps / Item / Progress Icon",
+      "nodeId": "28540:132117",
+      "componentSetKey": "511a217e468039aead4c046fdcf75b7d4d6409ba",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-132117"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Steps / Item / Tail",
+      "nodeId": "28540:132152",
+      "componentSetKey": "bdd3fe20f9b40bdb2f81fb81918263f86097450d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-132152"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Steps / Item / Horizontal",
+      "nodeId": "28540:132165",
+      "componentSetKey": "e1d512744c537aa1d93e1d78d777f7e46d4bdf29",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-132165"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "加载动态",
+      "nodeId": "21329:174687",
+      "componentSetKey": null,
+      "variantKey": "f001d832667a4590a468b5e18faaaacef07c24a2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21329-174687"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 982",
+      "nodeId": "13288:200777",
+      "componentSetKey": null,
+      "variantKey": "a2ac320e750b4ddd900bb5986ac7c51e4112b140",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-200777"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级/文本",
+      "nodeId": "13288:200654",
+      "componentSetKey": null,
+      "variantKey": "324d408d0f767f223679b5dbb09f2f976767984e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-200654"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/横向进度",
+      "nodeId": "13288:200918",
+      "componentSetKey": null,
+      "variantKey": "9816604db49e5c4a7b3e90ed2f174794009bdf13",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=13288-200918"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "买入流程-静态页面-进度示意说明/预约",
+      "nodeId": "1000:12082",
+      "componentSetKey": null,
+      "variantKey": "604ce90d5ec12b085581d12f91dcc41464c91934",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1000-12082"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级/进度文本",
+      "nodeId": "1000:11755",
+      "componentSetKey": null,
+      "variantKey": "7560a7d20186ffd4d79895df0f5d7cdd5a0fe023",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1000-11755"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "买入流程/Frame 971/状态2",
+      "nodeId": "922:11969",
+      "componentSetKey": null,
+      "variantKey": "f57a5c4345178b5257857fd9ee31b2bdd5cf4df2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=922-11969"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "交易下单组合页面/Default",
+      "nodeId": "23147:232724",
+      "componentSetKey": null,
+      "variantKey": "0b066be42c0372d578bb8b7dd1dc50d11c0f7cf8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23147-232724"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "close-circle-line",
+      "nodeId": "28540:135164",
+      "componentSetKey": null,
+      "variantKey": "ffdb9a1573e90b6469e359dca8ad7cdacc77a7fc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-135164"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "component/basic",
+      "nodeId": "28540:137967",
+      "componentSetKey": "52dec3d5d7079ee23e2059900e24255dd7dfab71",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-137967"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "component/only text",
+      "nodeId": "28540:137978",
+      "componentSetKey": "88c4afbe7c61b5ed5584cd6e25ec0aa4a7abba55",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-137978"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "component/only icon",
+      "nodeId": "28540:137987",
+      "componentSetKey": "f82a8158b6c0c8d3ad006dc6fd33a8f90b5d4569",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-137987"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "tabbar",
+      "nodeId": "28540:137996",
+      "componentSetKey": "255f941f116fb94ff69737e91b77c5f25531d715",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-137996"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame/导航",
+      "nodeId": "28540:138241",
+      "componentSetKey": "36dbe07bc1e436c7a2c8b630d562349a67eebcc7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-138241"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "且慢首页",
+      "nodeId": "28540:138252",
+      "componentSetKey": "90227e514b02f80db32f95aa398a6b725f55db98",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-138252"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "组合",
+      "nodeId": "28540:138528",
+      "componentSetKey": null,
+      "variantKey": "5b2ab05c311d53799443555e9d9a58e9731d5985",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-138528"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "popover",
+      "nodeId": "28540:140593",
+      "componentSetKey": "4e3fcb6830270edc0f684f1dff50820acc8467f4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28540-140593"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "气泡",
+      "nodeId": "28577:61874",
+      "componentSetKey": "ed281b21fd729b8ed8122ef6bae6e12f2538d9a8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28577-61874"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/progressBar",
+      "nodeId": "28544:141015",
+      "componentSetKey": "0fb52e62575431d71d1859ae9122a2e04ffc9e68",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-141015"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/progressBar",
+      "nodeId": "28602:136549",
+      "componentSetKey": "8cc9a5129b881da89ccec4ace040984894a2c66f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-136549"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "progressBar",
+      "nodeId": "28580:62840",
+      "componentSetKey": "0cc8d80ef6d00485ad4e2a74327bb3f8e5edab70",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28580-62840"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "progressCircle",
+      "nodeId": "28544:141054",
+      "componentSetKey": "6d49aa39e3e2cca166589695207e37d1cd09ad15",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-141054"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "badge",
+      "nodeId": "28564:6663",
+      "componentSetKey": "e70d350ed75d9aa97f82dc1a8ad6a449ccb72d0f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28564-6663"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Avatar",
+      "nodeId": "28603:148734",
+      "componentSetKey": "91d5744870b50f4f4f5a9b9da29d718e04345b49",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-148734"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "状态",
+      "nodeId": "28603:148757",
+      "componentSetKey": "877d87537bb7a296b71b3f0878b5f74c364f8354",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-148757"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "通用组件/通知/红点提示/强",
+      "nodeId": "29782:62360",
+      "componentSetKey": "58601c74fdea876ef174aa335298c330a20cfd7c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29782-62360"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "通用组件/通知/红点提示/弱",
+      "nodeId": "29782:62368",
+      "componentSetKey": "21c0e562673d39467ae8e9d81423501237e4a7f0",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29782-62368"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": ".image-uploader-cell",
+      "nodeId": "28544:141109",
+      "componentSetKey": "2611cb120cdfe83039b4d39851025c7afcd9aa44",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-141109"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "imageUploader",
+      "nodeId": "28544:141115",
+      "componentSetKey": "2705a0e4ae29249ddeb8f86122a38f78f978fc62",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-141115"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "mask",
+      "nodeId": "28544:141135",
+      "componentSetKey": "f5ed255bbc79815280a54a5afc8611258cfb915a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-141135"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "app/搜索框",
+      "nodeId": "28612:17608",
+      "componentSetKey": "5a205f3a8a9af588c0a30dfa4c4c96c2cc1a68b5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28612-17608"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "app/搜索框",
+      "nodeId": "29780:56311",
+      "componentSetKey": "c91b91123f65c24281714d978fc74383e0309e8e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56311"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "app/组合",
+      "nodeId": "28612:17654",
+      "componentSetKey": null,
+      "variantKey": "65142b686d4b4d8cb10abbe549d94148fb055309",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28612-17654"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": ".rate-star",
+      "nodeId": "28544:142216",
+      "componentSetKey": "b801a0bfb1853968930ad8e4dd90aadcb2d5e8ab",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-142216"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "rate",
+      "nodeId": "28544:142225",
+      "componentSetKey": "fc149166f547557cf8de380542c39ca60637955c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28544-142225"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "工商银行",
+      "nodeId": "535:9229",
+      "componentSetKey": "5c73de85baab04e907bce3b8e9bba11826dc6d78",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9229"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "农业银行",
+      "nodeId": "535:9237",
+      "componentSetKey": "c9be6d32da518b837807a80fe8b44818a5774fe6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9237"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "中国银行",
+      "nodeId": "535:9248",
+      "componentSetKey": "3562ac8c7de7732e87d0c2db27b21105e386d762",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9248"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "建设银行",
+      "nodeId": "535:9257",
+      "componentSetKey": "7120442ba48b7855fbad116faa47468dcc2d8eae",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9257"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "交通银行",
+      "nodeId": "535:9263",
+      "componentSetKey": "c2d510f79c391aa43ab2a46c9fca207eb0695f0c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=535-9263"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "招商银行",
+      "nodeId": "1049:13202",
+      "componentSetKey": "419377b73d5c1cc60293bc3ad266bad1b860b745",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1049-13202"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "广发银行",
+      "nodeId": "1049:13214",
+      "componentSetKey": "30c41b865e048417586e08043fe51b4eca4776fd",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1049-13214"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "中信银行",
+      "nodeId": "1049:13225",
+      "componentSetKey": "9bb8eafbb8b26a7febfa2601f15232fb7879ff01",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1049-13225"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "浦发银行",
+      "nodeId": "1049:13234",
+      "componentSetKey": "9bd90e432d6a9d0d0457212a4055e59ef03e3cca",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1049-13234"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "兴业银行",
+      "nodeId": "1049:13243",
+      "componentSetKey": "81b8f536c0c108df0746ed4a8df6be9f4d256e65",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1049-13243"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "博时基金",
+      "nodeId": "705:10045",
+      "componentSetKey": null,
+      "variantKey": "fa045f7f7e219444a0c7ca250a802f1f9ba96389",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=705-10045"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "华夏基金",
+      "nodeId": "1259:12413",
+      "componentSetKey": null,
+      "variantKey": "53f52d9298575ad16d97d3f93f6b7e4fc772f99f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1259-12413"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "南方基金",
+      "nodeId": "1259:12412",
+      "componentSetKey": null,
+      "variantKey": "518045f94eb86de8f22efafbe24bd1420949d9a5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=1259-12412"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "百度",
+      "nodeId": "3472:38808",
+      "componentSetKey": null,
+      "variantKey": "4325403abc91bc24a364f7a9ff6c09a2eaec57cb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3472-38808"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "百度",
+      "nodeId": "3472:38807",
+      "componentSetKey": null,
+      "variantKey": "d6c7ef7638605569b869c61e979e384b6871f40c",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3472-38807"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "百度logo-圆",
+      "nodeId": "3472:38806",
+      "componentSetKey": null,
+      "variantKey": "804bcdea55cdc012d5b8644f94d862b3a0c352e9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3472-38806"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "富达-china",
+      "nodeId": "11064:141852",
+      "componentSetKey": null,
+      "variantKey": "f4b8f00ca07a2f7bdb58c0b72aea0fd572158e27",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=11064-141852"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "稳行",
+      "nodeId": "12086:141864",
+      "componentSetKey": null,
+      "variantKey": "fadc16f9d91d052c5145694e6fd1e2e2de30c50b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=12086-141864"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "image",
+      "nodeId": "23106:140767",
+      "componentSetKey": "d4b3634bdbf970b80d3521488625682d7c54df1d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23106-140767"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "image/loading",
+      "nodeId": "23106:140808",
+      "componentSetKey": "fb48d976c36136ce6aef2c5328e2a120d3943548",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23106-140808"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "image/onError",
+      "nodeId": "23106:140819",
+      "componentSetKey": "68178ae1dcdf2980dfd7d4abb88ca7da714a175e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=23106-140819"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Statistic",
+      "nodeId": "28594:102274",
+      "componentSetKey": "2a7892e3d292e4dfc4b504dcf874e3147e40f725",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28594-102274"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Statistic Card",
+      "nodeId": "28594:102319",
+      "componentSetKey": "072d646b4726c98783ff2e09f419d41d9ee4e41a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28594-102319"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Statistic Countdown",
+      "nodeId": "28594:102325",
+      "componentSetKey": "a3b8433e816ee547de8f283ee8d9de4679d8bae3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28594-102325"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Component 1",
+      "nodeId": "28602:136826",
+      "componentSetKey": "478e99e8b4db8782ecd530cb7faadc58747bd596",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-136826"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "loading logo",
+      "nodeId": "28602:138018",
+      "componentSetKey": "212b9e2a3db0a26309f2389d235c9be9c2f17260",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-138018"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "loading icon",
+      "nodeId": "28602:138644",
+      "componentSetKey": "1eeeb235b4bac78fc8ef15a02925e3c93be1f4f8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-138644"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "应用",
+      "nodeId": "28602:138325",
+      "componentSetKey": "609bca876845b942af9f935b3bacec48924a8a8a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-138325"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/logo",
+      "nodeId": "28602:138609",
+      "componentSetKey": "8df5448141afa09a71487a3e2cf86c868d944183",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-138609"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "加载卡片",
+      "nodeId": "28602:138264",
+      "componentSetKey": null,
+      "variantKey": "b61f49207c358c7682cf7de11809a68615d7bf33",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28602-138264"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/滑块",
+      "nodeId": "28603:149033",
+      "componentSetKey": "920895d3591088e59e6d3be7d0e7bf26d50bab4e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-149033"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "slider",
+      "nodeId": "28603:149092",
+      "componentSetKey": "55bd17ab0685262151f84b3b854963a72c3b6f41",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-149092"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "气泡",
+      "nodeId": "28603:149137",
+      "componentSetKey": "3dee393ab46c2f21c2e2656e650355ef6bcbc8f6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-149137"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "文章内小视频",
+      "nodeId": "2972:37194",
+      "componentSetKey": "ca89c0456b2149f18bac80d8c8be75ec9d05d267",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37194"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/控制icon",
+      "nodeId": "2972:37222",
+      "componentSetKey": "9d40de64796f2683cc1dd08f66d9f8fc8f99c587",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37222"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/icon",
+      "nodeId": "2972:37230",
+      "componentSetKey": "85b4689b3adfe9fdad4ee388121dfc2ae52e716e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37230"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/声音",
+      "nodeId": "2972:37243",
+      "componentSetKey": "c7e52c5739bf2099d2e5884336fbe613ce27bc57",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37243"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "视频",
+      "nodeId": "554:1028",
+      "componentSetKey": "87bb3d6e4276b6b99d328fc997a251977c389fb5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=554-1028"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/文章小视频",
+      "nodeId": "2972:37203",
+      "componentSetKey": null,
+      "variantKey": "3e68d669dbe5a968602a15092d7ff152568a745d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37203"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/全屏icon",
+      "nodeId": "2972:37215",
+      "componentSetKey": null,
+      "variantKey": "693ca65df168582b13ccd5f16056426e46125562",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37215"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "横屏",
+      "nodeId": "2982:37872",
+      "componentSetKey": null,
+      "variantKey": "2c8030d809da0e99b3ff7fb7e4f6bd3b28809fca",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2982-37872"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/播放条",
+      "nodeId": "2972:37248",
+      "componentSetKey": null,
+      "variantKey": "c33ed5c566c8047d8177d17cd73a6350d6c08527",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2972-37248"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "播放器",
+      "nodeId": "29780:62192",
+      "componentSetKey": null,
+      "variantKey": "0e7aa93c9be95bef6ef1d18285670950062fbda5",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-62192"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部输入框",
+      "nodeId": "24519:227400",
+      "componentSetKey": "4c593333fc47b97d218096e72d155a6e7af17960",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24519-227400"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/输入",
+      "nodeId": "24519:224951",
+      "componentSetKey": "34577f7acc309398ac61f33811b741becba79cf9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24519-224951"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/底部",
+      "nodeId": "24519:225246",
+      "componentSetKey": "f0b7229f81014d95b222b409051245798ce71cac",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24519-225246"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "对话框",
+      "nodeId": "24513:96829",
+      "componentSetKey": "4e1d9834a3fa54a31f993dc5dd8125c48895ecd4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24513-96829"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "DatePicker ",
+      "nodeId": "29775:161047",
+      "componentSetKey": "6ed8567d7a3d8932d621726ad601629c8fa3d574",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-161047"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "DatePicker / Input / *Basic*",
+      "nodeId": "29775:160506",
+      "componentSetKey": "3ea8bffc7cb5ff8139baaa3263c4d1f6bdd13681",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-160506"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "DatePicker / Input / Borderless",
+      "nodeId": "29775:160957",
+      "componentSetKey": "8fd22dec85523bff632e6bbde84818173d57d0c3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-160957"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "DatePicker / Menu Item",
+      "nodeId": "29775:161036",
+      "componentSetKey": "bb63d3e671407c16a6dab45117a4aa33a26d7178",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-161036"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1000010162",
+      "nodeId": "29775:161804",
+      "componentSetKey": "0ff127cf0b879f054bc83019bdf20ea9f88eb402",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-161804"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Picker-Dropdown",
+      "nodeId": "29775:163215",
+      "componentSetKey": null,
+      "variantKey": "827d1e69acc8bb69947a869e608128b113787180",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29775-163215"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版",
+      "nodeId": "29778:31417",
+      "componentSetKey": "a553930273361790f5c1919297115094f2e03e12",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-31417"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "表格-5列",
+      "nodeId": "29778:31719",
+      "componentSetKey": null,
+      "variantKey": "a3f22f1078815d15c4bfec2dd7d33c5a86d88e1b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-31719"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Breadcrumb",
+      "nodeId": "29778:4491",
+      "componentSetKey": "87a92f7d316b5a91e53a017d9ff82785b5a07ef3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-4491"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Group",
+      "nodeId": "29778:4523",
+      "componentSetKey": "cd808cbd82dc0f416b857fe4eecc308fccdcf21d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-4523"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Breadcrumb / Link",
+      "nodeId": "29778:4510",
+      "componentSetKey": "728e5536c17c8702923299c70f56d08b6ca06a0f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-4510"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Breadcrumb / Separator",
+      "nodeId": "29778:4520",
+      "componentSetKey": null,
+      "variantKey": "83c1474e222247936b73f209ae48e7c64b69f2da",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-4520"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Breadcrumb / home-4-line",
+      "nodeId": "29778:4546",
+      "componentSetKey": null,
+      "variantKey": "ccf715abdc2af9dbf20f3700e866ec60b0231b1b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-4546"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "pagination",
+      "nodeId": "29778:7495",
+      "componentSetKey": "b2eefa8e78eb9fa189d47375f683cc6596019c11",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7495"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "默认",
+      "nodeId": "29778:7536",
+      "componentSetKey": "c4348d965a8f3b5dd27201c692a150a7307b183b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7536"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Pagination / Item / Number",
+      "nodeId": "29778:7621",
+      "componentSetKey": "773868fa44678a35b158dbcb32286c86aa60c6a1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7621"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Pagination / Item / Arrow",
+      "nodeId": "29778:7638",
+      "componentSetKey": "b65826ebb311d82e5e83ad70827f29dfc63782a2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7638"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Pagination / Item / More",
+      "nodeId": "29778:7687",
+      "componentSetKey": "271a277cb11136355b0f2a7b5aa912f8ff5bd6a8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7687"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Pagination/ button",
+      "nodeId": "29778:7458",
+      "componentSetKey": "126552a8b7baae196de7f703116f62cf41ab65e9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7458"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Select / *Input*",
+      "nodeId": "29778:7696",
+      "componentSetKey": null,
+      "variantKey": "91c0b9147ab35b5c8d15db7fbc0bf9a527da22a9",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7696"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Select / *Input*",
+      "nodeId": "29778:7699",
+      "componentSetKey": null,
+      "variantKey": "4841249aaa7691b5f97d0967e6cf97b98527eaa1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7699"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 1000010450",
+      "nodeId": "29778:7702",
+      "componentSetKey": null,
+      "variantKey": "0adc34b6f15b71f3842a6fb13b03b61dcb6609d8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7702"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下拉选项",
+      "nodeId": "29778:7946",
+      "componentSetKey": null,
+      "variantKey": "a0ee1dda164cdf5331affb273d68669ef941b025",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29778-7946"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "pc/Dropdown",
+      "nodeId": "29780:56458",
+      "componentSetKey": "0d67fa347a974706fe4844cccbc105c5f4592ec7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56458"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "pc/Button Basic",
+      "nodeId": "29780:56487",
+      "componentSetKey": "f139def22a8ca2fbbd4d77bdc5d84183f4b92b2f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56487"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "pc/time",
+      "nodeId": "29780:56418",
+      "componentSetKey": null,
+      "variantKey": "55ebe08878beee6c06e7dccb3939a2d65c4a5cce",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=29780-56418"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下拉层-时间",
+      "nodeId": "3628:53023",
+      "componentSetKey": "1eb93e7d4e893e6ee2e770eecab54f616545972a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3628-53023"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规时间选择器",
+      "nodeId": "3690:81413",
+      "componentSetKey": "b574be0b1651f5b55d16a4962e45972746a0592b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-81413"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "特殊时间选择器",
+      "nodeId": "3690:81728",
+      "componentSetKey": "0891a49c2d1f3e61a158dbd2b823016445da6bfc",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-81728"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "常规选择器",
+      "nodeId": "3690:81857",
+      "componentSetKey": "e163a603225058dd15c5d1e63097c0ace24d240d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-81857"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/选择控件",
+      "nodeId": "496:8591",
+      "componentSetKey": "f98421a99eb107f9f6de14728f99fc417a7dc3f4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=496-8591"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/弹窗标题",
+      "nodeId": "489:41",
+      "componentSetKey": "685276170f218d870ab72249a9447b4465889629",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=489-41"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/时间选择3列",
+      "nodeId": "496:8233",
+      "componentSetKey": "eb3e48eafee89d7cfbeb8e8032ff1bcda88b7256",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=496-8233"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/时间选择2列",
+      "nodeId": "3690:78478",
+      "componentSetKey": "6ae0006391c8a5cb9a97bd6bf7a473939f75d0f4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-78478"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/时间选择1列",
+      "nodeId": "3690:80936",
+      "componentSetKey": "24c1e06f34c549fcd03b6d52012e31f57521885e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-80936"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/吸底弹窗按钮-标题组件",
+      "nodeId": "501:182",
+      "componentSetKey": "fe2f8a62b69e6b0a2f440b821f79daa7f19599cb",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=501-182"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件",
+      "nodeId": "14342:222791",
+      "componentSetKey": "e6458fa74ae1e9f19885b60a7c8744d7d360f48e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14342-222791"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/按钮",
+      "nodeId": "21439:14508",
+      "componentSetKey": "1170c3d212b847a05d63f90a1af2c295604b3223",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21439-14508"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/tag",
+      "nodeId": "21439:14541",
+      "componentSetKey": "73b2dadc152b406e9bff5d049e4d9821855ba8b2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21439-14541"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下拉层-全部",
+      "nodeId": "2656:30397",
+      "componentSetKey": "cdf72ac567e8382f91a333a681be39f1003a2b16",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-30397"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择抽屉-页面",
+      "nodeId": "24513:36684",
+      "componentSetKey": "b6a8d341a772e1aaa656cc390a6912756d26a4f1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24513-36684"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "选择抽屉",
+      "nodeId": "21454:19404",
+      "componentSetKey": "a3324a09c24a8dea389cfdc8794e8eb7c8235a9f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21454-19404"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "时间选择-自定义",
+      "nodeId": "21454:20201",
+      "componentSetKey": "891245f12302c31198f03eee2cc4d626b9650377",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21454-20201"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319429",
+      "nodeId": "24766:10388",
+      "componentSetKey": null,
+      "variantKey": "210c1ddfb5824d74c0dc4ce9eb54711a82fa72cf",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24766-10388"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 427319428",
+      "nodeId": "24766:9656",
+      "componentSetKey": null,
+      "variantKey": "f95e18bdc4d090851398ea1bffcc6da82c98acec",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24766-9656"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "列表",
+      "nodeId": "24513:85867",
+      "componentSetKey": null,
+      "variantKey": "4838c6543796258081d920caf0ca3a9b473193f7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=24513-85867"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "时间选择器",
+      "nodeId": "3690:78292",
+      "componentSetKey": null,
+      "variantKey": "6f6241d4f860391a94e03106db89e2a69770305a",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3690-78292"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下拉层-时间",
+      "nodeId": "3628:52866",
+      "componentSetKey": null,
+      "variantKey": "44f804bb95b01fca24f73f022f68b9dba63dffa6",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3628-52866"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "子级控件/弹窗标题",
+      "nodeId": "14342:222772",
+      "componentSetKey": null,
+      "variantKey": "02a2508b5bb00bcb8d02d21ca9c433821d7fceda",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=14342-222772"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/按钮组合",
+      "nodeId": "21439:14516",
+      "componentSetKey": null,
+      "variantKey": "66159d5ab7b14a0f93e39bcfcbb163ecde6c50df",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21439-14516"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/bar",
+      "nodeId": "21454:20059",
+      "componentSetKey": null,
+      "variantKey": "b4a06bb2118a23c01677778d9ff98223f9a9ab77",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=21454-20059"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/下拉层-全部",
+      "nodeId": "2656:30326",
+      "componentSetKey": null,
+      "variantKey": "df44644d769f03cee3a4fe2432a1600ac80d4a15",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=2656-30326"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "轮播图",
+      "nodeId": "3699:81643",
+      "componentSetKey": "a0795e0b45bd0225b16f91da69bd0d8796eb2baf",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3699-81643"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "轮播",
+      "nodeId": "28595:121782",
+      "componentSetKey": "97bc6260f3be187e3a59bcca7ec4791409a98e6d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28595-121782"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/arrow",
+      "nodeId": "28603:138959",
+      "componentSetKey": "cf3cb2cffdf8800ec3c33026ecce63402f2be712",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-138959"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "箭头",
+      "nodeId": "28603:139067",
+      "componentSetKey": "12c388b4a4d621227606962da22e6a76f6fb29e2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28603-139067"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下单页面导航",
+      "nodeId": "3701:87546",
+      "componentSetKey": "c36414c1dd5119753478b188fd7cd564042e1254",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3701-87546"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "下单页面导航（外部浏览器模式）",
+      "nodeId": "5280:153517",
+      "componentSetKey": "b4a4b4a7fb338d76987a150d9789325414cc9ac7",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=5280-153517"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "产品标题",
+      "nodeId": "3701:87715",
+      "componentSetKey": "c9972f774751b03b0c83a086ae215d62b700414b",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3701-87715"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "所属银行卡",
+      "nodeId": "3701:87789",
+      "componentSetKey": "1aa2a6480374093d0e66e940ef4b44fb528c28d3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3701-87789"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "账户",
+      "nodeId": "3701:87945",
+      "componentSetKey": "7ed88a7dd07e5fa290369531c829c6c3511da48e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3701-87945"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "数量输入框",
+      "nodeId": "3708:93736",
+      "componentSetKey": "9f19b887d6a7d379c628c29e7c36fb8d17e978d2",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3708-93736"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/投顾费率",
+      "nodeId": "3710:89964",
+      "componentSetKey": "b5d1d2c075d5bf0ba7e8a0ea64c3d28508b3b8db",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3710-89964"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "交易概览",
+      "nodeId": "3710:90760",
+      "componentSetKey": "49a36a662a2a7379798946f4fc922dd75cc9547f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3710-90760"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付方式",
+      "nodeId": "3683:55354",
+      "componentSetKey": "556e3a8e12caf7de427115ef816fc32e03327d92",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3683-55354"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/提示",
+      "nodeId": "3725:92266",
+      "componentSetKey": "edd89fa7869569544215444e4be0da01bd1251c8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3725-92266"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "支付方式弹窗",
+      "nodeId": "3725:107968",
+      "componentSetKey": "cd657a20aeffe8d1fd3050f839292e73f9cf65ff",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3725-107968"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部按钮",
+      "nodeId": "3683:61170",
+      "componentSetKey": "46e8c50f7e55001ec511b793497635c784126e49",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3683-61170"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/顶部导航",
+      "nodeId": "3701:87136",
+      "componentSetKey": null,
+      "variantKey": "4110111f27569b0abb4af30818368662bf1ae207",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3701-87136"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/所属银行卡",
+      "nodeId": "3684:75352",
+      "componentSetKey": null,
+      "variantKey": "be62d44ea14c6909c9c316b53de148d5a76f7325",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3684-75352"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "模块占位",
+      "nodeId": "3725:114898",
+      "componentSetKey": null,
+      "variantKey": "3faa764651224bc8f37fb380cfce408359d2ed07",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3725-114898"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/账户选择",
+      "nodeId": "3683:60760",
+      "componentSetKey": null,
+      "variantKey": "d19d61b76a18ef5a3058ef845a7c2f04a1d92e95",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3683-60760"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/自由卖出",
+      "nodeId": "5515:122856",
+      "componentSetKey": null,
+      "variantKey": "3b5ab3841f0c273cafb2a78be73c4232c1c8d6f1",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=5515-122856"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/定投频率",
+      "nodeId": "3956:102517",
+      "componentSetKey": null,
+      "variantKey": "a99c8874b03f6d6ce05424b973b088e6b2aba5f3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3956-102517"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/到账方式",
+      "nodeId": "4020:119217",
+      "componentSetKey": null,
+      "variantKey": "0abc477bef59f7c020e9976469c014ac8a7fca92",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=4020-119217"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/交易概览",
+      "nodeId": "3710:88393",
+      "componentSetKey": null,
+      "variantKey": "dbcc5697c8138d9117978a6b3b51226270b3a683",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3710-88393"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "中央弹窗",
+      "nodeId": "3735:99584",
+      "componentSetKey": "01fbb50e08974bd8f453a45bcd70506e9cd6c245",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3735-99584"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/弹窗按钮",
+      "nodeId": "3735:107115",
+      "componentSetKey": "af5b240d0886b401bd656a9733309df95ab148f8",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3735-107115"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部弹窗",
+      "nodeId": "5803:118197",
+      "componentSetKey": "954b5af6ffc69eca1927888a7e192998d66d7ab4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=5803-118197"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部弹窗主体",
+      "nodeId": "10514:174617",
+      "componentSetKey": "f09ad50a172b44f2c7820d94fd177dbfa72558d4",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=10514-174617"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "底部弹窗状态",
+      "nodeId": "10514:174683",
+      "componentSetKey": "5bbbac66b51eafb31a383ca9904065b846ffd554",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=10514-174683"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版",
+      "nodeId": "28613:36255",
+      "componentSetKey": "251d7133fb06cc3fcd53ecc360b43338aa15e7ac",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=28613-36255"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "遮罩",
+      "nodeId": "3725:93179",
+      "componentSetKey": null,
+      "variantKey": "a1fa6859f3f5724974cbecc1c43a9c5d441c0b12",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3725-93179"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/底部弹窗",
+      "nodeId": "4207:111955",
+      "componentSetKey": null,
+      "variantKey": "e03bfe64a780d3ba808ff0258f4ffdf26443141d",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=4207-111955"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/中央弹窗",
+      "nodeId": "5615:120984",
+      "componentSetKey": null,
+      "variantKey": "5b581286f5945e3c5b57a11235cac0ec64055509",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=5615-120984"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/弹窗底部按钮",
+      "nodeId": "3735:99263",
+      "componentSetKey": null,
+      "variantKey": "8d5e23bb785d6bb4112347c650f887b133a7b92e",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3735-99263"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/弹窗标题/母版/中央弹窗框架",
+      "nodeId": "3735:99345",
+      "componentSetKey": null,
+      "variantKey": "9547fb82bbf8c33b77656ea8a0386a1626de6b0f",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3735-99345"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "母版/文字按钮",
+      "nodeId": "3735:106006",
+      "componentSetKey": null,
+      "variantKey": "380c0a107f04d8cf6e1edcf6e7ebc2dea30e3b81",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=3735-106006"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "Frame 2147",
+      "nodeId": "7523:132283",
+      "componentSetKey": null,
+      "variantKey": "efe3cad6ca7aea7cd5ee76c33f9ac5fa1d10e957",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=7523-132283"
+    },
+    {
+      "library": "qieman-mobile",
+      "name": "省略号",
+      "nodeId": "10463:149278",
+      "componentSetKey": null,
+      "variantKey": "096f7d5d58c4a5e0f4b0afe95df3b87235cc5ea3",
+      "url": "https://www.figma.com/design/jflpIzZBUNd9HbH70guNFV/?node-id=10463-149278"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/left button-back",
+      "nodeId": "0:13540",
+      "componentSetKey": null,
+      "variantKey": "b63bfb78c5408bafced16315bc8300ceb83eeb63",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=0-13540"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/right button-set",
+      "nodeId": "0:13546",
+      "componentSetKey": null,
+      "variantKey": "c34835ffe3a507c5b6c5a51ed6d230bfd5770345",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=0-13546"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "_2.图标icon/5.其它-未分类/编组 2/mark/longtime",
+      "nodeId": "0:13569",
+      "componentSetKey": null,
+      "variantKey": "46b9b81129cf5eac87ba9dc3b2f8e46f2630d874",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=0-13569"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "_1.导航Bar/1.顶部导航栏 NavBar/Symbols/left button/back button",
+      "nodeId": "0:13587",
+      "componentSetKey": null,
+      "variantKey": "df912c08a19cf3702f62bc8028ab59d0b0499483",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=0-13587"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "light mode",
+      "nodeId": "31202:86493",
+      "componentSetKey": null,
+      "variantKey": "9d2f23a81df778b71d2dc3c3d95d0d3b2283be99",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31202-86493"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Breadcrumb",
+      "nodeId": "31203:152451",
+      "componentSetKey": "836d01542aa3ad3fcce171109ef0cbb13ffad0ad",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-152451"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Breadcrumb / Link",
+      "nodeId": "31203:152470",
+      "componentSetKey": "828e5ffbb260fc9292104ec8c7657e0b4f2d8ce0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-152470"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Group",
+      "nodeId": "31203:152483",
+      "componentSetKey": "105b3f8a4dc34dea46059a81e9beb03260cfa154",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-152483"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "顶部导航-常规",
+      "nodeId": "22287:143116",
+      "componentSetKey": "7c7e35c63943c67589cabff7a15c17f982419555",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22287-143116"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "底部菜单",
+      "nodeId": "466:3879",
+      "componentSetKey": "6da7e10364057b4ed8c37eb21eca6bab663a128e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=466-3879"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 427319222",
+      "nodeId": "22235:51615",
+      "componentSetKey": "be0b76382814fe89c9aefda64ee1a422a3aabc6e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51615"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "二级组件/Tab",
+      "nodeId": "22235:51620",
+      "componentSetKey": "3c3413fa9dcc7edf223426212c0e018991960a8b",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51620"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/切换按钮",
+      "nodeId": "22235:51627",
+      "componentSetKey": "149bd919010592621b77296c4929947c9189718c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51627"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "二级组件/月份",
+      "nodeId": "22235:51640",
+      "componentSetKey": "093f2c6723a07918068e251abe8d71b2fa1a2ddc",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51640"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "二级组件/tab",
+      "nodeId": "22235:51648",
+      "componentSetKey": "a006108bea0fe30a314752c43ca53d265ce3195d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51648"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "button",
+      "nodeId": "22287:140456",
+      "componentSetKey": "4fa3d56fc30a8e72dc1f1f93388b58fad14838dd",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22287-140456"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "iPhone X",
+      "nodeId": "22287:143767",
+      "componentSetKey": "fae56ace2c328e1e1499a9b97b81036942ce60c3",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22287-143767"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/导航",
+      "nodeId": "22305:139048",
+      "componentSetKey": "654be53145e6611d65cae70d45c27dfab4cb29ae",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22305-139048"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Breadcrumb / Separator",
+      "nodeId": "31203:152480",
+      "componentSetKey": null,
+      "variantKey": "6c655c9b229a184d7c7368891773563e49dd3e33",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-152480"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Breadcrumb / home-4-line",
+      "nodeId": "31203:152506",
+      "componentSetKey": null,
+      "variantKey": "499e8b6c8583f733613e5718f1c73aaedbb48841",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-152506"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Home指示器",
+      "nodeId": "473:8911",
+      "componentSetKey": null,
+      "variantKey": "df521ea27bec8c8dc8a1571353db990f6eeeb628",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=473-8911"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/组件2",
+      "nodeId": "22287:140497",
+      "componentSetKey": null,
+      "variantKey": "c6157c1fe1f6739f3c3e37884643beffa4261bf6",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22287-140497"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/tabbutton",
+      "nodeId": "22235:51262",
+      "componentSetKey": null,
+      "variantKey": "958e91a943a6c241a207fa2a4e1df5303b580054",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51262"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/2",
+      "nodeId": "22235:51609",
+      "componentSetKey": null,
+      "variantKey": "de25c02cf8162b0589d310cc29f063c362593fa5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51609"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 19",
+      "nodeId": "22299:184127",
+      "componentSetKey": null,
+      "variantKey": "ba994c9d891d957928c208d85a42dff60c66d9f9",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22299-184127"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Button",
+      "nodeId": "31208:21313",
+      "componentSetKey": "a89d8cbd0d2b598b15b65b3895d8cac84e69f915",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31208-21313"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Button 2",
+      "nodeId": "31240:1606",
+      "componentSetKey": "949444f4f8d5d691445d0fe7b9e63cb78d38d67f",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31240-1606"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/按钮-说明文字",
+      "nodeId": "473:9493",
+      "componentSetKey": "8e7607c37f4206971965d9547ff1771a22db707d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=473-9493"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/协议注释",
+      "nodeId": "2627:36202",
+      "componentSetKey": "fcc27f7abcf613b7a183b8785fae3b801f15c6c4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=2627-36202"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "按钮",
+      "nodeId": "22008:192900",
+      "componentSetKey": "5ce66fc02fbb33c998c8bf36679c3416b518e194",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22008-192900"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/bnt",
+      "nodeId": "22008:193441",
+      "componentSetKey": "ed2d43f197d765073fd3c17ffd4168b26b91f51b",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22008-193441"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "底部按钮",
+      "nodeId": "22008:193464",
+      "componentSetKey": "c561d2a66bb9c6f3e82a5547ffd598ee8ff3b479",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22008-193464"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/按钮-说明文字/母版/icon",
+      "nodeId": "15152:232521",
+      "componentSetKey": null,
+      "variantKey": "20725d139a815c54c166ea421521d81a86b1cca3",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=15152-232521"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Avatar",
+      "nodeId": "28595:121088",
+      "componentSetKey": "16cdaf55d5944911d0d547b87bb3947f7f8d0a00",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-121088"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "avatar-add text",
+      "nodeId": "28595:121664",
+      "componentSetKey": null,
+      "variantKey": "a8c8772c3c34397e93845f0e0a182c37f168b2f0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-121664"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Avatar Group",
+      "nodeId": "28595:121647",
+      "componentSetKey": null,
+      "variantKey": "7033e789881ada327355107a708cfa63a01af6db",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-121647"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "开关",
+      "nodeId": "474:9689",
+      "componentSetKey": "f86ee0a0e76518dc282ffc9265b47c97bc228e69",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=474-9689"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "多选-圆形",
+      "nodeId": "27695:32419",
+      "componentSetKey": "469df48d75f54c333cc8b62a0d26847390bdcb08",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=27695-32419"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "单选框",
+      "nodeId": "24418:190344",
+      "componentSetKey": "a3078001046bda3ba1a297aea9519e80aa6156f0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24418-190344"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "多选-方形",
+      "nodeId": "24418:190329",
+      "componentSetKey": "c7ac9cbca2ada0aaf8c49357ffabb152e12e7a4a",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24418-190329"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "标签选项",
+      "nodeId": "24526:28301",
+      "componentSetKey": "9813e1cfbf1cd465d4ecf5581c014016833b47ce",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24526-28301"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "走查tag",
+      "nodeId": "12949:147657",
+      "componentSetKey": "f2fea43719728a38185aa01bde5c0fb7a1540d9a",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=12949-147657"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "tag",
+      "nodeId": "28595:102362",
+      "componentSetKey": "0f60783f3992681f63811e7decd3d08ab5bdca4a",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-102362"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "tag stutus",
+      "nodeId": "28595:119072",
+      "componentSetKey": "0f8d8b41b81650bf4d48ab70438cce448a61f670",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-119072"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "line",
+      "nodeId": "31211:33157",
+      "componentSetKey": "e791964d9eced85b3ce18d1c70fe3781036686d7",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33157"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "浅色",
+      "nodeId": "31211:33190",
+      "componentSetKey": "404f090af296239190fb73b690522199c3ec3603",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33190"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "line2",
+      "nodeId": "31211:33223",
+      "componentSetKey": "46f7f8052eeb01c402004101f0fd9311577cc045",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33223"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "填充",
+      "nodeId": "31211:33256",
+      "componentSetKey": "11359aa0d3b550fda254740fe7acc7d2e54dc636",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33256"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "基础",
+      "nodeId": "31211:33289",
+      "componentSetKey": "9d1428fd8e4ceba70b6f96e373b98f824e7d759f",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33289"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Status",
+      "nodeId": "31211:33306",
+      "componentSetKey": "fe8252da5268262f10660260b59553c28498a446",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33306"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "走查tag",
+      "nodeId": "29179:5503",
+      "componentSetKey": null,
+      "variantKey": "d0591f8870b347516c63384738f5d2b567a1151c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=29179-5503"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "提示条",
+      "nodeId": "474:10148",
+      "componentSetKey": "56cd7c2b3edd823f530bc450c95285bd4815fd7a",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=474-10148"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "信息提示条",
+      "nodeId": "474:10370",
+      "componentSetKey": "c18c93f0d37ada4746d8afb9f4b771b9bce77ddf",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=474-10370"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "警告提示条",
+      "nodeId": "474:10421",
+      "componentSetKey": "f97357c901e0a9b45dbce987ac85fe982a496943",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=474-10421"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "消息提示条",
+      "nodeId": "474:10700",
+      "componentSetKey": "5576605f99e1154f96c99dcb24ae07086f70c633",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=474-10700"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "无标题文本弹窗",
+      "nodeId": "477:8293",
+      "componentSetKey": "7adf43e722e39547302ef71e8c764d347a68803a",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=477-8293"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "带标题文本弹窗",
+      "nodeId": "477:8332",
+      "componentSetKey": "d6cc75ac922d2187ab3ab245bb1a5f87f19a7273",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=477-8332"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "提示弹窗",
+      "nodeId": "1974:14612",
+      "componentSetKey": "f46cab808d16e7210b92c2f18e96c62cd878f9a8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1974-14612"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/悬浮组件icon",
+      "nodeId": "26553:12399",
+      "componentSetKey": "36f5cc1871d5e8210589b9a82f0562a225647a2c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=26553-12399"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/悬浮组件",
+      "nodeId": "26553:12432",
+      "componentSetKey": "8e4e1862e4748dc5c957b0a0989c7c162c064e16",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=26553-12432"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "悬浮组件",
+      "nodeId": "26553:12717",
+      "componentSetKey": "5d28ac6801db4b01a6cacffdf2a837f073a74da1",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=26553-12717"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "弹窗 / Dialog",
+      "nodeId": "31208:20365",
+      "componentSetKey": "043fc7566bf9642f0e5694fcaf65984c00786fd2",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31208-20365"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Component 1",
+      "nodeId": "31208:20638",
+      "componentSetKey": "6f96a00555b6566ae471077362a08ac57cadef3f",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31208-20638"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "S-400",
+      "nodeId": "31208:20647",
+      "componentSetKey": "1f3cd18dd84c0f4deebd997b633b82d020c21430",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31208-20647"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "弹窗",
+      "nodeId": "31240:7444",
+      "componentSetKey": "f73520f21679e5b74d5d16d2b88fbc95a225b0c8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31240-7444"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "基础弹窗",
+      "nodeId": "27299:31028",
+      "componentSetKey": null,
+      "variantKey": "5fd60140166ca5a68033c1035a712236b1dcc2cb",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=27299-31028"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "悬浮弹窗",
+      "nodeId": "18777:280965",
+      "componentSetKey": null,
+      "variantKey": "0be7cb6bf3fb3ae43f4261b3011568d0e58f121c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=18777-280965"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "悬浮弹窗-对比指数",
+      "nodeId": "18777:280925",
+      "componentSetKey": null,
+      "variantKey": "509d1e24f57a961957a901d9f3ab93d36caa26d5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=18777-280925"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/空状态",
+      "nodeId": "1129:13850",
+      "componentSetKey": "6f2c1ece01719d351f816499da6b2688c18f968d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1129-13850"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "空状态组合-单行",
+      "nodeId": "1563:13566",
+      "componentSetKey": "538841c01b3b96d72dfe2ff483e4d372ef01320d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1563-13566"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "icon",
+      "nodeId": "31211:33006",
+      "componentSetKey": "51b8ac909ffddbd956e5a56d8ffc48e492e13db7",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33006"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Empty",
+      "nodeId": "31211:33056",
+      "componentSetKey": "a8e7e3d850e19d13bc864ae7b414032a3af661b4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-33056"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "结果页",
+      "nodeId": "477:8023",
+      "componentSetKey": "dd681eb185e44c023dcf74e9f865d3ed034d9e85",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=477-8023"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "icon",
+      "nodeId": "25442:48227",
+      "componentSetKey": "4f0523d13968d99c22b1cc0c78dce37b152fec8c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=25442-48227"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Keyboard",
+      "nodeId": "24519:220434",
+      "componentSetKey": "ec15292629ea31b781e1178be41a51d0cac48c08",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24519-220434"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / Item / Progress Icon",
+      "nodeId": "28540:132117",
+      "componentSetKey": "950b3b6cdf08bb3f2e1bd5f8f4015ea4aebd5473",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132117"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / Item / Tail",
+      "nodeId": "28540:132152",
+      "componentSetKey": "019fcbf629547ebee6482e66bb7258c7685cfdf8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132152"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / Item / Horizontal",
+      "nodeId": "28540:132165",
+      "componentSetKey": "9d30ca6c9a8e6892860f0401bbbd27c3eed8c102",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132165"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / Item / Vertical",
+      "nodeId": "28540:132326",
+      "componentSetKey": "ad2af2da3365b72d94ee8f6c57f60cb089f2da74",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132326"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / Item / Dot Horizontal",
+      "nodeId": "28540:132495",
+      "componentSetKey": "64a3575397d49e05528b259951a6f28a1c54ea6d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132495"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Steps / *Group*",
+      "nodeId": "28540:132688",
+      "componentSetKey": "61731f4999272af44b3d3052414bfcc29bd00141",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-132688"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/子级-流程",
+      "nodeId": "917:11500",
+      "componentSetKey": "8b76dcb2daab86067e4bd332d011dc6be99364b5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=917-11500"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级/文本",
+      "nodeId": "913:11406",
+      "componentSetKey": "b7a97f69524ce6feac4d64ab4e8964c44ddd3d4c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=913-11406"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 985",
+      "nodeId": "13288:200834",
+      "componentSetKey": "52060ef35b75e074e044f34a75a02f81921a1bc6",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=13288-200834"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "正确",
+      "nodeId": "13288:200958",
+      "componentSetKey": "f609c87f255a8e01e0cfbff9ce71eb022c4a79d4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=13288-200958"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "交易下单组合页面",
+      "nodeId": "23213:9125",
+      "componentSetKey": "6b0ddae8f4d09db199c23552339bd546e4069c75",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=23213-9125"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "时间轴",
+      "nodeId": "922:11832",
+      "componentSetKey": "5022635d6a0c15fc53642abd101927f8c1a893ba",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=922-11832"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "买入流程-时间轴",
+      "nodeId": "735:1952",
+      "componentSetKey": "93cafb153e8feb1a56577744b9579b64856f55e3",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=735-1952"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "进度指示",
+      "nodeId": "735:824",
+      "componentSetKey": "74ae2da4601a6b65af55ceab5c27bc647fb96cba",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=735-824"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级/进度条",
+      "nodeId": "1000:11838",
+      "componentSetKey": "5fdd9d9cff0aa8d801410ebaf6e691f522f06163",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1000-11838"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "纵向",
+      "nodeId": "917:11581",
+      "componentSetKey": "db4f670abdd48a9f1d902df448f3dddc1e180423",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=917-11581"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "close-circle-line",
+      "nodeId": "28540:135164",
+      "componentSetKey": null,
+      "variantKey": "291f023a8311a12b4697e93f39d4a995fc110b9c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-135164"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 982",
+      "nodeId": "13288:200777",
+      "componentSetKey": null,
+      "variantKey": "698970ce2955a2bbfcb59108db64fccdb8b5d4c8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=13288-200777"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级/文本",
+      "nodeId": "13288:200654",
+      "componentSetKey": null,
+      "variantKey": "32a098b51b097d905f674dc120c040ecf204162c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=13288-200654"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/横向进度",
+      "nodeId": "13288:200918",
+      "componentSetKey": null,
+      "variantKey": "cbd038ca1671eff2cc9e2b1675e5ebd094189d42",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=13288-200918"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "买入流程-静态页面-进度示意说明/预约",
+      "nodeId": "1000:12082",
+      "componentSetKey": null,
+      "variantKey": "9d5ba0936fb8ec3990829d3bd2e89790aac873bf",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1000-12082"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级/进度文本",
+      "nodeId": "1000:11755",
+      "componentSetKey": null,
+      "variantKey": "926491bb428afa04097fc26f92f3e2aa108de03c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=1000-11755"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "买入流程/Frame 971/状态2",
+      "nodeId": "922:11969",
+      "componentSetKey": null,
+      "variantKey": "40cf64a37f5d7a35cdf025511ed3122fd0203d7c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=922-11969"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "加载动态",
+      "nodeId": "21329:174687",
+      "componentSetKey": null,
+      "variantKey": "c97ec656ce6a8cdc8ac0a4399d429513872f3403",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21329-174687"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "component/basic",
+      "nodeId": "28540:137967",
+      "componentSetKey": "dd8dc60cff4ee5ab4b5c2f89bb375ace2c8ebe29",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-137967"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "component/only text",
+      "nodeId": "28540:137978",
+      "componentSetKey": "f63d9fc9bce43e0d4362c946c2782da8b60e6576",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-137978"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "component/only icon",
+      "nodeId": "28540:137987",
+      "componentSetKey": "26fa66c400f0929df1da6e1a6489abe0d71d67fe",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-137987"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "tabbar",
+      "nodeId": "28540:137996",
+      "componentSetKey": "f45f5928568e8ef451b914129a9f1f51b63cedfd",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-137996"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame/导航",
+      "nodeId": "28540:138241",
+      "componentSetKey": "80fadde171f43a7853455f7d14bcc3c11ded5dd7",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-138241"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "且慢首页",
+      "nodeId": "28540:138252",
+      "componentSetKey": "aa652a49e1cf5ce58582078cb6d820f73465ada8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-138252"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "组合",
+      "nodeId": "28540:138528",
+      "componentSetKey": null,
+      "variantKey": "1186bed7865bf02beb4fa8aee58fa1d71f85aaf3",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-138528"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "popover",
+      "nodeId": "28540:140593",
+      "componentSetKey": "db6e30934aeefaf74f2d79c6fdf4f742b8f90156",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28540-140593"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "气泡",
+      "nodeId": "28577:61874",
+      "componentSetKey": "a7f9b3918ef8f6146ad3ad962a38c8de906bc02e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28577-61874"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/progressBar",
+      "nodeId": "28544:141015",
+      "componentSetKey": "a96dd16422e11b76de20f03d300a75ff3a47afee",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-141015"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/progressBar",
+      "nodeId": "28602:136549",
+      "componentSetKey": "219ceb62275d552db3ba1bf0076568fded4a57ad",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28602-136549"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "progressBar",
+      "nodeId": "28580:62840",
+      "componentSetKey": "3d36a7a18ccafa50f3389889a6225598d44afabd",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28580-62840"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "progressCircle",
+      "nodeId": "28544:141054",
+      "componentSetKey": "28709e44d2c97e0c7eff4cb2e830397ea7dc7d56",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-141054"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "badge",
+      "nodeId": "28564:6663",
+      "componentSetKey": "21fa8ebadec64fa3336212426aa67c9a4ace6a7c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28564-6663"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Avatar",
+      "nodeId": "28603:148734",
+      "componentSetKey": "073bac7f903b467e192bcacb22e4ce12b3519d51",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-148734"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "状态",
+      "nodeId": "28603:148757",
+      "componentSetKey": "2d61d9f04cb4479334d63af9b1ac739d1028b784",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-148757"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": ".image-uploader-cell",
+      "nodeId": "28544:141109",
+      "componentSetKey": "5d2ad6aa1b99687d11c34dd1a87b73b360a9c03e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-141109"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "imageUploader",
+      "nodeId": "28544:141115",
+      "componentSetKey": "75ba27a9e682af067d88133587c1c9035025afbf",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-141115"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": ".rate-star",
+      "nodeId": "28544:142216",
+      "componentSetKey": "0a04ace248a99c87448fb46be70ecd16f78f3bf8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-142216"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "rate",
+      "nodeId": "28544:142225",
+      "componentSetKey": "d29354c25a2a56a8e2ec8d310eed6268070269b4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28544-142225"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "image",
+      "nodeId": "23106:140767",
+      "componentSetKey": "47925c1754164c8c582e79c95551ce92c41bceef",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=23106-140767"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "image/loading",
+      "nodeId": "23106:140808",
+      "componentSetKey": "278af2353ddfb2a89ff4524a4118f4b65cbe106c",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=23106-140808"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "image/onError",
+      "nodeId": "23106:140819",
+      "componentSetKey": "316fd2036b855a1af094f7ae64f7ae7f6a59ce87",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=23106-140819"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Statistic",
+      "nodeId": "28594:102274",
+      "componentSetKey": "36060abc0d686217f77aac57dd8774b0d6dba31e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28594-102274"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Statistic Card",
+      "nodeId": "28594:102319",
+      "componentSetKey": "3598d2ea0df90576a1c9962027c512b0cc8fa305",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28594-102319"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Statistic Countdown",
+      "nodeId": "28594:102325",
+      "componentSetKey": "47f30a13934c67a4beb5752620617da6ca9c4214",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28594-102325"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Component 1",
+      "nodeId": "28602:136826",
+      "componentSetKey": "3b39edfe8a57ecf189676c70f641c0286be3593e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28602-136826"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/滑块",
+      "nodeId": "28603:149033",
+      "componentSetKey": "9885ed235414141d67f5bef9163b4e3035287974",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-149033"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "slider",
+      "nodeId": "28603:149092",
+      "componentSetKey": "f78a32f963a8be63bda4a82e7c7330c27644a2da",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-149092"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "气泡",
+      "nodeId": "28603:149137",
+      "componentSetKey": "813bcf5b80d2162d163aa1fb81a1e8c9abe9809d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-149137"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Segmented / Item",
+      "nodeId": "31211:32374",
+      "componentSetKey": "2c429869c626f9692590b15beb5600f5b8784f71",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-32374"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Segmented / *Group*",
+      "nodeId": "31211:32447",
+      "componentSetKey": "bab7fc0b30bda48c1b608a48d78c89b03b9b8fd5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-32447"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tabs / *Group* / Basic",
+      "nodeId": "31227:3115",
+      "componentSetKey": "382f641348338b3805bcdb66f0468015c618a7fa",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-3115"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tabs / *Group* / Card",
+      "nodeId": "31227:3212",
+      "componentSetKey": "ab105bfb21f03aa916dd634250a852b5fc858843",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-3212"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tab / Item / Basic",
+      "nodeId": "31227:2971",
+      "componentSetKey": "a3de9e1c143dc0d4d0e526200a180c5b3111abac",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-2971"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tab / Item / Card",
+      "nodeId": "31227:3080",
+      "componentSetKey": "bf43ca9c971a88e538142a9c5c993c8080d7ab88",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-3080"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tab / Item / Card Add",
+      "nodeId": "31227:3108",
+      "componentSetKey": "eea89acffa52f25327c523e35fafa4f8e70b3dcb",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-3108"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子tab选项卡✅",
+      "nodeId": "22235:51266",
+      "componentSetKey": "8b1919a982994fdbf7c7399d29ca28fc4566964f",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=22235-51266"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Tabs / *Group* / Basic/Top/Default",
+      "nodeId": "31227:3391",
+      "componentSetKey": null,
+      "variantKey": "925ca8152fd5506475bef2713b4cc967c42c8462",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31227-3391"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版",
+      "nodeId": "31211:32576",
+      "componentSetKey": "9d7a1711b1a4946d627243e9ff9e7e2869b09570",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31211-32576"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "pagination",
+      "nodeId": "31203:154273",
+      "componentSetKey": "11bdda3391f5a54598274634fc6eb5bcad41ef3e",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154273"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Group",
+      "nodeId": "31203:154314",
+      "componentSetKey": "0c6dc68eb3711768454a470d505e24f645a83752",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154314"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Pagination/ button",
+      "nodeId": "31203:154397",
+      "componentSetKey": "f2e2ccc56d06c42443522ed7621d09642f57c1ea",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154397"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Pagination / Item / Number",
+      "nodeId": "31203:154440",
+      "componentSetKey": "aa2bdb8f018141b6e99f0fda6d7a96ad7739b05d",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154440"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Pagination / Item / Arrow",
+      "nodeId": "31203:154457",
+      "componentSetKey": "f53cda8cde51d4148c7118c8300c726e85a2e3d0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154457"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Pagination / Item / More",
+      "nodeId": "31203:154506",
+      "componentSetKey": "aaee66c757c63ad9fff8096e384f2de462e884b5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154506"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "下拉选项",
+      "nodeId": "31203:154434",
+      "componentSetKey": null,
+      "variantKey": "86e586ed0678b8fbfe44340f41a5f3b3fb02fa6f",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154434"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 1000010450",
+      "nodeId": "31203:154523",
+      "componentSetKey": null,
+      "variantKey": "896c1caf351c6e6960478a8433f2756d84754cd4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=31203-154523"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "下拉层-时间",
+      "nodeId": "3628:53023",
+      "componentSetKey": "2eaf48b3c1870a8736849cbe46b0f8ce4499d665",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3628-53023"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "常规时间选择器",
+      "nodeId": "3690:81413",
+      "componentSetKey": "2726045b54695a7d0973d53a03df92ef83080d7b",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-81413"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "特殊时间选择器",
+      "nodeId": "3690:81728",
+      "componentSetKey": "09ea630d757227f3581c01aedfe7b8a7b4a9bd14",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-81728"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "常规选择器",
+      "nodeId": "3690:81857",
+      "componentSetKey": "48aba5197913ca12ae56c3b5db9fb76b65a556a9",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-81857"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/选择控件",
+      "nodeId": "496:8591",
+      "componentSetKey": "bf99471de9f9893383d9f21cd2ee09cc108643b2",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=496-8591"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/弹窗标题",
+      "nodeId": "489:41",
+      "componentSetKey": "99e8b3b41d6c5c3c8ea154e6664d28f0290fa046",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=489-41"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/时间选择3列",
+      "nodeId": "496:8233",
+      "componentSetKey": "7aad209b10620d7c8294cc71dc2f315a9fb5f503",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=496-8233"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/时间选择2列",
+      "nodeId": "3690:78478",
+      "componentSetKey": "1a46fe250eebd5343de2a2b2e0d085b6b85c9bc5",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-78478"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/时间选择1列",
+      "nodeId": "3690:80936",
+      "componentSetKey": "47a013cc40b02b1c36487ec9db21c3280d2f8e13",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-80936"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/吸底弹窗按钮-标题组件",
+      "nodeId": "501:182",
+      "componentSetKey": "96d16efbdaceefecf87fd4bbf9b3750dd08c77d4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=501-182"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件",
+      "nodeId": "14342:222791",
+      "componentSetKey": "07945bb712b46c4cdcc0b544fe859074e0c2e946",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=14342-222791"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/按钮",
+      "nodeId": "21439:14508",
+      "componentSetKey": "9af949ff24f9efdecd561324f04685c5cac875da",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21439-14508"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/tag",
+      "nodeId": "21439:14541",
+      "componentSetKey": "2575b5eed24f896f112abe5b088deaa9b8d23fa8",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21439-14541"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "下拉层-全部",
+      "nodeId": "2656:30397",
+      "componentSetKey": "3880412e14d4d96c5f807f4e6f66c2fbf2976834",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=2656-30397"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "选择抽屉-页面",
+      "nodeId": "24513:36684",
+      "componentSetKey": "5c6cdcecf33e9ab69544069b330c1992575735be",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24513-36684"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "选择抽屉",
+      "nodeId": "21454:19404",
+      "componentSetKey": "6ae7d85beb93a170148ad4f252806705c77890c0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21454-19404"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 427319429",
+      "nodeId": "24766:10388",
+      "componentSetKey": null,
+      "variantKey": "d5258c7b6080128aa7f36b534597d08676b4cfd0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24766-10388"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "Frame 427319428",
+      "nodeId": "24766:9656",
+      "componentSetKey": null,
+      "variantKey": "399aabc3d901d6550341255c97ead12a3002ed74",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24766-9656"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "列表",
+      "nodeId": "24513:85867",
+      "componentSetKey": null,
+      "variantKey": "42bc6d631c0e0b837a624cb84eefa991f7754436",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=24513-85867"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "时间选择器",
+      "nodeId": "3690:78292",
+      "componentSetKey": null,
+      "variantKey": "a002ee7f4d34498277391301cbee0cf010741ed4",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3690-78292"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "下拉层-时间",
+      "nodeId": "3628:52866",
+      "componentSetKey": null,
+      "variantKey": "1eaa455b659afb851359d6f8b094ace428e19143",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3628-52866"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "子级控件/弹窗标题",
+      "nodeId": "14342:222772",
+      "componentSetKey": null,
+      "variantKey": "be066fb2bc1cc23e56c05b3d0a9882591ec77bb7",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=14342-222772"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/按钮组合",
+      "nodeId": "21439:14516",
+      "componentSetKey": null,
+      "variantKey": "b99d2ada5dc23f4635b83eaef7c67785ccf231db",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21439-14516"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/bar",
+      "nodeId": "21454:20059",
+      "componentSetKey": null,
+      "variantKey": "e7172c92565a9c60dcfb578d9d2d2d453c5a7032",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=21454-20059"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "轮播图",
+      "nodeId": "3699:81643",
+      "componentSetKey": "295213fce3227414de358b29af5d830f4b2af0c0",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=3699-81643"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "轮播",
+      "nodeId": "28595:121782",
+      "componentSetKey": "50e5f479849cf7cb2de8f673e79b3b4b7e990949",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28595-121782"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "母版/arrow",
+      "nodeId": "28603:138959",
+      "componentSetKey": "33fe35e374015826b76911a4270dd22c76faae21",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-138959"
+    },
+    {
+      "library": "yingmi-design-system",
+      "name": "箭头",
+      "nodeId": "28603:139067",
+      "componentSetKey": "cd9af3f572b4ebe5fb76273160dac2e0e1de7a76",
+      "url": "https://www.figma.com/design/urw7v3yFYdpBgvyDmieoCQ/?node-id=28603-139067"
+    }
+  ]
+}
